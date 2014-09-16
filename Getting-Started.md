@@ -128,7 +128,7 @@ Currently, the Ubee library offers 4 types of mobile advertisment:
 [notification_ads]: Notification-Ads
 [interstitial_ads]: Interstitial-Ads
 
-Examples
+Samples
 ---
 * View the example project [**here**] [ads_demo_project]
 
