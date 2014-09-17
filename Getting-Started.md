@@ -4,11 +4,11 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 
 2. Download SDK and Dependencies
 ---
-Download the latest [*Ubee Android SDK*] [library_project]. Or clone it at https://github.com/ubee/ubee-android-sdk.git.
+Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
 
 #### Dependencies 
-- Android Support Library v4 *(Already included on the Ubee Android SDK)*
-- Google Protocol Buffers v2.5.0 *(Already included on the Ubee Android SDK)*
+- Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
+- Google Protocol Buffers v2.5.0 *(Already included on the InLocoMedia Android SDK)*
 - Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
 
 3. Integrating SDK
@@ -19,7 +19,7 @@ Download the latest [*Ubee Android SDK*] [library_project]. Or clone it at https
 3. Browse to the *ubee-android-sdk* folder.
 4. Click Finish to import the project. You should now see a new project titled *ubee-android-sdk*.
 
-You now have a library project for the Ubee SDK that you can use with one or more application projects.
+You now have a library project for the InLocoMedia SDK that you can use with one or more application projects.
 
 Add the library to your application project:
 
@@ -35,7 +35,7 @@ Add the library to your application project:
 Add the following permissions to your manifest file:
 ```xml
 <manifest>
-    <!-- These permissions are mandatory to run Ubee SDK -->
+    <!-- These permissions are mandatory to run the SDK -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
@@ -108,7 +108,7 @@ options.setDevelopmentEnvironment(true);
 Show logs
 ---
 - You can enable the verbose mode by the **setLogEnabled(boolean enabled)** method in the **UbeeOptions**.
-- If enabled, all Ubee API log messages will be written in the Console with the tag InLocoMedia.
+- If enabled, all the log messages will be written in the Console with the tag InLocoMedia.
 ```java
 UbeeOptions options = UbeeOptions.getInstance(context); 
 options.setLogEnabled(true);
@@ -116,7 +116,7 @@ options.setLogEnabled(true);
 
 Advertisement Types
 ===
-Currently, the Ubee library offers 4 types of mobile advertisment:
+Currently, the SDK offers 4 types of mobile advertisment:
 
 1. [**Display Ads**] [display_ads]
 2. [**Native Ads**] [native_ads]
@@ -150,10 +150,10 @@ If you ofuscate your code with proguard, remember to put those two lines in your
   [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
   [create_app]: http://ads.ubee.in/publisher/application/new
   [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
-  [application_list]: http://ads.ubee.in/publisher#campanhas
+  [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 
 [android_support_library]: http://developer.android.com/tools/support-library/setup.html
 [library_project]: https://github.com/ubee/ubee-android-sdk/archive/master.zip
 [ads_demo_project]: https://github.com/ubee/ubee-ads-example
-[create_app]: http://ads.ubee.in/publisher/application/new
+[create_app]: http://accounts.inlocomedia.com/publisher/application/new
   
