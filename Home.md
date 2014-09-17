@@ -8,10 +8,10 @@ On versions lower than SDK 14, any AdRequest will return a failure.
 
 ## Ad Mediation Platforms
 Do you use one of the following Ad Mediation platforms?
-- [AdMob Mediation] (AdMob-Mediation)
+- **[[AdMob Mediation|AdMob-Mediation]]**
 
 ## Getting Started
-* [Getting Started] (Getting-Started)
+* **[[Getting Started|Getting-Started]]**
 
 ### Available advertisements types:
 * **[[Display Ads|Display-Ads]]**: Image only advertisement in different sizes;
@@ -20,12 +20,12 @@ Do you use one of the following Ad Mediation platforms?
 * **[[Interstitial Ads|Interstitial-Ads]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it
 
 ### Advertisements List
- - [[Ads Feed|Ads-Feed]]
+ - **[[Ads Feed|Ads-Feed]]**
 
 ### Targetting
 In this section you will learn how to manipulate the target we will use to choose the advertisement.
 
 Currently configurable features:
-- [[User Profile|Targetting#user-profile]]
+- **[[User Profile|Targetting#user-profile]]**
 
 [In Loco Media]: http://inlocomedia.com
