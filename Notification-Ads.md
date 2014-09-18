@@ -13,7 +13,7 @@ First you need to register our BroadcastReceiver on your AndroidManifest.xml fil
 
 When the notification is clicked, an intent will be dispatched containing the action that was set at the time of the campaign creation, and you will need a listener for that action.
 
-Example: (To listen to our demonstration ad (the one that is shown on the development mode)):
+Example: (To listen to our demonstration ad, the one that is shown on the development mode):
 ```xml
  <activity
        android:name="<Your_Activity>" >
