@@ -10,10 +10,6 @@ First you need to create a class that extends of the **NotificationAdReceiver**.
 <application> 
     [...]
     <receiver android:name="<notification_receiver_class>" android:exported="false">
-        <intent-filter>
-            <action android:name="in.ubee.action.NOTIFICATION_AD" />
-            <category android:name="<package_name>" />
-        </intent-filter>
     </receiver>
 </application>
 ```
@@ -57,11 +53,6 @@ Your manifest file will be similar to this:
     
     <application> 
         <receiver android:name="<notification_receiver_class>" android:exported="false">
-            <intent-filter>
-                <action android:name="in.ubee.action.NOTIFICATION_AD" />
-                <category android:name="<package_name>" />
-            </intent-filter>
-            
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
