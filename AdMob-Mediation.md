@@ -33,5 +33,5 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 - Smart Banner
 - InterstitialAd
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/InLocoMedia-Mediation/v1.1/inlocomedia-adapters-1.1.jar
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
