@@ -153,7 +153,7 @@ If you ofuscate your code with proguard, remember to put those two lines in your
   [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 
 [android_support_library]: http://developer.android.com/tools/support-library/setup.html
-[library_project]: https://github.com/ubee/ubee-android-sdk/archive/master.zip
+[library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
 [ads_demo_project]: https://github.com/ubee/ubee-ads-example
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
   
