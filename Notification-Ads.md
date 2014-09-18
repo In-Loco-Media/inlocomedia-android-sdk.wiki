@@ -2,27 +2,37 @@ A Notification Ad is a common system notification, the difference is that it is 
 
 Getting Started
 ---
-
-First you need to create a class that extends of the **NotificationAdReceiver**. This class will receive a **NotificationAd** object when the user clicks on the notification. For this, you have to declare your NotificationReceiver in the AndroidManifest file as the following:
-
-###AndroidManifest.xml
+First you need to register our BroadcastReceiver on your AndroidManifest.xml file.
 ```xml
 <application> 
     [...]
-    <receiver android:name="<notification_receiver_class>" android:exported="false">
+    <receiver android:name="in.ubee.api.ads.AdReceiver" android:exported="false" >
     </receiver>
 </application>
 ```
 
-```java
-public class NotificationReceiver extends NotificationAdReceiver {
+When the notification is clicked, an intent will be dispatched containing the action that was set at the time of the campaign creation, and you will need a listener for that action.
 
-    public void onReceive(Context context, NotificationAd notificationAd) {
-    	Intent i = new Intent(context, NotificationActivity.class);
-		i.putExtra(NotificationActivity.EXTRA_NOTIFICATION_AD, notificationAd);
-		i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-		context.startActivity(i);
-	}
+Example: (To listen to our demonstration ad (the one that is shown on the development mode)):
+```xml
+ <activity
+       android:name="<Your_Activity>" >
+
+      <intent-filter >
+                <category android:name="android.intent.category.DEFAULT" />
+                <action android:name="android.intent.action.VIEW" />
+                <data android:scheme="ubee" android:host="inlocomedia.com" />
+      </intent-filter>
+  </activity>
+```
+
+```java
+public class <Your_Activity> extends Activity {
+
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);	
+        // URI set the campaign creation
+        Uri uri = getIntent().getData();
 }
 ```
 
@@ -52,7 +62,7 @@ Your manifest file will be similar to this:
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     
     <application> 
-        <receiver android:name="<notification_receiver_class>" android:exported="false">
+        <receiver android:name="in.ubee.api.ads.AdReceiver" android:exported="false" >
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
