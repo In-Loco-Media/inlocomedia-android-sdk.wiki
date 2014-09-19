@@ -1,7 +1,7 @@
 ## InLocoMedia SDK
 Delivers context based advertisement accordingly with the user current position and profile.
 
-For more information check our [website][In Loco Media].
+For more information, check our [website][In Loco Media].
 
 #### Minimum supported version: SDK 14
 On versions lower than SDK 14, any AdRequest will return a failure.
