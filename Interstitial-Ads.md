@@ -1,11 +1,10 @@
-A InterstitialAd is an advertisement that will fill the screen with it's content. It will appear on top of the current content and allows the user to close it.
+A InterstitialAd is an advertisement that will fill the screen with its content. It will appear on top of the current content and it allows the user to close it.
 
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
 
 ### Quick usage:
 
 ```java
-
 InterstitialAd interstitialAd = new InterstitialAd(InterstitialAdActivity.this);
 interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
 
@@ -38,7 +37,7 @@ interstitialAd.loadAd();
 Aditional Configuration Parameters
 ---
 
-- **Timeout**: You can set a timeout in seconds to request the ad. (Máximum time to check if there is any ad available)
+- **Timeout**: You can set a timeout in seconds to request the ad. (Maximum time to check if there is any ad available)
     > Default Value: 15 seconds
 
 ## Usage:
