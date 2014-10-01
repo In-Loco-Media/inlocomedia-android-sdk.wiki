@@ -8,7 +8,8 @@ On versions lower than SDK 14, any AdRequest will return a failure.
 
 ## Ad Mediation Platforms
 Do you use one of the following Ad Mediation platforms?
-- **[[AdMob Mediation|AdMob-Mediation]]**
+- **[[AdMob|AdMob-Mediation]]**
+- **[[MoPub|MoPub-Mediation]]**
 
 ## Getting Started
 * **[[Getting Started|Getting-Started]]**
