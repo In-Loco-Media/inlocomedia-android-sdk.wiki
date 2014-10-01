@@ -18,7 +18,7 @@ The integration is simple:
 3. Add a Custom Native Network on MoPub
 --
 Add a new Custom Native Network in the MoPub Web Interface:
-- Select **Networks** > **Add a Network** > **Custom Native Network**;
+- Select **Networks** > **Add a Network** > **Custom Native Network**:
 ![add_custom_native_network]
 - In the Setup Custom Native Network, set the title: **InLocoMedia**.
 - For each *AdUnit*, set the **Custom Event Class** and **Custom Event Class Data**, according of its *AdFormat*:
