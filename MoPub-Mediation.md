@@ -13,32 +13,26 @@ The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMe
 The integration is simple:
 
  1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters-jar];
- 2. Put the **inlocomedia-adapters-[version].jar** in the ***libs*** folder of your Android project.
+ 2. Put the **inlocomedia-adapters-mopub.jar** in the ***libs*** folder of your Android project.
 
-3. Add a MoPub Custom Native Network
+3. Add a Custom Native Network on MoPub
 --
-Add a new custom native network in the MoPub Web Interface:
-- Select the **Network** section;
-- In Network section, click **Add a Network** button;
+Add a new Custom Native Network in the MoPub Web Interface:
+- Select the **Networks** section;
+- In Networks section, click **Add a Network** button;
 - In Add Network dialog, click **Custom Native Network**;
-- Set the title: **InLocoMedia**
-- Set the parameters for each one of ad units.
-![add_custom_event]
+- In the Setup Custom Native Network, add the attributes:
+ - Title: **InLocoMedia**.
+ - For each one of ad units, set the **Custom Event Class** and **Custom Event Class Data**, according of its Ad Format:
 
-4. Testing Integration
---
-Call the *testIntegration(...)* method to check if the integration is successful.
+    - Full:
+      - Custom Event Class: **com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter**
 
-This method will print the result of the test on the **LogCat** with the tag *InLocoMedia*.
-```java
-InLocoMediaUtils.testIntegration(context);
-```
+    - Banner:
+      - Custom Event Class: **com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter**
+      - Custom Event Class Data: **{"ad_width":[AD_WIDTH], "ad_height":[AD_HEIGHT]}**
 
-Supported Formats
-===
-The **InLocoMediaAdapter** supports the following AdMob formats:
-- AdSize.BANNER
-- InterstitialAd
+![add_custom_native_network]
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/InLocoMedia-Mediation/v1.0/inlocomedia-adapters-1.0.3.jar
-[add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.2/Documentation/add-custom-event.png
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub.jar
+[add_custom_native_network]: https://s3.amazonaws.com/mobile-api/InLocoMedia-Mediation/docs/add-custom-native-network.jpg
