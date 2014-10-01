@@ -18,19 +18,17 @@ The integration is simple:
 3. Add a Custom Native Network on MoPub
 --
 Add a new Custom Native Network in the MoPub Web Interface:
-- Select the **Networks** section;
-- In Networks section, click **Add a Network** button;
-- In Add Network dialog, click **Custom Native Network**;
-- In the Setup Custom Native Network, add the attributes:
- - Title: **InLocoMedia**.
- - For each one of ad units, set the **Custom Event Class** and **Custom Event Class Data**, according of its Ad Format:
-
+- Select **Networks** > **Add a Network** > **Custom Native Network**;
+- In the Setup Custom Native Network, set the title: **InLocoMedia**.
+- For each *AdUnit*, set the **Custom Event Class** and **Custom Event Class Data**, according of its *AdFormat*:
     - Full:
       - Custom Event Class: **com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter**
 
     - Banner:
       - Custom Event Class: **com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter**
       - Custom Event Class Data: **{"ad_width":[AD_WIDTH], "ad_height":[AD_HEIGHT]}**
+
+> See the list of supported ad sizes in **[[Display Ads|Display-Ads#types]]**.
 
 ![add_custom_native_network]
 
