@@ -33,5 +33,21 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 - Smart Banner
 - InterstitialAd
 
+Proguard
+---
+
+If you ofuscate your code with proguard, remember to put those lines in your proguard.cfg file:
+```xml
+-keep public class in.ubee.**
+-keepclassmembers public class in.ubee.* {
+    *;
+}
+
+-keep public class com.inlocomedia.**
+-keepclassmembers public class com.inlocomedia.* {
+    *;
+}
+```  
+
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
