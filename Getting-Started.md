@@ -140,6 +140,11 @@ If you ofuscate your code with proguard, remember to put those two lines in your
 -keepclassmembers public class in.ubee.* {
     *;
 }
+
+-keep public class com.inlocomedia.**
+-keepclassmembers public class com.inlocomedia.* {
+    *;
+}
 ```  
 
 ####You can now go back to the [main page](https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
