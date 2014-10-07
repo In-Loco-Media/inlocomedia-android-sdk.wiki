@@ -134,7 +134,7 @@ Sample
 
 Proguard
 ---
-If you ofuscate your code with proguard, remember to put those two lines in your proguard.cfg file:
+If you ofuscate your code with proguard, remember to put those lines in your proguard.cfg file:
 ```xml
 -keep public class in.ubee.**
 -keepclassmembers public class in.ubee.* {
