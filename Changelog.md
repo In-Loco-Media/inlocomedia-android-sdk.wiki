@@ -1,10 +1,10 @@
-1.5 (08/10/2014)
+1.5 
 ===
-
+08/10/2014
 - AdView with HTML content
 - Removed required dependency for FINE_LOCATION and COARSE_LOCATION permisssions
 - New filters for Ad Targetting (Carrier / Network Type)
-- Support for MobPub AdMediation
+- Support for MobPub mediation
 - Support for keywords on AdRequest for filtering
 
 1.4
