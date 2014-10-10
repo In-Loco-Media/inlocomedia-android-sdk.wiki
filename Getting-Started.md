@@ -17,7 +17,7 @@ Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it a
 1. Select **File > Import**.
 2. Select **Existing Android Code Into Workspace** and click **Next**.
 3. Browse to the *inlocomedia-android-sdk* folder.
-4. Click Finish to import the project. You should now see a new project titled *ubee-android-sdk*.
+4. Click Finish to import the project. You should now see a new project titled *inlocomedia-android-sdk*.
 
 You now have a library project for the InLocoMedia SDK that you can use with one or more application projects.
 
