@@ -13,7 +13,7 @@ The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMe
 The integration is simple:
 
  1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters-jar];
- 2. Put the **inlocomedia-adapters-mopub.jar** in the ***libs*** folder of your Android project.
+ 2. Put the **inlocomedia-adapters-mopub-[version].jar** in the ***libs*** folder of your Android project.
 
 3. Add a Custom Native Network on MoPub
 --
@@ -31,5 +31,5 @@ Add a new Custom Native Network in the MoPub Web Interface:
 
 > See the list of supported ad sizes in **[[Display Ads|Display-Ads#types]]**.
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub.jar
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-v1.2.jar
 [add_custom_native_network]: https://s3.amazonaws.com/mobile-api/InLocoMedia-Mediation/docs/add-custom-native-network.jpg
