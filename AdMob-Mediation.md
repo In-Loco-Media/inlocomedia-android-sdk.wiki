@@ -13,7 +13,7 @@ The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMe
 The integration is simple:
 
  1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters-jar];
- 2. Put the **inlocomedia-adapters-[version].jar** in the ***libs*** folder of your Android project.
+ 2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
 
 3. Add an AdMob Custom Event
 --
@@ -49,5 +49,5 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 }
 ```  
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob.jar
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-v1.2.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
