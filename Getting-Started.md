@@ -90,7 +90,7 @@ public class MainActivity extends Activity {
         UbeeOptions options = UbeeOptions.getInstance(this); 
         options.setAdsKey("<your_app_id>","<your_app_secret>");
         options.setLogEnabled(true);
-        options.setDevelopmentEnvironment(true); //Set to false in production
+        options.setDevelopmentEnvironment(false); //Set to true for development
 
         Ubee.init(this, options);
     }
