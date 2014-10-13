@@ -3,7 +3,7 @@ Delivers context based advertisement accordingly with the user current position 
 
 For more information, check our [website][In Loco Media].
 
-#### Minimum supported version 9 / 14 
+#### Minimum supported version 9
 > On versions lower than SDK 14, any AdRequest will return a failure.
 
 > Versions lower than 9 aren't supported. 
