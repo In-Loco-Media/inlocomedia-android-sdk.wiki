@@ -147,11 +147,11 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
     *;
 }
 
--keep public final class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
+-keep public class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
     *;
 }
 
--keepclassmembers public final class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
+-keepclassmembers public class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
 	*;
 }
 ```  
