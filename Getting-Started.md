@@ -146,6 +146,14 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 -keepclassmembers public class com.inlocomedia.* {
     *;
 }
+
+-keep public final class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
+    *;
+}
+
+-keepclassmembers public final class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
+	*;
+}
 ```  
 
 ####You can now go back to the [main page](https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
