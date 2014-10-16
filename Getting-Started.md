@@ -31,6 +31,23 @@ Add the library to your application project:
 
 > We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, which is on your folder libs/android-support-v4.jar
 
+### Android Studio
+Currently not available on the maven repository
+
+1. On your settings.gradle file, add the following lines
+  ```groovy
+  include ':inlocomedia-android-sdk'
+  project(":inlocomedia-android-sdk").projectDir = file("<Path_To_The_SDK>/inlocomedia-android-sdk")
+  ```
+  > If you don't have it the settings.gradle, just create it on the root of your project
+
+2. On your dependencies, add the following line:
+   ```groovy
+   dependencies {
+      [...]
+      compile project(':inlocomedia-android-sdk')
+   }
+   ```
 ### AndroidManifest.xml
 Add the following permissions to your manifest file:
 ```xml
