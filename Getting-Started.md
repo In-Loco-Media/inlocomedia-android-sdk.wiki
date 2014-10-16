@@ -156,7 +156,7 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 }
 ```  
 
-####You can now go back to the [main page](https://github.com/ubee/Ubee-Ads-Example-IOS/wiki/Home) and check our advertisement types
+####You can now go back to the [main page](https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki#available-advertisements-types) and check our advertisement types
 
   [google_play_services_doc_install]: http://developer.android.com/google/play-services/setup.html#Install
   [google_play_services_doc]: http://developer.android.com/google/play-services/setup.html
