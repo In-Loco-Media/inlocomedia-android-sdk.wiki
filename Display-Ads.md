@@ -6,7 +6,7 @@ When the advertisement is clicked, it will open the URL that was set on the adve
 
 Types
 ---
-- Small Banner (320 x 250)
+- Small Banner (320 x 50)
 - Small Banner Landscape (480 x 32)
 - Large Banner (320 x 100)
 - Full Banner IAB (468 x 60)
