@@ -120,7 +120,7 @@ Aditional Configuration Parameters
 - **Timeout**: You can set a timeout in seconds to advertisement requests.
     > Default Value: 20 seconds
 
-- **LoadOnAttach**: Enable the *AdvertismentView* to load a new advertisement automatically when it's attached to the window.
+- **LoadOnAttach**: Enable the *AdvertisementView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: false
 
 ## Usage:
