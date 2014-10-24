@@ -135,7 +135,7 @@ options.setLogEnabled(true);
 
 Advertisement Types
 ===
-Currently, the SDK offers 4 types of mobile advertisment:
+Currently, the SDK offers 4 types of mobile advertisement:
 
 1. [**Display Ads**] [display_ads]
 2. [**Native Ads**] [native_ads]
