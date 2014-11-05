@@ -1,4 +1,4 @@
-Data Collection Mode
+Data Collecting
 ===
 ##### This section is intended only for those who will only enable only the data collection mode, without the usage of ads.
 
