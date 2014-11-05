@@ -31,4 +31,8 @@ In this section you will learn how to manipulate the target we will use to choos
 Currently configurable features:
 - **[[User Profile|Targetting#user-profile]]**
 
+## Analytics
+- [**InLocoMedia Analytics**] (Analytics)
+
+
 [In Loco Media]: http://inlocomedia.com
