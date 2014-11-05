@@ -124,7 +124,7 @@ UbeeOptions options = UbeeOptions.getInstance(context);
 options.setDevelopmentEnvironment(true);
 ```  
 
-Show logs
+Verbose Mode
 ---
 - You can enable the verbose mode by the **setLogEnabled(boolean enabled)** method in the **UbeeOptions**.
 - If enabled, all the log messages will be written in the Console with the tag InLocoMedia.
