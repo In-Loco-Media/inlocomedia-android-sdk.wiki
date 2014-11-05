@@ -5,7 +5,7 @@ Data Collecting
 Integration:
 ---
 * Follow the first 5 steps on the [Getting Started](Getting-Started) section.
-* Enable the SDK verbose mode as shown [here] (Getting-Started#show-logs).
+* Enable the SDK verbose mode as shown [here] (Getting-Started#verbose-mode).
 * With the log enabled, check if the following message, under the InLocoMedia tag, is shown on your LogCat.
 ```
 InLocoMedia: Location Received. [Indoor:true] [Outdoor:true] [Known retail:true]
