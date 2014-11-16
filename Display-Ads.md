@@ -102,7 +102,7 @@ advertisementView.setAdListener(new AdViewListener() {
     }
     
     @Override
-    public void onAdError(final AdView adView, final AdError error);
+    public void onAdError(final AdView adView, final AdError error) {
         //Error on ad request
     }
 });
