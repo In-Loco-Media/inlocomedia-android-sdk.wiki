@@ -9,9 +9,11 @@ For more information, check our [website][In Loco Media].
 > Versions lower than 9 aren't supported. 
 
 ## Ad Mediation Platforms
-Do you use one of the following Ad Mediation platforms?
-- **[[AdMob|AdMob-Mediation]]**
-- **[[MoPub|MoPub-Mediation]]**
+Do you use one of these platforms?
+
+|           AdMob           |            DFP          |            MoPub          |
+|---------------------------|-------------------------|---------------------------|
+|[![AdMob]](AdMob-Mediation)| [![DFP]](DFP-Mediation) |[![MoPub]](MoPub-Mediation)|
 
 ## Getting Started
 * **[[Getting Started|Getting-Started]]**
@@ -36,3 +38,6 @@ Currently configurable features:
 
 
 [In Loco Media]: http://inlocomedia.com
+[AdMob]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/admob_logo.png
+[MoPub]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/mopub_logo.png
+[DFP]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp_logo.jpg
