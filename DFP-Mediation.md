@@ -17,7 +17,7 @@ The integration is simple:
 
 3. Configuring the DFP
 ---
-Select the intended ad type to follow the integration:
+Select the intended ad type to continue the integration:
 - [**Fixed-Size Banner**](DFP-Fixed-Size-Banner)
 - [**Smart Banner**](DFP-Smart-Banner)
 - [**Interstitial**](DFP-Interstitial)
