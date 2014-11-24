@@ -38,4 +38,4 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 }
 ```  
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-v1.2.jar
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-v1.2.1.jar
