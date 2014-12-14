@@ -159,7 +159,7 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 
 # The library contains references to newer platform versions.
 # Don't warn about those in case this app is linking against an older
-# platform version.  We know about them, and they are safe.
+# platform version. We know about them, and they are safe.
 -dontwarn in.ubee.**
 -dontwarn com.inlocomedia.**
 
