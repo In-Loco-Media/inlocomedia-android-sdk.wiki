@@ -155,13 +155,14 @@ Proguard
 ---
 If you ofuscate your code with proguard, remember to put those lines in your proguard.cfg file:
 
+```xml
+
 # The library contains references to newer platform versions.
 # Don't warn about those in case this app is linking against an older
 # platform version.  We know about them, and they are safe.
 -dontwarn in.ubee.**
 -dontwarn com.inlocomedia.**
 
-```xml
 -keep public class in.ubee.**
 -keepclassmembers public class in.ubee.* {
     *;
