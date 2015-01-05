@@ -17,7 +17,7 @@ The integration is simple:
 
 3. Add an AdMob Custom Event
 --
-Add a new custom event (click [here] [custom_event_guide] for the steps to create the custom event) in the AdMob Web Interface with these attributes:
+Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with these attributes:
 - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
 - Label: **InLocoMedia**
 
