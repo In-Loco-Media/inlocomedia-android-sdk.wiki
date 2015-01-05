@@ -17,7 +17,7 @@ The integration is simple:
 
 3. Add an AdMob Custom Event
 --
-Add a new custom event in the AdMob Web Interface with these attributes:
+Add a new custom event (click [here] [custom_event_guide] for the steps to create the custom event) in the AdMob Web Interface with these attributes:
 - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
 - Label: **InLocoMedia**
 
@@ -51,3 +51,4 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.1.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
+[custom_event_guide]: https://support.google.com/admob/v2/answer/3083407
