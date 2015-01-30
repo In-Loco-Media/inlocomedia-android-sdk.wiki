@@ -172,32 +172,4 @@ advertisementView.setLoadOnAttach(true);
 >     app:ubAutoRefreshInterval="disabled"/> 
 > ```
 
-## How to use the SDK with another AdNetwork
-
-If you intend to use another ad network when Ubee cannot fill the requested target (or in another error to your choice), you must notify the *AdvertisementView* to destroy and remove it from the window.
-```java 
-advertisementView.setAdListener(new AdViewListener() {
- 
-    @Override
-    public void onAdViewReady(AdView adView) {
-        //The advertisement was completed and will be shown on the screen
-    }
-    
-    @Override
-    public void onAdError(final AdView adView, final AdError error) {
-        if (error != AdError.NETWORK_NOT_AVAILABLE) {
-            adView.onDestroy();
-            parent.removeView(adView);
-            
-            //Load the advertisement from another AdNetwork
-        }
-    }
-});
-```
-> If you are going to use another AdNetwork, you should reduce the timeout to avoid situations where the connection is bad and there is no advertisement to fill.
-```java
-AdvertisementView advertisementView = [...];
-advertisementView.setTimeout(AdvertisementView.TIMEOUT_MIN);
-```
-
 [smart_banner_example]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/smart_banner_example.png
