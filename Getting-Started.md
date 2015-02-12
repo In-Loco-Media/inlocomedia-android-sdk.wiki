@@ -2,21 +2,27 @@
 ---
 Create your application [**here**] [create_app] (You will need to have an account to do that).
 
-2. Download SDK and Dependencies
+2.1) Include SDK on Android Studio
 ---
-Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
 
-#### Dependencies 
-- Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
-- Google Protocol Buffers v2.5.0 *(Already included on the InLocoMedia Android SDK)*
-- Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
+- Include the following line to your build.gradle file
+```groovy
+    compile 'com.inlocomedia.android:android-sdk:1.7.+'
+```
+- Include the dependencies
+```
+compile 'com.android.support:support-v4:21.0.+'
+compile 'com.google.android.gms:play-services-ads:6.5.87'
+```
 
-3. Integrating SDK
+2.2) Include SDK on Eclipse
 ---
-### Eclipse:
+
+1. Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
+
 1. Select **File > Import**.
 2. Select **Existing Android Code Into Workspace** and click **Next**.
-3. Browse to the *inlocomedia-android-sdk* folder.
+3. Browse to the *inlocomedia-android-sdk/sdk/* folder.
 4. Click Finish to import the project. You should now see a new project titled *inlocomedia-android-sdk*.
 
 You now have a library project for the InLocoMedia SDK that you can use with one or more application projects.
@@ -26,34 +32,22 @@ Add the library to your application project:
 1. In the Project Explorer, right-click your project and select **Properties**.
 2. In the category panel on the left side of the dialog, select **Android**.
 3. In the Library pane, click the **Add** button.
-4. Select the *ubee-android-sdk* library project and click **OK**.
+4. Select the *inlocomedia-android-sdk* library project and click **OK**.
 5. In the properties window, click **OK**.
 
-> We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, which is on your folder libs/android-support-v4.jar
+> We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is on your folder libs/android-support-v4.jar.
 
-### Android Studio:
-Currently not available on the maven repository.
+#### Dependencies 
+- Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
+- Google Protocol Buffers v2.5.0 *(Already included on the InLocoMedia Android SDK)*
+- Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
 
-1. On your *settings.gradle* file, add the following lines:
- ```groovy
- include ':inlocomedia-android-sdk'
- project(":inlocomedia-android-sdk").projectDir = file("<Path_To_The_SDK>/inlocomedia-android-sdk")
- ```
- > If you don't have it the settings.gradle, just create it on the root of your project
-
-2. In the *dependencies* section of your *build.gradle* file, add the following line:
- ```groovy
- dependencies {
-     [...]
-     compile project(':inlocomedia-android-sdk')
- }
- ```
-
-### AndroidManifest.xml
+3) Update your AndroidManifest.xml
+---
+ 
 Add the following permissions to your manifest file:
 ```xml
 <manifest>
-    <!-- These permissions are mandatory to run the SDK -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
@@ -75,7 +69,7 @@ Adding the following Activity and Service to your manifest file:
 </application>
 ```
 
-4. Integrating Google Play Services SDK
+4. Include Google Play Services SDK
 ---
 Add the Google Play Services SDK to your application project.
 
@@ -131,7 +125,7 @@ options.setLogEnabled(true);
 ```  
 
 Advertisement Types
-===
+---
 Currently, the SDK offers 4 types of mobile advertisement:
 
 1. [**Display Ads**] [display_ads]
@@ -146,7 +140,7 @@ Currently, the SDK offers 4 types of mobile advertisement:
 
 Sample
 ---
-* View the example project [**here**] [ads_demo_project]
+* View the sample project [**here**] [ads_demo_project]
 
 Proguard
 ---
@@ -191,6 +185,6 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 
 [android_support_library]: http://developer.android.com/tools/support-library/setup.html
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
-[ads_demo_project]: https://github.com/ubee/ubee-ads-example
+[ads_demo_project]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/tree/master/samples/inlocomedia-ads-example
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
   
