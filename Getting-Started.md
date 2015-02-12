@@ -2,7 +2,7 @@
 ---
 Create your application [**here**] [create_app] (You will need to have an account to do that).
 
-2.1) Include SDK on Android Studio
+2.1 Include SDK on Android Studio
 ---
 
 - Include the following line to your build.gradle file
@@ -15,25 +15,25 @@ compile 'com.android.support:support-v4:21.0.+'
 compile 'com.google.android.gms:play-services-ads:6.5.87'
 ```
 
-2.2) Include SDK on Eclipse
+2.2 Include SDK on Eclipse
 ---
 
-1. Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
+- Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
 
-1. Select **File > Import**.
-2. Select **Existing Android Code Into Workspace** and click **Next**.
-3. Browse to the *inlocomedia-android-sdk/sdk/* folder.
-4. Click Finish to import the project. You should now see a new project titled *inlocomedia-android-sdk*.
+- Select **File > Import**.
+- Select **Existing Android Code Into Workspace** and click **Next**.
+- Browse to the *inlocomedia-android-sdk/sdk/* folder.
+- Click Finish to import the project. You should now see a new project titled *inlocomedia-android-sdk*.
 
 You now have a library project for the InLocoMedia SDK that you can use with one or more application projects.
 
 Add the library to your application project:
 
-1. In the Project Explorer, right-click your project and select **Properties**.
-2. In the category panel on the left side of the dialog, select **Android**.
-3. In the Library pane, click the **Add** button.
-4. Select the *inlocomedia-android-sdk* library project and click **OK**.
-5. In the properties window, click **OK**.
+- In the Project Explorer, right-click your project and select **Properties**.
+- In the category panel on the left side of the dialog, select **Android**.
+- In the Library pane, click the **Add** button.
+- Select the *inlocomedia-android-sdk* library project and click **OK**.
+- In the properties window, click **OK**.
 
 > We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is on your folder libs/android-support-v4.jar.
 
