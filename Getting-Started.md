@@ -2,7 +2,7 @@
 ---
 Create your application [**here**] [create_app] (You will need to have an account to do that).
 
-2.a. Include SDK on Android Studio
+2a. Include SDK on Android Studio
 ---
 
 - Include the following line to your build.gradle file
@@ -15,7 +15,7 @@ compile 'com.android.support:support-v4:21.0.+'
 compile 'com.google.android.gms:play-services-ads:6.5.87'
 ```
 
-2.b. Include SDK on Eclipse
+2b. Include SDK on Eclipse
 ---
 
 - Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
