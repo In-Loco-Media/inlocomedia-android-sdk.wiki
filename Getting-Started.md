@@ -42,7 +42,7 @@ Add the library to your application project:
 - Google Protocol Buffers v2.5.0 *(Already included on the InLocoMedia Android SDK)*
 - Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
 
-3) Update your AndroidManifest.xml
+3. Update your AndroidManifest.xml
 ---
  
 Add the following permissions to your manifest file:
