@@ -35,7 +35,7 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 
 Proguard
 ---
-Check [here][proguard] for the proguard configurations
+Check [here][proguard] for the necessary proguard exceptions that are needed
 
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.1.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
