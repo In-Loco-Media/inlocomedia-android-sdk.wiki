@@ -35,20 +35,9 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 
 Proguard
 ---
-
-If you ofuscate your code with proguard, remember to put those lines in your proguard.cfg file:
-```xml
--keep public class in.ubee.**
--keepclassmembers public class in.ubee.* {
-    *;
-}
-
--keep public class com.inlocomedia.**
--keepclassmembers public class com.inlocomedia.* {
-    *;
-}
-```  
+Check [here][proguard] for the proguard configurations
 
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.1.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
 [custom_event_guide]: https://support.google.com/admob/v2/answer/3083407
+[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
