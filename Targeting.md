@@ -23,7 +23,7 @@ We estimate most of the data but if you wish to set some information, you just n
 ```java
     AdRequest adRequest = new AdRequest();
     UserProfile profile = new UserProfile(<age>, <Gender.MALE | Gender.FEMALE | Gender.UNDEFINED>);
-    adRequest.setUserProfile(new UserProfile(10, UserProfile.Gender.MALE));
+    adRequest.setUserProfile(profile);
     adRequest.saveAsDefaultRequest(context);
 ```
 
