@@ -31,5 +31,5 @@ Add a new Custom Native Network in the MoPub Web Interface:
 
 > See the list of supported ad sizes in **[[Display Ads|Display-Ads#types]]**.
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.1.jar
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
 [add_custom_native_network]: https://s3.amazonaws.com/mobile-api/InLocoMedia-Mediation/docs/add-custom-native-network.jpg
