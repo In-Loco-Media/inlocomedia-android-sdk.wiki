@@ -1,8 +1,10 @@
 1. Register your App
----
+===
 Create your application [**here**] [create_app] (You will need to have an account to do that).
 
-2a. Include SDK on Android Studio
+2. Adding the SDK to your project
+===
+2a. Using Android Studio
 ---
 
 - Include the following line to your build.gradle file
@@ -15,7 +17,7 @@ compile 'com.android.support:support-v4:21.0.+'
 compile 'com.google.android.gms:play-services-ads:6.5.87'
 ```
 
-2b. Include SDK on Eclipse
+2b. Using Eclipse
 ---
 
 - Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
@@ -43,7 +45,7 @@ Add the library to your application project:
 - Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
 
 3. Update your AndroidManifest.xml
----
+===
  
 Add the following permissions to your manifest file:
 ```xml
@@ -70,7 +72,7 @@ Adding the following Activity and Service to your manifest file:
 ```
 
 4. Include Google Play Services SDK
----
+===
 Add the Google Play Services SDK to your application project.
 
 ```xml
@@ -84,8 +86,8 @@ Add the Google Play Services SDK to your application project.
 
 > If you need some help, see the official [**documentation**] [google_play_services_doc] to integrate the Google Play Services SDK.
 
-5. Initializating SDK
----
+5. Initializating
+===
 You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [application_list].
 Just add the lines below in the onCreate method of your main activity:
 ```java
@@ -106,41 +108,41 @@ public class MainActivity extends Activity {
 }
 ```
 
-Enable development
----
-- You can enable the development mode by the **setDevelopmentEnvironment(boolean enabled)** method in the **UbeeOptions**.
-- If enabled, the server will send only test banners.
+Testing
+===
+- You can enable the development mode by the **setDevelopmentEnvironment(boolean enabled)** method in the **UbeeOptions**. In this state, only demonstration advertisements will be sent.
 ```java
 UbeeOptions options = UbeeOptions.getInstance(context); 
 options.setDevelopmentEnvironment(true);
-```  
+```
+> Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
 
-Verbose Mode
----
-- You can enable the verbose mode by the **setLogEnabled(boolean enabled)** method in the **UbeeOptions**.
-- If enabled, all the log messages will be written in the Console with the tag InLocoMedia.
-```java
-UbeeOptions options = UbeeOptions.getInstance(context); 
-options.setLogEnabled(true);
-```  
-
-Advertisement Types
----
-Currently, the SDK offers 4 types of mobile advertisement:
+Displaying Ads
+===
+Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the ad types bellow:
 
 1. [**Display Ads**] [display_ads]
-2. [**Native Ads**] [native_ads]
-3. [**Notification Ads**] [notification_ads]
-4. [**Interstitial Ads**] [interstitial_ads]
+2. [**Interstitial Ads**] [interstitial_ads]
+3. [**Native Ads**] [native_ads]
+43. [**Notification Ads**] [notification_ads]
 
 [native_ads]: Native-Ads
 [display_ads]: Display-Ads
 [notification_ads]: Notification-Ads
 [interstitial_ads]: Interstitial-Ads
 
-Sample
+Verbose Mode
+===
+- You can enable the verbose mode by the **setLogEnabled(boolean enabled)** method in the **UbeeOptions**.
+- If enabled, all the log messages will be written in the Console with the tag InLocoMedia.
+```java
+UbeeOptions options = UbeeOptions.getInstance(context); 
+options.setLogEnabled(true);
+```
+
+Samples
 ---
-* View the sample project [**here**] [ads_demo_project]
+* See the Example Project (It's already included on this repository, it's at samples/samples/inlocomedia-ads-example)
 
 Proguard
 ---
@@ -187,4 +189,4 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
 [ads_demo_project]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/tree/master/samples/inlocomedia-ads-example
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
-  
+
