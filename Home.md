@@ -27,11 +27,11 @@ Do you use one of these platforms?
 ### Advertisements List
  - **[[Ads Feed|Ads-Feed]]**
 
-### Targetting
+### Targeting
 In this section you will learn how to manipulate the target we will use to choose the advertisement.
 
 Currently configurable features:
-- **[[User Profile|Targetting#user-profile]]**
+- **[[User Profile|Targeting#user-profile]]**
 
 ## Analytics
 - [**InLocoMedia Analytics**] (Analytics)
