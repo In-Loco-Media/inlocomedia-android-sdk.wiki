@@ -32,10 +32,10 @@ Quickstart
 ---
 
 ```java 
-AdvertisementView advertisementView = new AdvertisementView(context);
-advertisementView.setType(AdType.DISPLAY_BANNER_SMALL);
-parent.addView(advertisementView);
-advertisementView.loadAd();
+AdView adView = new AdView(context);
+adView.setType(AdType.DISPLAY_BANNER_SMALL);
+parent.addView(adView);
+adView.loadAd();
 ```
 
 ### Using XML
@@ -51,7 +51,7 @@ The view will stay hidden (View.GONE) until the ad is loaded.
 
     <!-- Your layout -->
 
-    <in.ubee.android.view.AdvertisementView
+    <in.ubee.api.ads.AdView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         app:ubLoadOnAttach="true"
@@ -67,8 +67,8 @@ You need notify the Activity lifecycle events for *AdvertisementView* internal c
 @Override
 public void onResume() {
     super.onResume();
-    if (advertisementView != null) {
-      advertisementView.onResume();
+    if (adView != null) {
+      adView.onResume();
     }
 } 
 
@@ -82,8 +82,8 @@ public void onPause() {
 
 @Override
 public void onDestroy() {
-    if (advertisementView != null) {
-      advertisementView.onDestroy();
+    if (adView != null) {
+      adView.onDestroy();
     }
     super.onDestroy();
 }
@@ -92,9 +92,9 @@ public void onDestroy() {
 
 AdvertisementView load Listener
 ===
-If you wish to receive the callback operations, add an **AdViewListener** to your *AdvertisementView*:
+If you wish to receive the callback operations, add an **AdViewListener** to your *AdView*:
 ```java 
-advertisementView.setAdListener(new AdViewListener() {
+adView.setAdListener(new AdViewListener() {
  
     @Override
     public void onAdViewReady(AdView adView) {
@@ -107,18 +107,15 @@ advertisementView.setAdListener(new AdViewListener() {
     }
 });
 ```
-> **Attention!** You must set the *AdViewListener* before the *AdvertisementView* is loaded. 
-> If you load the view from the xml, you must not enable the **loadOnAtatch** option to ensure that the *AdvertisementView* won't load before the *setAdListener()* is called.
+> **Attention!** You must set the *AdViewListener* before the *AdView* is loaded. 
+> If you load the view from the xml, you must not enable the **loadOnAtatch** option to ensure that the *AdView* won't load before the *setAdListener()* is called.
 
 Aditional Configuration Parameters
 ---
 
 
-- **AutoRefresh**: The *AdvertisementView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
+- **AutoRefresh**: The *AdView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
     > Default Value: 30 seconds refresh time.
-
-- **Timeout**: You can set a timeout in seconds to advertisement requests.
-    > Default Value: 20 seconds
 
 - **LoadOnAttach**: Enable the *AdvertisementView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: false
@@ -126,29 +123,24 @@ Aditional Configuration Parameters
 ## Usage:
 
 ```java 
-AdvertisementView advertisementView = [...];
+AdView adView = [...];
 
 //Auto Refresh
-advertisementView.setAutoRefreshInterval(AdvertisementView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
-
-//Timeout 
-advertisementView.setTimeout(AdvertisementView.TIMEOUT_DEFAULT);
+adView.setAutoRefreshInterval(AdView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
 
 //Load on Attach
-advertisementView.setLoadOnAttach(true);
+adView.setLoadOnAttach(true);
 [...]
 ```
 
 ### Using XML
 ```xml
-<in.ubee.android.view.AdvertisementView
+<in.ubee.api.ads.AdView
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     app:ubAdType="display_full_screen"
     
     app:ubAutoRefreshInterval="min_interval"
-    
-    app:ubTimeout="default_timeout"
     
     app:ubLoadOnAttach="true"
     />
@@ -157,15 +149,15 @@ advertisementView.setLoadOnAttach(true);
 > You can also disable the AutoRefresh feature. For that, just use the code bellow
 
 > ```java 
-> AdvertisementView advertisementView = [...];
-> advertisementView.setAutoRefreshDisabled();
+> AdView adView = [...];
+> adView.setAutoRefreshDisabled();
 > [...]
 > ```
 
 > **Using XML**:
 
 > ```xml
-> <in.ubee.android.view.AdvertisementView
+> <in.ubee.api.ads.AdView
 >     android:layout_width="wrap_content"
 >     android:layout_height="wrap_content"
 >     app:ubAdType="display_full_screen"
