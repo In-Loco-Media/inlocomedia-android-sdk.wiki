@@ -100,7 +100,7 @@ public void onDestroy() {
 
 AdView load Listener
 ---
-If you wish to receive the callback operations, add an **AdViewListener** to your *AdvertisementView*:
+If you wish to receive the callback operations, add an **AdViewListener** to your *AdView*:
 ```java 
 adView.setAdListener(new AdViewListener() {
  
@@ -199,7 +199,7 @@ Aditional Configuration Parameters
 AdView adView = [...];
 
 //Auto Refresh
-adView.setAutoRefreshInterval(AdvertisementView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
+adView.setAutoRefreshInterval(AdView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
 
 //Load on Attach
 adView.setLoadOnAttach(true);
