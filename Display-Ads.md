@@ -40,7 +40,7 @@ adView.loadAd();
 
 ### Using XML
 
-You just need to add a **AdvertisementView** in your xml layout and select the **type**.
+You just need to add a **AdView** in your xml layout and select the **type**.
 The view will stay hidden (View.GONE) until the ad is loaded.
 ```xml
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -62,7 +62,7 @@ The view will stay hidden (View.GONE) until the ad is loaded.
 >**Attention!** You need to define the *xmlns:app="http://schemas.android.com/apk/res-auto"* namespace to access the *app:type* attribute. 
 
 ## Notify Activity Lifecycle Events
-You need notify the Activity lifecycle events for *AdvertisementView* internal control.
+You need notify the Activity lifecycle events for *AdView* internal control.
 ```java
 @Override
 public void onResume() {
@@ -74,8 +74,8 @@ public void onResume() {
 
 @Override
 public void onPause() {
-    if (advertisementView != null) {
-      advertisementView.onPause();
+    if (adView != null) {
+      adView.onPause();
     }
     super.onPause();
 }
@@ -90,7 +90,7 @@ public void onDestroy() {
 ```
 
 
-AdvertisementView load Listener
+AdView load Listener
 ===
 If you wish to receive the callback operations, add an **AdViewListener** to your *AdView*:
 ```java 
@@ -117,7 +117,7 @@ Aditional Configuration Parameters
 - **AutoRefresh**: The *AdView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
     > Default Value: 30 seconds refresh time.
 
-- **LoadOnAttach**: Enable the *AdvertisementView* to load a new advertisement automatically when it's attached to the window.
+- **LoadOnAttach**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: false
 
 ## Usage:
