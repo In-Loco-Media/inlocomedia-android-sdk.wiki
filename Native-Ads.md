@@ -28,10 +28,10 @@ Types
 
 Quickstart
 ---
-To use Native ads you just need to create an **AdvertisementView** xml file, select the **type**, and set it's style.
+To use Native ads you just need to create an **AdView** xml file, select the **type**, and set it's style.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<in.ubee.android.view.AdvertisementView xmlns:android="http://schemas.android.com/apk/res/android"
+<in.ubee.api.ads.AdView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res/in.ubee.ads.example"
     style="@style/UBNativeAd"
     android:layout_width="wrap_content"
@@ -43,14 +43,14 @@ To use Native ads you just need to create an **AdvertisementView** xml file, sel
 
 ```java 
 LayoutInflater inflater = LayoutInflater.from(context);
-AdvertisementView advertisementView = (AdvertisementView) inflater.inflate(R.layout.native_small_list, null);
-advertisementView.loadAd();
-parent.addView(advertisementView);
+AdView adView = (AdView) inflater.inflate(R.layout.native_small_list, null);
+adView.loadAd();
+parent.addView(adView);
 ```
 
 ### Using XML
 
-To use Native ads you just need to add an **AdvertisementView** in your xml layout and select the **type**.
+To use Native ads you just need to add an **AdView** in your xml layout and select the **type**.
 ```xml
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -60,7 +60,7 @@ To use Native ads you just need to add an **AdvertisementView** in your xml layo
 
      <!-- Your Layout -->
 
-    <in.ubee.android.view.AdvertisementView
+    <in.ubee.api.ads.AdView 
         style="@style/UBNativeAd"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -71,38 +71,38 @@ To use Native ads you just need to add an **AdvertisementView** in your xml layo
 
 Notify Activity Lifecycle Events
 ---
-You need notify the Activity lifecycle events to *AdvertisementView* for internal control.
+You need notify the Activity lifecycle events to *AdView* for internal control.
 ```java
 @Override
 public void onResume() {
     super.onResume();
-    if (advertisementView != null) {
-      advertisementView.onResume();
+    if (adView != null) {
+       adView.onResume();
     }
 } 
 
 @Override
 public void onPause() {
-    if (advertisementView != null) {
-      advertisementView.onPause();
+    if (adView != null) {
+       adView.onPause();
     }
     super.onPause();
 }
 
 @Override
 public void onDestroy() {
-    if (advertisementView != null) {
-      advertisementView.onDestroy();
+    if (adView != null) {
+       adView.onDestroy();
     }
     super.onDestroy();
 }
 ```
 
-AdvertisementView load Listener
+AdView load Listener
 ---
 If you wish to receive the callback operations, add an **AdViewListener** to your *AdvertisementView*:
 ```java 
-advertisementView.setAdListener(new AdViewListener() {
+adView.setAdListener(new AdViewListener() {
  
     @Override
     public void onAdViewReady(AdView adView) {
@@ -115,14 +115,14 @@ advertisementView.setAdListener(new AdViewListener() {
     }
 });
 ```
-> **Attention!** You must set the *AdViewListener* before the *AdvertisementView* is loaded. 
-> If you load the view from the xml, you must not enable the **loadOnAtatch** option to ensure that the *AdvertisementView* won't load before the *setAdListener()* is called.
+> **Attention!** You must set the *AdViewListener* before the *AdView* is loaded. 
+> If you load the view from the xml, you must not enable the **loadOnAtatch** option to ensure that the *AdView* won't load before the *setAdListener()* is called.
 
 Styling
 ---
 The main advantage of Native ads is that you can stylize the advertisement as you want.
 
-To do this, you have to create a style resource to set the *AdvertisementView* attributes. In the following example, you see all attributes that you can stylize, which already exists on the Library Project. 
+To do this, you have to create a style resource to set the *AdView* attributes. In the following example, you see all attributes that you can stylize, which already exists on the Library Project. 
 ```xml
 <style name="UBNativeAd" parent="@android:style/Widget">
         <item name="android:background">@android:color/white</item>
@@ -187,34 +187,28 @@ To do this, you have to create a style resource to set the *AdvertisementView* a
 Aditional Configuration Parameters
 ---
 
-- **AutoRefresh**: The *AdvertisementView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
+- **AutoRefresh**: The *AdView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
     > Default Value: 30 seconds refresh time.
 
-- **Timeout**: You can set a timeout in seconds to advertisement requests.
-    > Default Value: 20 seconds
-
-- **LoadOnAttach**: Enable the *AdvertismentView* to load a new advertisement automatically when it's attached to the window.
+- **LoadOnAttach**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: false
 
 ## Usage:
 
 ```java 
-AdvertisementView advertisementView = [...];
+AdView adView = [...];
 
 //Auto Refresh
-advertisementView.setAutoRefreshInterval(AdvertisementView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
-
-//Timeout 
-advertisementView.setTimeout(AdvertisementView.TIMEOUT_DEFAULT);
+adView.setAutoRefreshInterval(AdvertisementView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
 
 //Load on Attach
-advertisementView.setLoadOnAttach(true);
+adView.setLoadOnAttach(true);
 [...]
 ```
 
 ### Using XML
 ```xml
-<in.ubee.android.view.AdvertisementView
+<in.ubee.api.ads.AdView
     style="@style/UBNativeAd"
     app:ubAdType="native_small"
     android:layout_width="wrap_content"
@@ -231,15 +225,15 @@ advertisementView.setLoadOnAttach(true);
 > You can also disable the AutoRefresh feature. For that, just use the code bellow
 
 > ```java 
-> AdvertisementView advertisementView = [...];
-> advertisementView.setAutoRefreshDisabled();
+> AdView adView = [...];
+> adView.setAutoRefreshDisabled();
 > [...]
 > ```
 
 > **Using XML**:
 
 > ```xml
-> <in.ubee.android.view.AdvertisementView
+> <in.ubee.api.ads.AdView
 >     style="@style/UBNativeAd"
 >     app:ubAdType="native_small"
 >     android:layout_width="wrap_content"
@@ -249,7 +243,7 @@ advertisementView.setLoadOnAttach(true);
 > ```
 
 
-<in.ubee.android.view.AdvertisementView
+<in.ubee.api.ads.AdView
     style="@style/UBNativeAd"
     app:ubAdType="native_small"
     android:layout_width="wrap_content"
