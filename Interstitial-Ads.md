@@ -5,7 +5,7 @@ A InterstitialAd is an advertisement that will fill the screen with its content.
 ### Quick usage:
 
 ```java
-InterstitialAd interstitialAd = new InterstitialAd(InterstitialAdActivity.this);
+InterstitialAd interstitialAd = new InterstitialAd(context);
 interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
 
     @Override
