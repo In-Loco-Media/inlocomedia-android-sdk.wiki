@@ -46,7 +46,8 @@ Aditional Configuration Parameters
 AdvertisementView advertisementView = [...];
 
 //Timeout 
-advertisementView.setTimeout(AdvertisementView.TIMEOUT_DEFAULT);
+int timeoutInSeconds = 5;
+advertisementView.setRequestTimeout(timeoutInSeconds);
 
 [...]
 ```
