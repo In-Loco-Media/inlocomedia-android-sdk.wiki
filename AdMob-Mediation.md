@@ -45,7 +45,12 @@ Supported Formats.
 2. Deactivate the AdMob test id, otherwise no mediation call will be made.
 3. After that, you shall see the InLocoMedia testing banner. At this point, the integration was successfully finished.
 
-5. Supported media formats
+5. Proguard
+===
+Check [here][proguard] for the proguard exceptions that are needed
+
+
+6. Supported media formats
 ===
 The **InLocoMediaAdapter** supports the following AdMob formats:
 - Standard Banner
@@ -54,10 +59,6 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 - IAB Leaderboard
 - Smart Banner
 - InterstitialAd
-
-5. Proguard
-===
-Check [here][proguard] for the proguard exceptions that are needed
 
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.2.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
