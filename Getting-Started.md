@@ -116,7 +116,7 @@ public class MainActivity extends Activity {
 }
 ```
 
-Testing
+6. Testing
 ===
 - You can enable the development mode by the **setDevelopmentEnvironment(boolean enabled)** method in the **UbeeOptions**. In this state, only demonstration advertisements will be sent.
 ```java
@@ -124,6 +124,26 @@ UbeeOptions options = UbeeOptions.getInstance(context);
 options.setDevelopmentEnvironment(true);
 ```
 > Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
+
+7. Your first AdView
+===
+Include your first AdView to your application, to be sure that the integration is successfully finished. 
+
+Do not forget to set it in the development environment as shown above.
+
+``` java
+AdView adView = new AdView(context);
+adView.setType(AdType.DISPLAY_BANNER_SMALL);
+adView.loadAd();
+parent.addView(adView);
+```
+
+> After that, you shall see the banner on your screen, and it will indicate that the integration is successfully finished.
+
+> If the banner isn't shown, you may look in your app log, under the tag **'InLocoMedia'**, since any issue will be shown there,
+
+
+
 
 Displaying Ads
 ===
