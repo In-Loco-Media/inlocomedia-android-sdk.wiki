@@ -3,7 +3,7 @@ Mediation is a feature that lets you serve ads to your apps from multiple source
 If you already use AdMob in your app, all you will need to do is initialize our SDK, include our adapters for AdMob network and set the configuration on the AdMob page. 
 After that, all calls for each AdUnit configured will also use InLocoMedia ads.
 
-Follow the next instructions to integrate the InLocoMedia to your AdMob Mediation:
+Follow the next instructions to integrate the InLocoMedia SDK using the AdMob Mediation:
 
 1. Integrate InLocoMedia SDK
 ====
