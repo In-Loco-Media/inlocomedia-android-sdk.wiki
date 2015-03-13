@@ -27,17 +27,17 @@ The integration is simple:
 5. Click **+ New ad network**.
 6. Click **+ Custom event**.
 7. Fill the fields with the following attributes:
+   - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
+   - Label: **InLocoMedia**
 
-- Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
-- Label: **InLocoMedia**
-
-![add_custom_event]
-
+   ![add_custom_event]
 8. Click **Continue**.
 9. Allocate traffic by entering an eCPM value for the custom event. Put the recommended values for the specific AdUnit type (One for banners and other for Interstitial)
 
 > If you have any doubts on creating the Custom Event, click [here] [custom_event_guide]
-Supported Formats 
+Supported Formats.
+
+> Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner
 
 4. Testing
 ===
@@ -45,7 +45,7 @@ Supported Formats
 2. Deactivate the AdMob test id, otherwise no mediation call will be made.
 3. After that, you shall see the InLocoMedia testing banner. At this point, the integration was successfully finished.
 
-4. Supported media formats
+5. Supported media formats
 ===
 The **InLocoMediaAdapter** supports the following AdMob formats:
 - Standard Banner
