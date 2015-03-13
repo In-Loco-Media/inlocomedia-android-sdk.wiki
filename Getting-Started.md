@@ -116,7 +116,7 @@ public class MainActivity extends Activity {
 }
 ```
 
-6. Testing
+Testing
 ===
 - You can enable the development mode by the **setDevelopmentEnvironment(boolean enabled)** method in the **UbeeOptions**. In this state, only demonstration advertisements will be sent.
 ```java
@@ -125,7 +125,7 @@ options.setDevelopmentEnvironment(true);
 ```
 > Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
 
-7. Your first AdView
+Your first AdView
 ===
 Include your first AdView to your application, to be sure that the integration is successfully finished. 
 
