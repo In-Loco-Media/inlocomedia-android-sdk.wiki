@@ -3,43 +3,49 @@ Mediation is a feature that lets you serve ads to your apps from multiple source
 If you already use AdMob in your app, all you will need to do is initialize our SDK, include our adapters for AdMob network and set the configuration on the ADMob page. 
 After that, all calls for each AdUnit configured will also use InLocoMedia ads.
 
-Integration to AdMob
-===
-Follow the next instructions to integrate the InLocoMedia to AdMob Mediation in your project:
+Follow the next instructions to integrate the InLocoMedia to your AdMob Mediation:
 
 1. Integrate InLocoMedia SDK
----
+====
 Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
 
-2. Integrate InLocoMedia Adapters
----
-The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMedia for the main Ad Mediation Platforms. 
+2. Include InLocoMedia Adapters
+===
+The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters for the AdMob mediation.
 
 The integration is simple:
 
  1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters-jar];
  2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
- 3. Select your application from the All apps list on the left-hand side.
- 4. Click Edit mediation to the right of the ad unit you want to modify.
-![edit_mediation]
- 5. Click + New ad network.
- 6. Add ad network(s).
 
 3. Add an AdMob Custom Event
---
-Sign in to your AdMob account at https://apps.admob.com[admob]
-Click the Monetize tab.
-Select your application from the All apps list on the left-hand side.
-Click Edit mediation to the right of the ad unit you want to modify.
+===
+1. **Sign in** to your AdMob account at https://apps.admob.com[admob]
+2. Click the **Monetize** tab.
+3. Under **All apps** on the left-hand side, select the app you want to update.
+4. Click **Edit mediation** to the right of the ad unit you want to modify.
+5. Click **+ New ad network**.
+6. Click **+ Custom event**.
+7. Fill the fields with the following attributes:
 
-
-Add a new [custom event] [custom_event_guide] in the AdMob Web Interface with these attributes:
 - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
 - Label: **InLocoMedia**
 
 ![add_custom_event]
 
-Supported Formats
+8. Click **Continue**.
+9. Allocate traffic by entering an eCPM value for the custom event. Put the recommended values for the specific AdUnit type (One for banners and other for Interstitial)
+
+> If you have any doubts on creating the Custom Event, click [here] [custom_event_guide]
+Supported Formats 
+
+4. Testing
+===
+1. Activate the [InLocoMedia develop mode] [testing].
+2. Deactivate the AdMob test id, otherwise no mediation call will be made.
+3. After that, you shall see the InLocoMedia testing banner. At this point, the integration was successfully finished.
+
+4. Supported media formats
 ===
 The **InLocoMediaAdapter** supports the following AdMob formats:
 - Standard Banner
@@ -49,9 +55,9 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 - Smart Banner
 - InterstitialAd
 
-Proguard
----
-Check [here][proguard] for the necessary proguard exceptions that are needed
+5. Proguard
+===
+Check [here][proguard] for the proguard exceptions that are needed
 
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.2.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
@@ -59,3 +65,4 @@ Check [here][proguard] for the necessary proguard exceptions that are needed
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [admob]: https://apps.admob.com/
 [edit_mediation]: sasd
+[testing]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing
