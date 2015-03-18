@@ -97,5 +97,5 @@ request.setNotificationIconResourceId(iconResourceId);
 request.setSoundEnabled(soundEnabled);
 request.setVibrationEnabled(vibrationEnabled);
 
-Ubee.setNotificationAdRequest(request);
+Ubee.setNotificationAdRequest(context, request);
 ```
