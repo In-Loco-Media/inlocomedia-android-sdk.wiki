@@ -91,7 +91,7 @@ Usage
 ---
 
 ```java
-NotificationAdRequest *request = new NotificationAdRequest
+NotificationAdRequest request = new NotificationAdRequest
 
 request.setNotificationIconResourceId(iconResourceId);
 request.setSoundEnabled(soundEnabled);
