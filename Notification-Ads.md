@@ -79,10 +79,6 @@ Some parameters are customizable for the notification request/exibition.
 - **Notification Icon Resource Id**: This paramater sets the small icon that will be shown on the notification bar. If no icon is set, it will show the default android logo.
     > - Default Value: Android's default launch icon logo
 
-- **Notification Interval In Minutes**: This parameter sets the interval between notifications to be shown on the user device. Use carefully. 
-    > - Default Value: 24 hours. 
-    > - Minimum Value: 30 minutes.
-
 - **Sound Enabled**: This parameter enable/disable the notification default alarm sound when it is shown.
     > - Default Value: true
 
@@ -98,7 +94,6 @@ Usage
 NotificationAdRequest *request = new NotificationAdRequest
 
 request.setNotificationIconResourceId(iconResourceId);
-request.setNoficationIntervalInMinutes(notificationInterval); //1h
 request.setSoundEnabled(soundEnabled);
 request.setVibrationEnabled(vibrationEnabled);
 
