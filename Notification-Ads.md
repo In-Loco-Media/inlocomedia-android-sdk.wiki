@@ -94,8 +94,8 @@ Usage
 NotificationAdRequest request = new NotificationAdRequest()
 
 request.setNotificationIconResourceId(iconResourceId);
-request.setSoundEnabled(soundEnabled);
-request.setVibrationEnabled(vibrationEnabled);
+request.setSoundEnabled(true | false);
+request.setVibrationEnabled(true | false);
 
 Ubee.setNotificationAdRequest(context, request);
 ```
