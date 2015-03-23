@@ -20,9 +20,9 @@ Do you use one of these platforms?
 
 ### Available advertisements types:
 * **[[Display Ads|Display-Ads]]**: Image only advertisement in different sizes;
+* **[[Interstitial Ads|Interstitial-Ads]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it
 * **[[Native Ads|Native-Ads]]**: Custom advertisements, with multiple content that can be customized to the look and feel of your app;
 * **[[Notification Ads|Notification-Ads]]**: Notification ad that will be triggered when the user enter the targeted area.
-* **[[Interstitial Ads|Interstitial-Ads]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it
 
 ### Advertisements List
  - **[[Ads Feed|Ads-Feed]]**
