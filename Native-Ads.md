@@ -1,4 +1,5 @@
 Native ads are advertisements that allow you to customize it according the look and feel of your application.
+
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
 
 In general, native ads have the follow elements:
