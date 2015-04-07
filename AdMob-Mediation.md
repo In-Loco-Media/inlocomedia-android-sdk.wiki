@@ -20,7 +20,7 @@ The integration is simple:
 
 3. Add an AdMob Custom Event
 ===
-1. **Sign in** to your AdMob account at https://apps.admob.com[admob]
+1. **Sign in** to your [AdMob][admob] account.
 2. Click the **Monetize** tab.
 3. Under **All apps** on the left-hand side, select the app you want to update.
 4. Click **Edit mediation** to the right of the ad unit you want to modify.
