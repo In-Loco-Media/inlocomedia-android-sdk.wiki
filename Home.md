@@ -43,7 +43,7 @@ Currently configurable features:
    - Open the Android Studio.
    - Select: **Open an existing Android Studio Project**
    - Browse to the downloaded file folder **inlocomedia-android-sdk/**
-   - Select the build.gradle file
+   - Select the **build.gradle** file
    - A popup should be shown. Press **OK** to proceed.
    - You should have a Android Studio workspace with two sample projects. 
 
