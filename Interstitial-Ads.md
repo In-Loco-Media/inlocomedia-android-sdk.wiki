@@ -32,22 +32,3 @@ interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
 });
 interstitialAd.loadAd();
 ```
-
-
-Aditional Configuration Parameters
----
-
-- **Timeout**: You can set a timeout in seconds to request the ad. (Maximum time to check if there is any ad available)
-    > Default Value: 15 seconds
-
-## Usage:
-
-```java 
-AdvertisementView advertisementView = [...];
-
-//Timeout 
-int timeoutInSeconds = 5;
-advertisementView.setRequestTimeout(timeoutInSeconds);
-
-[...]
-```
