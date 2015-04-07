@@ -36,6 +36,16 @@ Currently configurable features:
 ## Analytics
 - [**InLocoMedia Analytics**] (Analytics)
 
+## Sample Projects:
+- This repository contains the sample projects. Currently only available for Android Studio.
+- To use it:
+   - Download this repository
+   - Open the Android Studio.
+   - Select: Open an existing Android Studio Project
+   - Browse to the downloaded file (inlocomedia-android-sdk)
+   - Select the build.gradle file
+   - A popup should be shown. Press **OK** to proceed.
+   - You should have a Android Studio workspace with two sample projects. 
 
 [In Loco Media]: http://inlocomedia.com
 [AdMob]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/admob_logo.png
