@@ -43,6 +43,7 @@ Supported Formats.
 ===
 1. Activate the [InLocoMedia develop mode] [testing].
 2. Deactivate the AdMob test id, otherwise no mediation call will be made.
+![admob_deactive_test]
 3. After that, you shall see the InLocoMedia testing banner. At this point, the integration was successfully finished.
 
 5. Proguard
@@ -62,6 +63,7 @@ The **InLocoMediaAdapter** supports the following AdMob formats:
 
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.3.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
+[admob_deactive_test]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/admob_deactive_test.png
 [custom_event_guide]: https://support.google.com/admob/v2/answer/3083407
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [admob]: https://apps.admob.com/
