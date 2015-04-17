@@ -42,7 +42,7 @@ Supported Formats.
 4. Testing
 ===
 1. Activate the [InLocoMedia develop mode] [testing].
-2. Deactivate the AdMob test id, otherwise no mediation call will be made.
+2. Deactivate your AdMob test device, otherwise no mediation call will be made.
 ![admob_deactive_test]
 3. After that, you shall see the InLocoMedia testing banner. At this point, the integration was successfully finished.
 
