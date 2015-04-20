@@ -55,7 +55,7 @@ The view will stay hidden (View.GONE) until the ad is loaded.
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         app:ubLoadOnAttach="true"
-        app:ubAdType="display_full_screen" />
+        app:ubAdType="display_banner_small" />
 </FrameLayout>
 ```
 
