@@ -38,6 +38,10 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 }
 ```  
 
+Compatibility
+===
+If you are having trouble, verify if you are using the correct mediation version for the current SDK you are using
+
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
