@@ -12,7 +12,7 @@ The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMe
 
 The integration is simple:
 
- 1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters-jar];
+ 1. Download the latest [**InLocoMedia Adapters Library**] [latest_library];
  2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
 
 3. Configuring the DFP
@@ -38,4 +38,13 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 }
 ```  
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.2.jar
+
+|     Mediation Version     |       SDK Version       |
+|---------------------------|-------------------------|
+|           [1.2.4]         |           1.8.+         |
+|       [1.2.1] ~ [1.2.3]   |        1.7~1.7.7        |
+
+[1.2.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.1/inlocomedia-adapters-admob-1.2.1.jar
+[1.2.3]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.3/inlocomedia-adapters-admob-1.2.3.jar
+[1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-admob-1.2.4.jar
+[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-admob-1.2.4.jar
