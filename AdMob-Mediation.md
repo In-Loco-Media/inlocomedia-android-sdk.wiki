@@ -15,7 +15,7 @@ The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters f
 
 The integration is simple:
 
- 1. Download the latest [**InLocoMedia Adapters Library**] [inlocomedia-adapters-jar];
+ 1. Download the latest [**InLocoMedia Adapters Library**] [1.2.4];
  2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
 
 3. Add an AdMob Custom Event
@@ -71,10 +71,11 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|           1.2.4           |           1.8.+         |
-|       1.2 ~ 1.2.3         |        1.7~1.7.7        |
+|           [1.2.4]         |           1.8.+         |
+|       [1.2.1] ~ [1.2.3]   |        1.7~1.7.7        |
 
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-admob-1.2.3.jar
+[1.2.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.1/inlocomedia-adapters-admob-1.2.1.jar
+[1.2.3]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.3/inlocomedia-adapters-admob-1.2.3.jar
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-admob-1.2.4.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
 [admob_deactivate_test]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/admob_deactivate_test.png
