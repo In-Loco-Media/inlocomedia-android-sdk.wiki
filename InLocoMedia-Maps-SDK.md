@@ -86,8 +86,9 @@ Add the Google Play Services SDK to your application project.
 ```
 
 > If you need some help, see the official [**documentation**] [google_play_services_doc] to integrate the Google Play Services SDK.
+
 5. Initializating SDK
----
+===
 
 You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [create_app].
 Just add the lines below in your first Activity onCreate method.
