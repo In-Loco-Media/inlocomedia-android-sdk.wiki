@@ -15,7 +15,7 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 
 - Include the following line to your build.gradle file
 ```groovy
-    compile 'com.inlocomedia.android:android-sdk:1.7.+'
+    compile 'com.inlocomedia.android:android-sdk:1.8.+'
 ```
 - Include the dependencies
 ```
