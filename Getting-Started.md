@@ -181,26 +181,15 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 # The library contains references to newer platform versions.
 # Don't warn about those in case this app is linking against an older
 # platform version. We know about them, and they are safe.
--dontwarn in.ubee.**
--dontwarn com.inlocomedia.**
 
--keep public class in.ubee.**
--keepclassmembers public class in.ubee.* {
-    *;
-}
+-dontwarn in.ubee.**, com.inlocomedia.**
+-keep class in.ubee.**, com.inlocomedia.** { *; }
+-keepclassmembers class in.ubee.**, com.inlocomedia.** { *; }
 
--keep public class com.inlocomedia.**
--keepclassmembers public class com.inlocomedia.* {
-    *;
-}
-
--keep public class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
-    *;
-}
-
--keepclassmembers public class com.google.android.gms.common.GooglePlayServicesUtil, com.google.android.gms.ads.identifier.** {
-	*;
-}
+# Support for Android Advertiser ID
+-keep class com.google.android.gms.common.GooglePlayServicesUtil {*;}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient {*;}
+-keep class com.google.android.gms.ads.identifier.AdvertisingIdClient$Info {*;}
 ```  
 
 ####You can now go back to the [main page](https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki#available-advertisements-types) and check our advertisement types
