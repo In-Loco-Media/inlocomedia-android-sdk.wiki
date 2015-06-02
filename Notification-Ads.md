@@ -2,7 +2,7 @@ A Notification Ad is a common system notification, the difference is that it is 
 
 Getting Started
 ---
-First you need to register our BroadcastReceiver on your AndroidManifest.xml file.
+First you need to register our BroadcastReceiver in your AndroidManifest.xml file.
 ```xml
 <application> 
     [...]
