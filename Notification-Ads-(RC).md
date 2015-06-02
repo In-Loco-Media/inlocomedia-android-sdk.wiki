@@ -46,7 +46,7 @@ Ubee.setNotificationAdsEnabled(Context context, boolean notificationEnabled);
 
 > **It is Required** that you set the small icon that will appear on the device status bar. If no valid resource id is set, the default android logo will appear. Check the Customizing Notification AdRequest session below too read how to do it.
 
-> **Warning**: If your app already show other Notifications, do not use the notificationId 8233, because the Ubee SDK already uses this id. 
+> **Warning**: If your app already show other Notifications, do not use the notificationId 8233, because the InLocoMedia SDK already uses this id.
 
 Notification Reactivation on Device Boot
 ---
