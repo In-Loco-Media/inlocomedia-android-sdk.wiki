@@ -21,8 +21,11 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 ```
 - Include the dependencies
 ```
-compile 'com.android.support:support-v4:21.0.+'
-compile 'com.google.android.gms:play-services-ads:6.5.87'
+compile 'com.android.support:support-v4:22.1.+'
+compile 'com.google.android.gms:play-services-ads:7.5.0'
+
+//Required for Notification Ads
+compile 'com.google.android.gms:play-services-location:7.5.0'
 ```
 
 2b. Using Eclipse
