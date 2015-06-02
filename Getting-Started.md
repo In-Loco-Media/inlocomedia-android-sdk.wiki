@@ -190,6 +190,12 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 -keep class com.google.android.gms.common.GooglePlayServicesUtil {*;}
 -keep class com.google.android.gms.ads.identifier.AdvertisingIdClient {*;}
 -keep class com.google.android.gms.ads.identifier.AdvertisingIdClient$Info {*;}
+
+# Support for Notification Ads
+-keep class com.google.android.gms.location.Geofence { *; }
+
+# Support for ActivityRecognition
+-keep class com.google.android.gms.location.ActivityRecognition { *; }
 ```  
 
 ####You can now go back to the [main page](https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki#available-advertisements-types) and check our advertisement types
