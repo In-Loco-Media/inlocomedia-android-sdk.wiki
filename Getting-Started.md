@@ -123,7 +123,7 @@ public class MainActivity extends Activity {
 }
 ```
 
-Testing
+Testing Integration
 ===
 - You can enable the development mode by the **setDevelopmentEnvironment(boolean enabled)** method in the **UbeeOptions**. In this state, only demonstration advertisements will be sent.
 ```java
