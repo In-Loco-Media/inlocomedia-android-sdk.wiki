@@ -178,7 +178,7 @@ Samples
 
 Proguard
 ===
-If you ofuscate your code with proguard, remember to put those lines in your proguard.cfg file:
+If you ofuscate your code with proguard, remember to put those lines in your proguard file:
 
 ```xml
 
