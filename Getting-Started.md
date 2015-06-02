@@ -63,6 +63,10 @@ Add the following permissions to your manifest file:
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+ 
+    <!-- Optional for additional targeting -->
+    <uses-permission android:name="com.google.android.gms.permission.ACTIVITY_RECOGNITION" />
+
 </manifest>
 ```
 Adding the following Activity and Service to your manifest file:
