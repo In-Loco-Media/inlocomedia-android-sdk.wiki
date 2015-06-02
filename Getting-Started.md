@@ -1,7 +1,7 @@
 Requirements
 ===
 * Minimum supported version: Android API 9 (2.3.1)
- > On versions lower than SDK 14, any AdRequest will return a failure.
+> On versions lower than SDK 14, any AdRequest will return a failure.
 
 * Android Support v4
 * [Protocol Buffers] [protobuff] (Already included on the repository)
@@ -52,9 +52,9 @@ Add the library to your application project:
 > We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is on your folder libs/android-support-v4.jar.
 
 #### Dependencies 
-- Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
-- Google Protocol Buffers v2.5.0 *(Already included on the InLocoMedia Android SDK)*
-- Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
+* Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
+* Google Protocol Buffers v2.5.0 *(Already included on the InLocoMedia Android SDK)*
+* Google Play Services SDK (Download [**here**] [google_play_services_doc_install]).
 
 3. Update your AndroidManifest.xml
 ===
