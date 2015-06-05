@@ -26,7 +26,7 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 compile 'com.android.support:support-v4:22.1.+'
 compile 'com.google.android.gms:play-services-ads:7.5.0'
 
-// Required for Notification Ads, optional for some additional Ad targeting
+// Required for Notification Ads and optional for some additional Ad targeting
 compile 'com.google.android.gms:play-services-location:7.5.0'
 ```
 
