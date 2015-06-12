@@ -118,6 +118,7 @@ public class MainActivity extends Activity {
         UbeeOptions options = UbeeOptions.getInstance(this); 
         options.setAdsKey("<your_app_id>","<your_app_secret>");
         options.setLogEnabled(true);
+        options.setDevelopmentDevices("<Your_device_ids");
         options.setDevelopmentEnvironment(false); //Set to true for development
 
         Ubee.init(this, options);
@@ -127,12 +128,12 @@ public class MainActivity extends Activity {
 
 Testing Integration
 ===
-- You can enable the development mode by the **setDevelopmentEnvironment(boolean enabled)** method in the **UbeeOptions**. In this state, only demonstration advertisements will be sent.
-```java
-UbeeOptions options = UbeeOptions.getInstance(context); 
-options.setDevelopmentEnvironment(true);
+- After the SDK is initialized, you can check in your log, under the tag 'InLocoMedia', for the following message: 
 ```
-> Remember to deactivate the flag before publishing, otherwise no real advertisement will be shown.
+To get test ads on this device, call: ubeeOptions.setDevelopmentDevices("<Your_Device_ID>");
+```
+- Get the value that was given in the field <Your_Device_ID>, and put it in the method as shown above
+- That selected device will only show development ads
 
 Your first AdView
 ===
