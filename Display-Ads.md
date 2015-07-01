@@ -16,6 +16,7 @@ Types
 - Fullscreen Tablet (768 x 1024)
 - Fullscreen Tablet Landscape (1024 x 768)
 - Tile (240 x 240)
+- Medium Rectangle (300 x 250)
 - Smart Banner
 
 SmartBanner
