@@ -28,7 +28,8 @@ Example: (To listen to our demonstration ad, the one that is shown on the develo
       <intent-filter >
                 <category android:name="android.intent.category.DEFAULT" />
                 <action android:name="android.intent.action.VIEW" />
-                <data android:scheme="ubee" android:host="inlocomedia.com" />
+                <data android:scheme="ubee" 
+                      android:host="inlocomedia.com" />
       </intent-filter>
   </activity>
 ```
