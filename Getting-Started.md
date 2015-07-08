@@ -1,12 +1,5 @@
 Requirements
 ===
-* Minimum supported version: Android API 9 (2.3.1)
-> On versions lower than SDK 14, any AdRequest will return a failure.
-
-* Android Support v4
-* [Protocol Buffers] [protobuff] (Already included on the repository)
-* (Recommended) Google Play Services (Ads) 6.5.87 & up.
-* (Optional) Google Play Services (Location) 6.5.87 & up.
 
 1. Register your App
 ===
@@ -14,7 +7,12 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 
 2. Adding the SDK to your project
 ===
-2a. Using Android Studio
+From the command line: 
+```
+cordova add plugin 
+```
+
+
 ---
 
 - Include the following line to your build.gradle file
@@ -214,7 +212,7 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
   [google_play_services_doc]: http://developer.android.com/google/play-services/setup.html
   [framework]: https://s3.amazonaws.com/mobile-api/IOS/1.1/UbeeAPI.framework.zip
   [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
-  [create_app]: http://ads.ubee.in/publisher/application/new
+  [create_app]: https://accounts.inlocomedia.com/publisher/registrations
   [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
   [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 
