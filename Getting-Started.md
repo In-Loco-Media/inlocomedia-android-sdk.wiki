@@ -204,7 +204,8 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
   [google_play_services_doc]: http://developer.android.com/google/play-services/setup.html
   [framework]: https://s3.amazonaws.com/mobile-api/IOS/1.1/UbeeAPI.framework.zip
   [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
-  [create_app]: https://accounts.inlocomedia.com/publisher/registrations/
+  [create_app]: https://accounts.inlocomedia.com/publisher/registrations
+
   [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
   [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
 
