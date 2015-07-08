@@ -7,14 +7,6 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 
 2. Adding the SDK to your project
 ===
-From the command line: 
-```
-cordova add plugin 
-```
-
-
----
-
 - Include the following line to your build.gradle file
 ```groovy
     compile 'com.inlocomedia.android:android-sdk:1.9.+'
