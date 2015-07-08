@@ -2,7 +2,7 @@ Integrating to DFP
 ===
 Follow the next instructions to integrate the InLocoMedia to DFP Mediation in your project:
 
-1. Integrate Ubee SDK
+1. Integrate InLocoMedia SDK
 ---
 Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
 
