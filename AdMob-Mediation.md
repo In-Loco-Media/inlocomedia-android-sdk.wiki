@@ -80,7 +80,7 @@ If you are having trouble, verify if you are using the correct mediation version
 [latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-admob-1.2.4.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
 [admob_deactivate_test]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/admob_deactivate_test.png
-[custom_event_guide]: https://support.google.com/admob/v2/answer/3083407
+[custom_event_guide]: https://developers.google.com/admob/android/custom-events
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [admob]: https://apps.admob.com/
 [edit_mediation]: sasd
