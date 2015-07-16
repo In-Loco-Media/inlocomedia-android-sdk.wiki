@@ -2,6 +2,8 @@ Integration to MoPub
 ===
 Follow the next instructions to integrate the InLocoMedia to MoPub Mediation in your project:
 
+> Supporting Banner and Intestitial mediation
+
 1. Integrate Ubee SDK
 ---
 Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the Ubee SDK to your application.
