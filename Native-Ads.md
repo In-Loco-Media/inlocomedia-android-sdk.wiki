@@ -13,7 +13,7 @@ In general, native ads have the follow elements:
 - OriginalPrice
 - Percentage
 
-There are 3 predefined types of Native Ad: Small, Large and Coupon. Each type disposes the elements in a different way.
+There are 2 predefined types of Native Ad: Small, Large. Each type disposes the elements in a different way.
 
 Types
 ---
@@ -21,9 +21,6 @@ Types
 ![native_small_guideline]
 ### Large
 ![native_large_guideline]
-### Coupon
-![native_coupon_guideline]
-
 
 > If you want to rearrange the elements of a native ad to to fit better in your layout, you can edit the layout xml files in the *ubee-api-resources* project. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement will not load!
 
