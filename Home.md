@@ -24,9 +24,6 @@ Do you use one of these platforms?
 * **[[Native Ads|Native-Ads]]**: Custom advertisements, with multiple content that can be customized to the look and feel of your app;
 * **[[Notification Ads|Notification-Ads]]**: Notification ad that will be triggered when the user enter the targeted area.
 
-### Advertisements List
- - **[[Ads Feed|Ads-Feed]]**
-
 ### Targeting
 In this section you will learn how to manipulate the target we will use to choose the advertisement.
 
