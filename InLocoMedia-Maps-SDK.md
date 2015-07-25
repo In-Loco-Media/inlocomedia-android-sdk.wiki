@@ -21,6 +21,7 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 ```
 compile 'com.android.support:support-v4:22.0.+'
 compile 'com.google.android.gms:play-services-ads:7.5.+'
+compile 'com.google.android.gms:play-services-location:7.5.+'
 ```
 
 2b. Using Eclipse
@@ -229,20 +230,24 @@ Steps:
 ####Example
 ```java
 IndoorMapView mIndoorMapView = [...];
-OnMapsLocationListener mLocationListener =  new OnMapsLocationListener() {
+OnMapsLocationListener mLocationListener = new LocationListener() {
 
-	@Override
-	public void onLocationChanged(Location location) {
-		if (mIndoorMapView != null && mIndoorMapView.isRetailLoaded()) {
-			mIndoorMapView.setUserLocation(location);
-		}
-	}
-    	@Override
-	public void onError(LocationError locationError) {}
-};
-Ubee.registerLocationCallback(context, mLocationListener);
+            @Override
+            public void onLocationReceived(final Location location) {
+                if (mIndoorMapView != null && mIndoorMapView.isRetailLoaded()) {
+                    mIndoorMapView.setUserLocation(location);
+                }
+            }
+
+            @Override
+            public void onLocationError(final LocationError locationError) {
+                Log.w(TAG, "Location Received error: " + locationError.getValue());
+            }
+            
+        };
+Ubee.requestMapsLocationUpdates(this, mLocationListener);
 [...]
-Ubee.unregisterLocationCallback(context, mLocationListener);
+Ubee.removeMapsLocationUpdates(context, mLocationListener);
 
 ```
 
