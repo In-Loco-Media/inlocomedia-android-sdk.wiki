@@ -105,30 +105,31 @@ Usage Indoor Location
 - Register/Unregister a context to receive the device current indoor location
 
 ```java
-private OnLocationListener mLocationListener = new OnLocationListener() {
+private OnLocationListener mLocationListener = new LocationListener() {
 
     @Override
-    public void onLocationChanged(in.ubee.api.models.Location location) {
-        mIndoorMapView.setUserLocation(location);
+    public void onLocationReceived(final Location location) {
+        if (mIndoorMapView != null && mIndoorMapView.isRetailLoaded()) {
+            mIndoorMapView.setUserLocation(location);
+        }
     }
 
     @Override
-    public void onError(LocationError locationError) {
+    public void onLocationError(final LocationError locationError) {
         Log.w(TAG, "Location Received error: " + locationError.getValue());
     }
-
 };
 
 @Override
 protected void onResume() {
     super.onResume();
-    Ubee.registerLocationCallback(this, mLocationListener);
+    Ubee.requestMapsLocationUpdates(this, mLocationListener);
 }
 
 @Override
 protected void onPause() {
     super.onPause();
-    Ubee.unregisterLocationCallback(this, mLocationListener);
+    Ubee.removeMapsLocationUpdates(this, mLocationListener);
 }
 ```
 
