@@ -15,12 +15,12 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 
 - Include the following line to your build.gradle file
 ```groovy
-    compile 'com.inlocomedia.android:android-sdk:1.8.+'
+    compile 'com.inlocomedia.android:android-sdk:1.10.+'
 ```
 - Include the dependencies
 ```
-compile 'com.android.support:support-v4:21.0.+'
-compile 'com.google.android.gms:play-services-ads:6.5.+'
+compile 'com.android.support:support-v4:22.0.+'
+compile 'com.google.android.gms:play-services-ads:7.5.+'
 ```
 
 2b. Using Eclipse
