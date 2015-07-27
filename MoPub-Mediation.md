@@ -54,6 +54,16 @@ You must create a new *Line Item* for each one *AdFormat* used in your app.
     - Data: *[empty]*
     - eCPM: *[Contact us to get the current eCPM]*
 
+- For *NativeAds*:
+    - Name: **Native Line Item**
+    - Type: **Network**
+    - Priority: **12** 
+    - Network: **Custom Native Network**
+    - Class: **com.inlocomedia.mediation.mopub.InLocoMediaNativeAdapter**
+    - Data: *[empty]*
+    - eCPM: *[Contact us to get the current eCPM]*
+
+- Example: 
  ![add_order_2]
 
 ### 3.3. Set the Ad Unit Targeting
