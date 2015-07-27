@@ -73,9 +73,8 @@ If you are having trouble, verify if you are using the correct mediation version
 |---------------------------|-------------------------|
 |           [1.3.0]         |        1.10.+           |
 |           [1.2.4]         |        1.8~1.9.3        |
-|       [1.2.1] ~ [1.2.3]   |        1.7~1.7.7        |
+|           [1.2.3]         |        1.7~1.7.7        |
 
-[1.2.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.1/inlocomedia-adapters-mopub-1.2.1.jar
 [1.2.3]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.3/inlocomedia-adapters-mopub-1.2.3.jar
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-mopub-1.2.4.jar
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
