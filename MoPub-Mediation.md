@@ -35,7 +35,7 @@ Add a new *Order* and *Line Item* in the MoPub Web Interface.
 ### 3.2. Create a new Line Item
 You must create a new *Line Item* for each one *AdFormat* used in your app.
 - For *Banner*:
-    - Name: **Banner Line Item**
+    - Name: **InLocoMedia Banner Line Item**
     - Type: **Network**
     - Priority: **12** 
     - Network: **Custom Native Network**
@@ -46,7 +46,7 @@ You must create a new *Line Item* for each one *AdFormat* used in your app.
     - eCPM: *[Contact us to get the current eCPM]*
 
 - For *Fullscreen*:
-    - Name: **Interstitial Line Item**
+    - Name: **InLocoMedia Interstitial Line Item**
     - Type: **Network**
     - Priority: **12** 
     - Network: **Custom Native Network**
@@ -55,7 +55,7 @@ You must create a new *Line Item* for each one *AdFormat* used in your app.
     - eCPM: *[Contact us to get the current eCPM]*
 
 - For *NativeAds*:
-    - Name: **Native Line Item**
+    - Name: **InLocoMedia Native Line Item**
     - Type: **Network**
     - Priority: **12** 
     - Network: **Custom Native Network**
