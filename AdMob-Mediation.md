@@ -32,12 +32,14 @@ The integration is simple:
 
    ![add_custom_event]
 8. Click **Continue**.
-9. Allocate traffic by entering an eCPM value for the custom event. Put the recommended values for the specific AdUnit type (One for banners and other for Interstitial)
+9. Allocate traffic by entering an eCPM value for the custom event. Put the recommended values for the specific AdUnit type, one for banners and other for Interstitial.
 
 > If you have any doubts on creating the Custom Event, click [here] [custom_event_guide]
 Supported Formats.
 
-> Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner
+> Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
+
+> Ask us the current eCPM here: monetization@inlocomedia.com. 
 
 4. Testing
 ===
@@ -85,5 +87,4 @@ If you are having trouble, verify if you are using the correct mediation version
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [admob]: https://apps.admob.com/
-[edit_mediation]: sasd
 [testing]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing
