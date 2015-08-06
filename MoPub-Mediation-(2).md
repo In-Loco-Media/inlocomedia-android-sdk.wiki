@@ -2,7 +2,7 @@ Integration to MoPub
 ===
 Follow the next instructions to integrate the InLocoMedia to MoPub Mediation in your project:
 
-> Supporting Banner and Intestitial mediation
+> Supporting Native and Intestitial mediation
 
 1. Integrate Ubee SDK
 ---
@@ -21,44 +21,45 @@ The integration is simple:
 --
 Add a new Network in the MoPub Web Interface.
 
-- Go to **Networks** on the main menu
+- ### Go to **Networks** on the main menu
 
  ![mopub_1]
 
-- Press **Add a Network** 
+- ### Press **Add a Network** 
 
  ![mopub_2] 
 
-- On the pop up that appears, select **Custom Native Network**
+- ### On the pop up that appears, select **Custom Native Network**
 
  ![mopub_3] 
 
-- Type the network name on the title 
+- ### Type the network name on the title 
 
  ![mopub_4]
 
-- Set the Classes for Interstitial and Native Ad and press **Save Selection**
+- ### Set the Classes for Interstitial and Native Ad and press 'Save Selection'
 
 **Interstitial**: com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter
 
-**Native**: com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter
+**Native**: com.inlocomedia.mediation.mopub.InLocoMediaNativeAdapter
 
  ![mopub_5]
 
-- Select to set custom eCPM for each AdUnit and press **Save Selection**
+- ### Select to set custom eCPM for each AdUnit and press 'Save Selection' then press 'Go to Network Detail page'.
 
  ![mopub_6]
 
-### 4. Edit your AdUnit to set the eCPM
-- Go to your created AdUnit you want to mediate:
+- ### Select 'Segment and Line Items' and click on 'Global Segment'.
+ 
+ ![mopub_7]
 
-### 3.3. Set the Ad Unit Targeting
-- Select the *AdUnits* according of the *AdFormat* specified in the *Line Item*.
+- ### Set the eCPM for Native and Interstitial as shown bellow. Ask us the current eCPM here: monetization@inlocomedia.com. 
 
- ![add_order_3]
-- Click on **Save and View**.
+ ![mopub_8]
 
-
+5. Proguard
+===
+Check [here][proguard] for the proguard exceptions that are needed
 
 Compatibility
 ===
@@ -82,9 +83,12 @@ If you are having trouble, verify if you are using the correct mediation version
 [add_order_3]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_3.png
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
 
+[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [mopub_1]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_1.png
 [mopub_2]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_2.png
 [mopub_3]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_3.png
 [mopub_4]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_4.png
 [mopub_5]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_5.png
 [mopub_6]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_6.png
+[mopub_7]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_7.png
+[mopub_8]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_8.png
