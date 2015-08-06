@@ -72,7 +72,9 @@ You must create a new *Line Item* for each one *AdFormat* used in your app.
  ![add_order_3]
 - Click on **Save and View**.
 
-
+5. Proguard
+===
+Check [here][proguard] for the proguard exceptions that are needed
 
 Compatibility
 ===
@@ -90,7 +92,9 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
 [latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
 
+[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order.png
 [add_order_1]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_1.png
 [add_order_2]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_2.png
 [add_order_3]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_3.png
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
