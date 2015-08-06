@@ -1,0 +1,90 @@
+Integration to MoPub
+===
+Follow the next instructions to integrate the InLocoMedia to MoPub Mediation in your project:
+
+> Supporting Banner and Intestitial mediation
+
+1. Integrate Ubee SDK
+---
+Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the Ubee SDK to your application.
+
+2. Integrate InLocoMedia Adapters
+---
+The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMedia for the main Ad Mediation Platforms. 
+
+The integration is simple:
+
+ 1. Download the latest [**InLocoMedia Adapters Library**] [latest_library];
+ 2. Put the **inlocomedia-adapters-mopub-[version].jar** in the ***libs*** folder of your Android project.
+
+3. Include a New Network
+--
+Add a new Network in the MoPub Web Interface.
+
+- Go to **Networks** on the main menu
+
+ ![mopub_1]
+
+- Press **Add a Network** 
+
+ ![mopub_2] 
+
+- On the pop up that appears, select **Custom Native Network**
+
+ ![mopub_3] 
+
+- Type the network name on the title 
+
+ ![mopub_4]
+
+- Set the Classes for Interstitial and Native Ad and press **Save Selection**
+
+**Interstitial**: com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter
+
+**Native**: com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter
+
+ ![mopub_5]
+
+- Select to set custom eCPM for each AdUnit and press **Save Selection**
+
+ ![mopub_6]
+
+### 4. Edit your AdUnit to set the eCPM
+- Go to your created AdUnit you want to mediate:
+
+### 3.3. Set the Ad Unit Targeting
+- Select the *AdUnits* according of the *AdFormat* specified in the *Line Item*.
+
+ ![add_order_3]
+- Click on **Save and View**.
+
+
+
+Compatibility
+===
+If you are having trouble, verify if you are using the correct mediation version for the current SDK you are using
+
+
+|     Mediation Version     |       SDK Version       |
+|---------------------------|-------------------------|
+|           [1.3.0]         |        1.10.+           |
+|           [1.2.4]         |        1.8~1.9.3        |
+|           [1.2.3]         |        1.7~1.7.7        |
+
+[1.2.3]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.3/inlocomedia-adapters-mopub-1.2.3.jar
+[1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-mopub-1.2.4.jar
+[1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
+[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
+
+[add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order.png
+[add_order_1]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_1.png
+[add_order_2]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_2.png
+[add_order_3]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_3.png
+[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
+
+[mopub_1]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_1.png
+[mopub_2]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_2.png
+[mopub_3]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_3.png
+[mopub_4]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_4.png
+[mopub_5]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_5.png
+[mopub_6]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_6.png
