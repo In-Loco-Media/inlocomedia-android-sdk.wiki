@@ -86,7 +86,7 @@ Set the SDK in development mode.
 
 When you activate the Ads for the first time you should receive a new Testing Notification if the integration was successful.
 
-- [Enabling development mode](https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Notification)
+- [Enabling development mode][dev_mode]
 
 > If you want to test again, just deactivate/activate the notification and a new one will be requested. 
 
@@ -117,3 +117,6 @@ request.setVibrationEnabled(true | false);
 
 Ubee.setNotificationAdRequest(context, request);
 ```
+
+
+[dev_mode]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing-integration
