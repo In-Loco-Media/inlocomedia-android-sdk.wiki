@@ -49,7 +49,7 @@ Initialization
 To Enable/Disable your application to show the Notifications, you just need to call the following method.
 
 ```java
-Ubee.setNotificationAdsEnabled(Context context, boolean notificationEnabled);
+Ubee.setNotificationAdEnabled(Context context, boolean notificationEnabled);
 ```
 
 > **It is Required** that you set the small icon that will appear on the device status bar. If no valid resource id is set, the default android logo will appear. Check the Customizing Notification AdRequest session below too read how to do it.
