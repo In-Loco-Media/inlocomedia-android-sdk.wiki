@@ -1,6 +1,14 @@
 Requirements
 ===
 
+Requirements
+==
+* Minimum supported version: Android API 9 (2.3.1)
+> On versions lower than SDK 14, any AdRequest will return a failure.
+* Android Support v4
+* [Protocol Buffers] [protobuff]
+* **(Recommended)** Google Play Services (Ads) 6.5.87 & up.
+
 1. Register your App
 ===
 Create your application [**here**] [create_app] (You will need to have an account to do that).
@@ -211,4 +219,10 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
 [ads_demo_project]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/tree/master/samples/inlocomedia-ads-example
 [create_app]: http://accounts.inlocomedia.com/publisher/application/new
+[protobuff]: https://code.google.com/p/protobuf/
+
+
+[documentation]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki
+[sign_up]: http://inlocomedia.com/
+[changelog]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/blob/master/CHANGELOG.md
 [protobuff]: https://code.google.com/p/protobuf/
