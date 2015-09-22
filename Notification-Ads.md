@@ -118,5 +118,18 @@ request.setVibrationEnabled(true | false);
 Ubee.setNotificationAdRequest(context, request);
 ```
 
+Recommendations
+---
+- The notification service has some optimizations that may delay the Ad deliver to reduce considerably the battery usage. If you want to make a quick test to receive the Ad at the exact moment, you can just call as shown bellow:
+```java
+Ubee.setNotificationAdEnabled(Context, true);
+Ubee.setNotificationAdEnabled(Context, false);
+```
+
+It can be done with a toggle view that allows the user to opt-out the service. It's recommended allow the user to disable it if he does not want to receive the campaings.
+
+- When the activation is toggled, the device will reload the current monitored areas. 
+So if you want to create a new campaign and immediately go test it, you first need to wait 15 minutes for the campaing to be activated on the web and toggle the activation as shown above, to immediatelly replace the monitored areas before going to the campaign targeted area. The users won't need to do that, but the campaign may not affect the users currently on the created area. 
+
 
 [dev_mode]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing-integration
