@@ -12,3 +12,23 @@ InLocoMedia: Location Received. [Indoor:true|false] [Outdoor:true|false] [Known 
 ```
 
 > Remember to check if there is any warning or error message also under the InLocoMedia tag, since anything missing or unadvised will be shown there.
+
+
+Extras 
+---
+
+Simple location request: 
+
+```java
+ Ubee.requestLocation(this, new LocationListener() {
+     @Override
+     public void onLocationReceived(final Location location) {
+         //Location Received
+     }
+
+     @Override
+     public void onLocationError(final LocationError locationError) {
+         //Error
+     }
+});
+```
