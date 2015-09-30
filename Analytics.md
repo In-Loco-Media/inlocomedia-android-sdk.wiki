@@ -14,7 +14,7 @@ InLocoMedia: Location Received. [Indoor:true|false] [Outdoor:true|false] [Known 
 > Remember to check if there is any warning or error message also under the InLocoMedia tag, since anything missing or unadvised will be shown there.
 
 
-Extras 
+Extras
 ---
 The example above is unecessary on most cases. If you want to get the location for the user current position, you can do as shown bellow:
 
