@@ -16,8 +16,7 @@ InLocoMedia: Location Received. [Indoor:true|false] [Outdoor:true|false] [Known 
 
 Extras 
 ---
-
-Simple location request: 
+The example above is unecessary on most cases. If you want to get the location for the user current position, you can do as shown bellow:
 
 ```java
  Ubee.requestLocation(this, new LocationListener() {
@@ -28,7 +27,7 @@ Simple location request:
 
      @Override
      public void onLocationError(final LocationError locationError) {
-         //Error
+         //Location unavailable
      }
 });
 ```
