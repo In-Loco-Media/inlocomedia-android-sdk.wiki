@@ -272,7 +272,7 @@ To open it:
 [v4_download_link]: https://s3.amazonaws.com/mobile-api/android-support-v4.jar
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
 [maps_demo_project]: https://github.com/ubee/ubee-maps-example
-[create_app]: http://maps.ubee.in/oauth/applications/new
+[create_app]: http://www.inlocomaps.com/oauth/applications/new
 [javadocs]: http://ubee.github.io/ubee-maps-example
 [google_play_services_doc_install]: http://developer.android.com/google/play-services/setup.html#Install
 [google_play_services_doc]: http://developer.android.com/google/play-services/setup.html
