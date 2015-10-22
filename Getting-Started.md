@@ -117,7 +117,6 @@ public class MainActivity extends Activity {
         options.setAdsKey("<your_app_id>","<your_app_secret>");
         options.setLogEnabled(true);
         options.setDevelopmentDevices("<Your_device_ids");
-        options.setDevelopmentEnvironment(false); //Set to true for development
 
         Ubee.init(this, options);
     }
