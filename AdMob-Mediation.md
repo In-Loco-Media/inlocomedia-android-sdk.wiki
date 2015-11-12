@@ -34,8 +34,7 @@ The integration is simple:
 8. Click **Continue**.
 9. Allocate traffic by entering an eCPM value for the custom event. Put the recommended values for the specific AdUnit type, one for banners and other for Interstitial.
 
-> If you have any doubts on creating the Custom Event, click [here] [custom_event_guide]
-Supported Formats.
+> If you have problems creating the Custom Event, click [here] [custom_event_guide]
 
 > Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
 
