@@ -72,7 +72,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|           [1.4.0]         |        1.11.+           |
+|           [1.4.+]         |        1.11.+           |
 |           [1.3.0]         |        1.10.+           |
 |           [1.2.4]         |        1.8~1.9.3        |
 |       [1.2.1] ~ [1.2.3]   |        1.7~1.7.7        |
@@ -81,8 +81,8 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.2.3]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.3/inlocomedia-adapters-admob-1.2.3.jar
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-admob-1.2.4.jar
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-admob-1.3.0.jar
-[1.4.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/inlocomedia-adapters-admob-1.4.0.jar
-[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/inlocomedia-adapters-admob-1.4.0.jar
+[1.4.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-admob-1.4.1.jar
+[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-admob-1.4.1.jar
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
 [admob_deactivate_test]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/admob_deactivate_test.png
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
