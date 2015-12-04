@@ -7,7 +7,7 @@ Requirements
 > On versions lower than SDK 14, any AdRequest will return a failure.
 * Android Support v4
 * [Protocol Buffers] [protobuff] v2.5.0 & up.
-* **(Recommended)** Google Play Services (Ads) 6.5.87 & up.
+* **(Recommended)** Google Play Services (Ads) 7.8 & up.
 
 1. Register your App
 ===
