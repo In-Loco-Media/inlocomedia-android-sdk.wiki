@@ -5,7 +5,7 @@ Getting Started
 
 Check in our [Getting Started](../Getting-Started) if all the required steps for NotificationAds are included.
 
-> Warning: GooglePlayService dependency is required 'com.google.android.gms:play-services-location:7.5.0'
+> Warning: GooglePlayService dependency is required 'com.google.android.gms:play-services-location:8.1.+'
 
 > Warning: FineLocation is required 'android.permission.ACCESS_FINE_LOCATION'
 
