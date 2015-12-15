@@ -21,7 +21,7 @@ Add the following lines on your AndroidManifest.xml file
     <activity android:name="<Your_Activity>" >
         <intent-filter>
             <category android:name="android.intent.category.DEFAULT" />
-            <action android:name="in.ubee.action.AD_CLICK" />
+            <action android:name="android.intent.action.VIEW"/>
             <data android:scheme="<url_scheme>"/>
         </intent-filter>
     </activity>
@@ -36,7 +36,7 @@ public class <Your_Activity> extends Activity {
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
         
-		if (this.getIntent().getAction().equals(in.ubee.api.Ubee.ACTION_AD_CLICK)) {
+		if (this.getIntent().getAction().equals(Intent.ACTION_VIEW)) {
 			Uri uri = this.getIntent().getData();
 			String param = uri.getQueryParameter("your_parameter_key");
 		}
