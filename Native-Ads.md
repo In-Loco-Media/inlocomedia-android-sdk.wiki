@@ -22,7 +22,7 @@ Types
 ### Large
 ![native_large_guideline]
 
-> If you want to rearrange the elements of a native ad to to fit better in your layout, you can edit the layout xml files in the *ubee-api-resources* project. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement will not load!
+> If you want to rearrange the elements of a native ad to to fit better in your layout, you can create your own layout. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement may not load!
 
 Quickstart
 ---
