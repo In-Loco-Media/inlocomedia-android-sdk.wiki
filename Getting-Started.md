@@ -1,7 +1,4 @@
 Requirements
-===
-
-Requirements
 ==
 * Minimum supported version: Android API 9 (2.3.1)
 > On versions lower than SDK 14, any AdRequest will return a failure.
