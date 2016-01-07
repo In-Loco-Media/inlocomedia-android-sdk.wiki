@@ -3,7 +3,7 @@ A Notification Ad is a common system notification, the difference is that it is 
 Getting Started
 ---
 
-Check in our [Getting Started](../Getting-Started) if all the required steps for NotificationAds are included.
+Check in our [Getting Started][getting_started] if all the required steps for NotificationAds are included.
 
 > Warning: GooglePlayService dependency is required 'com.google.android.gms:play-services-location:8.1.+'
 
@@ -133,3 +133,4 @@ So if you want to create a new campaign and immediately go test it, you first ne
 
 
 [dev_mode]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing-integration
+[getting_started]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started
