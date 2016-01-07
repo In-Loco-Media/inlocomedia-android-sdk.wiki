@@ -218,7 +218,7 @@ If you ofuscate your code with proguard, remember to put those lines in your pro
 [android_support_library]: http://developer.android.com/tools/support-library/setup.html
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
 [ads_demo_project]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/tree/master/samples/inlocomedia-ads-example
-[create_app]: http://accounts.inlocomedia.com/publisher/application/new
+[create_app]: https://accounts.inlocomedia.com/old/publisher/application/new
 [protobuff]: https://code.google.com/p/protobuf/
 
 
