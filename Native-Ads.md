@@ -27,21 +27,28 @@ Types
 Quickstart
 ---
 To use Native ads you just need to create an **AdView** xml file, select the **type**, and set it's style.
+This example was named 'native_large_list'
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <in.ubee.api.ads.AdView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res/in.ubee.ads.example"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     style="@style/UBNativeAd"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    app:ubAdType="native_small" />
+    app:ubAdType="native_large" >
+
+    <!--Include your Ad Layout here. You can use the one bellow as an example-->
+
+    <include layout="@layout/ub_native_large"/>
+
+</in.ubee.api.ads.AdView>
 ```
 
 >**Attention!** You need define the *xmlns:app="http://schemas.android.com/apk/res-auto"* namespace to access the *app:ubAdType* attribute.
 
 ```java 
 LayoutInflater inflater = LayoutInflater.from(context);
-AdView adView = (AdView) inflater.inflate(R.layout.native_small_list, null);
+AdView adView = (AdView) inflater.inflate(R.layout.native_large_list, null);
 adView.loadAd();
 parent.addView(adView);
 ```
@@ -63,7 +70,12 @@ To use Native ads you just need to add an **AdView** in your xml layout and sele
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         app:ubLoadOnAttach="true"
-        app:ubAdType="native_small" />
+        app:ubAdType="native_small">
+
+        <!--Include your Ad Layout here. You can use the one bellow as an example-->
+        <include layout="@layout/ub_native_large"/>
+
+    </in.ubee.api.ads.AdView>
 </FrameLayout>
 ```
 
@@ -214,10 +226,8 @@ adView.setLoadOnAttach(true);
     
     app:ubAutoRefreshInterval="min_interval"
     
-    app:ubTimeout="default_timeout"
-    
-    app:ubLoadOnAttach="true"
-    />
+    app:ubLoadOnAttach="true">
+</in.ubee.api.ads.AdView>
 ```
 
 > You can also disable the AutoRefresh feature. For that, just use the code bellow
