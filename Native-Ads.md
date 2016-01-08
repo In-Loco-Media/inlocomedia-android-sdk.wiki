@@ -70,7 +70,7 @@ To use Native ads you just need to add an **AdView** in your xml layout and sele
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         app:ubLoadOnAttach="true"
-        app:ubAdType="native_small">
+        app:ubAdType="native_large">
 
         <!--Include your Ad Layout here. You can use the one bellow as an example-->
         <include layout="@layout/ub_native_large"/>
