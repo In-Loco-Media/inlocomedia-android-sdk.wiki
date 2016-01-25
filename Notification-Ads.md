@@ -20,7 +20,7 @@ You need to register our BroadcastReceiver in your AndroidManifest.xml file.
 
 When the notification is clicked, an intent will be dispatched containing the action that was set at the time of the campaign creation, and you will need a listener for that action.
 
-Example: (To listen to our demonstration ad, the one that is shown on the development mode):
+Example (To listen to our demonstration ad, the one that is shown on the development mode):
 ```xml
  <activity
        android:name="<Your_Activity>" >
@@ -38,7 +38,7 @@ Example: (To listen to our demonstration ad, the one that is shown on the develo
 public class <Your_Activity> extends Activity {
 
     protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);	
+        super.onCreate(savedInstanceState); 
         // URI set the campaign creation
         Uri uri = getIntent().getData();
 }
@@ -89,6 +89,52 @@ When you activate the Ads for the first time you should receive a new Testing No
 - [Enabling development mode][dev_mode]
 
 > If you want to test again, just deactivate/activate the notification and a new one will be requested. 
+
+Custom Actions Before Presenting Notifications
+---
+
+In order to have access to the Notification ad, it is necessary to register a broadcast receiver in your manifest file. It will receive an intent with the id of the notification that is ready. It is possible to access the notification data to evaluate if the notification is of interest, show it to the user or simply discard the notification ad.
+
+Example (NotificationReceiver class listens to the **in.ubee.api.ads.adactions.NOTIFICATION_READY** broadcast):
+```java
+public class <YourReceiver> extends BroadcastReceiver{
+
+    public static final String NOTIFICATION_EXTRA_ID = "NOTIFICATION_EXTRA_ID";
+
+    @Override
+    public void onReceive(final Context context, final Intent intent) {
+
+        if (intent.getAction().equals(AdActions.ACTION_NOTIFICATION_READY)) {
+
+            Bundle extras = intent.getExtras();
+            String id = extras.getString(NOTIFICATION_EXTRA_ID);
+            if (id != null) {
+                
+                // Just shows the notification to the app user
+                Ubee.showNotificationById(context, id);
+                
+                // Recover notification data
+                NotificationAdResponse response = Ubee.getNotificationById(context, id);
+                
+                // Discard notification
+                Ubee.discardNotificationById(context, id);
+            }
+        }
+    }
+}
+```
+
+```xml
+<receiver android:name="<YourReceiver>"
+          android:exported="false" >
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT" />
+                <action android:name="in.ubee.api.ads.adactions.NOTIFICATION_READY"/>
+            </intent-filter>
+</receiver>
+```
+
+If you only want to listen to the notifications sent, there is no need to implement and register the broadcast receiver. You can implement just the listener for the campaign creation action. The broadcast reporting that the notification is ready will not be sent, and the notification will be automatically shown when ready.
 
 Customizing Notification AdRequest
 ---
