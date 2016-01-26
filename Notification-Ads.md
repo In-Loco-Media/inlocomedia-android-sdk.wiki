@@ -95,7 +95,7 @@ Custom Actions Before Presenting Notifications
 
 In order to have access to the Notification ad, it is necessary to register a broadcast receiver in your manifest file. It will receive an intent with the id of the notification that is ready. It is possible to access the notification data to evaluate if the notification is of interest, show it to the user or simply discard the notification ad.
 
-Example (NotificationReceiver class listens to the **in.ubee.api.ads.adactions.NOTIFICATION_READY** broadcast):
+Example (NotificationReceiver class listens to the **in.ubee.api.ads.actions.NOTIFICATION_READY** broadcast):
 ```java
 public class <YourReceiver> extends BroadcastReceiver{
 
@@ -129,7 +129,7 @@ public class <YourReceiver> extends BroadcastReceiver{
           android:exported="false" >
             <intent-filter>
                 <category android:name="android.intent.category.DEFAULT" />
-                <action android:name="in.ubee.api.ads.adactions.NOTIFICATION_READY"/>
+                <action android:name="in.ubee.api.ads.actions.NOTIFICATION_READY"/>
             </intent-filter>
 </receiver>
 ```
