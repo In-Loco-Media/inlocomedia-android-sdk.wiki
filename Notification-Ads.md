@@ -98,7 +98,7 @@ Some parameters are customizable for the notification request/exibition.
     > - Default Value: Android's default launch icon logo
 
 - **Sound Enabled**: This parameter enable/disable the notification default alarm sound when it is shown.
-    > - Default Value: false
+    > - Default Value: true
 
 - **Vibration Enabled**: This parameter enable/disable the notification default alarm vibration when it is shown.
     > - Default Value: false
