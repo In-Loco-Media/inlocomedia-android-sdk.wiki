@@ -23,10 +23,28 @@ adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
 The API uses the user profile for optimising the advertisement target. 
 We estimate most of the profile but if you wish to set some information, you just need to use the lines bellow:
 
+```java
+Date birthday = /* User Birthday */
+UserProfile.Gender gender = /* UserProfile.Gender.MALE | UserProfile.Gender.FEMALE | UserProfile.Gender.UNDEFINED */;
+
+UserProfile profile = new UserProfile(birthday, gender);
+AdRequest adRequest = new AdRequest();
+adRequest.setUserProfile(profile);
+
+adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
+```
+
+For Example:
 
 ```java
+Calendar calendar = GregorianCalendar.getInstance();
+calendar.set(1891, 5, 27);
+Date birthday = calendar.getTime();
+UserProfile.Gender gender = UserProfile.Gender.MALE;
+
+UserProfile profile = new UserProfile(birthday, gender);
 AdRequest adRequest = new AdRequest();
-adRequest.setUserProfile(new UserProfile(24, UserProfile.Gender.MALE));
+adRequest.setUserProfile(profile);
 
 adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
 ```
@@ -34,10 +52,13 @@ adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
 If you do not wish to use a new AdRequest for each request, and just want to save a default profile, you just need to do the following:
 
 ```java
-UserProfile profile = new UserProfile(<age>, <Gender.MALE | Gender.FEMALE | Gender.UNDEFINED>);
-profile.save(context);
+Calendar calendar = GregorianCalendar.getInstance();
+calendar.set(1891, 5, 27);
+Date birthday = calendar.getTime();
+UserProfile.Gender gender = UserProfile.Gender.MALE;
 
-adView.loadAd(); | interstitialAd.loadAd()
+UserProfile profile = new UserProfile(birthday, gender);
+profile.save(this);
 ```
 
 
