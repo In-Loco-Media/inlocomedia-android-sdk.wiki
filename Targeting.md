@@ -31,6 +31,7 @@ UserProfile profile = new UserProfile(birthday, gender);
 AdRequest adRequest = new AdRequest();
 adRequest.setUserProfile(profile);
 
+
 adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
 ```
 
