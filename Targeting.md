@@ -49,7 +49,7 @@ adRequest.setUserProfile(profile);
 
 adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
 ```
-
+### Saving Profile
 If you do not wish to use a new AdRequest for each request, and just want to save a default profile, you just need to do the following:
 
 ```java
