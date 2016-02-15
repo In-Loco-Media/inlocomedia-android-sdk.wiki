@@ -19,7 +19,7 @@ The integration is simple:
 
 3. Include a New Network
 --
-Add a new Network in the MoPub Web Interface.
+Add a new Network in the MoPub Web Interface. You must create a new network for each Banner Ad size.
 
 - ### Go to **Networks** on the main menu
 
@@ -43,7 +43,7 @@ Add a new Network in the MoPub Web Interface.
 
 **Native**: com.inlocomedia.mediation.mopub.InLocoMediaNativeAdapter
 
-**Banner**: com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter
+**Banner**: com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter (add sizes in the Custom Event Class Data field)
 
  ![mopub_5]
 
@@ -70,8 +70,8 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|           [1.4.1]         |        1.11.+           |
-|           [1.3.0]         |        1.10             |
+|    [1.4.1] \(MoPub v4\)   |        1.11+            |
+|    [1.3.0] \(MoPub v3\)   |        1.10+            |
 |           [1.2.4]         |        1.8~1.9.3        |
 |           [1.2.3]         |        1.7~1.7.7        |
 
