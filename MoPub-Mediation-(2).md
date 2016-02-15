@@ -37,11 +37,13 @@ Add a new Network in the MoPub Web Interface.
 
  ![mopub_4]
 
-- ### Set the Classes for Interstitial and Native Ad and press 'Save Selection'
+- ### Set the Classes for Interstitial, Native and Banner Ad and press 'Save Selection'
 
 **Interstitial**: com.inlocomedia.mediation.mopub.InLocoMediaInterstitialAdapter
 
 **Native**: com.inlocomedia.mediation.mopub.InLocoMediaNativeAdapter
+
+**Banner**: com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter
 
  ![mopub_5]
 
