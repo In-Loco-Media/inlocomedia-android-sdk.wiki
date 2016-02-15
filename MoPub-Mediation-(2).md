@@ -53,7 +53,7 @@ Add a new Network in the MoPub Web Interface.
  
  ![mopub_7]
 
-- ### Set the eCPM for Native and Interstitial as shown bellow. Ask us the current eCPM here: monetization@inlocomedia.com. 
+- ### Set the eCPM for Native, Banner and Interstitial as shown below. Ask us the current eCPM here: monetization@inlocomedia.com. 
 
  ![mopub_8]
 
@@ -68,14 +68,16 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|           [1.3.0]         |        1.10.+           |
+|           [1.4.1]         |        1.11.+           |
+|           [1.3.0]         |        1.10             |
 |           [1.2.4]         |        1.8~1.9.3        |
 |           [1.2.3]         |        1.7~1.7.7        |
 
 [1.2.3]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.3/inlocomedia-adapters-mopub-1.2.3.jar
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-mopub-1.2.4.jar
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
-[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
+[1.4.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-mopub-1.4.1.jar
+[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-mopub-1.4.1.jar
 
 [add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order.png
 [add_order_1]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_1.png
@@ -84,11 +86,11 @@ If you are having trouble, verify if you are using the correct mediation version
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
    
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
-[mopub_1]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_1.png
-[mopub_2]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_2.png
-[mopub_3]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_3.png
-[mopub_4]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_4.png
-[mopub_5]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_5.png
-[mopub_6]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_6.png
-[mopub_7]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_7.png
-[mopub_8]: https://s3.amazonaws.com/mobile-api/Android/1.10/Documentation/mopub_mediation_8.png
+[mopub_1]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_1.png
+[mopub_2]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_2.png
+[mopub_3]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_3.png
+[mopub_4]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_4.png
+[mopub_5]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_5.png
+[mopub_6]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_6.png
+[mopub_7]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_7.png
+[mopub_8]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_8.png
