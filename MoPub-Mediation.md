@@ -59,8 +59,8 @@ Add a new Network in the MoPub Web Interface. You must create a new network for 
 
  ![mopub_8]
 
-5. Proguard
-===
+4. Proguard
+---
 Check [here][proguard] for the proguard exceptions that are needed
 
 Compatibility
