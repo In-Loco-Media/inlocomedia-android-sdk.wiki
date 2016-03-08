@@ -15,24 +15,28 @@ keywords.add("My Keyword 2");
 AdRequest adRequest = new AdRequest();
 adRequest.setKeywords(keywords);
 
-adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
+adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest)
 ```
 
 ##User Profile
 
 The API uses the user profile for optimising the advertisement target. 
-We estimate most of the profile but if you wish to set some information, you just need to use the lines bellow:
+We estimate most of the profile but if you wish to set some information, you just need to use one of the options bellow:
 
 ```java
 Date birthday = /* User Birthday */
 UserProfile.Gender gender = /* UserProfile.Gender.MALE | UserProfile.Gender.FEMALE | UserProfile.Gender.UNDEFINED */;
+int maxAge = /* User Max Age in a Range maxAge - minAge */
+int minAge = /* User Min Age in a Range maxAge - minAge */
 
-UserProfile profile = new UserProfile(birthday, gender);
+UserProfile profile1 = new UserProfile(birthday, gender);
+UserProfile profile2 = new UserProfile(birthday, minAge, maxAge);
 AdRequest adRequest = new AdRequest();
-adRequest.setUserProfile(profile);
+
+adRequest.setUserProfile(profile1) | adRequest.setUserProfile(profile2);
 
 
-adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
+adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest);
 ```
 
 For Example:
@@ -47,10 +51,23 @@ UserProfile profile = new UserProfile(birthday, gender);
 AdRequest adRequest = new AdRequest();
 adRequest.setUserProfile(profile);
 
-adView.loadAd(adRequest); | interstitialAd.loadAd(adRequest)
+adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest)
 ```
+
+```java
+int maxAge = 45;
+int minAge = 18;
+UserProfile.Gender gender = UserProfile.Gender.FEMALE;
+
+UserProfile profile = new UserProfile(gender, minAge, maxAge);
+AdRequest adRequest = new AdRequest();
+adRequest.setUserProfile(profile);
+
+adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest)
+```
+
 ### Saving Profile
-If you do not wish to use a new AdRequest for each request, and just want to save a default profile, you just need to do the following:
+If you do not wish to use a new AdRequest for each request, and just want to save a default profile, you just need to do one of the following:
 
 ```java
 Calendar calendar = GregorianCalendar.getInstance();
@@ -62,5 +79,11 @@ UserProfile profile = new UserProfile(birthday, gender);
 profile.save(this);
 ```
 
+```java
+int maxAge = 45;
+int minAge = 18;
+UserProfile.Gender gender = UserProfile.Gender.FEMALE;
 
-> If the age is not known, you can pass 0 to it. 
+UserProfile profile = new UserProfile(gender, minAge, maxAge);
+profile.save(this);
+```
