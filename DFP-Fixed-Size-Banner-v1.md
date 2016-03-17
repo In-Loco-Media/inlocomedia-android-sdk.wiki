@@ -1,6 +1,6 @@
 Configuring DFP to Fixed-Size Banner
 ===
-Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP interface web</a> and follow the bellow steps to configure the DFP Mediation:
+Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP interface web</a> and follow the below steps to configure the DFP Mediation:
 
 1. Configure Ad Unit
 ---
@@ -13,7 +13,7 @@ Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP inter
 
 2. Configure Order
 ---
-- Click on **Orders** tab;
+- Click on the **Delivery** tab;
 
 If you have already registered an *InLocoMediaOrder*:
 - Enter in the Order details page.
