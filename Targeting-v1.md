@@ -21,7 +21,7 @@ adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest)
 ##User Profile
 
 The API uses the user profile for optimising the advertisement target. 
-We estimate most of the profile but if you wish to set some information, you just need to use one of the options bellow:
+We estimate most of the profile but if you wish to set some information, you just need to use one of the options below:
 
 ```java
 Date birthday = /* User Birthday */
