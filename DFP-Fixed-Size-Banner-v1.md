@@ -5,7 +5,7 @@ Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP inter
 1. Configure Ad Unit
 ---
 - Click on **Inventory** tab;
-- Make sure the size specified in the *Ad Unit* is included on the [InLocoMedia Types](Display-Ads#types).
+- Make sure the size specified in the *Ad Unit* is included on the [InLocoMedia Types](Display-Ads-v1#types).
 
 ![dfp_adunit]
 
@@ -27,7 +27,7 @@ Otherwise:
     - Advertiser: *Ad a new company*
         - Type: **Ad network**
         - Name: **InLocoMedia**
-    - Trafficker: *[Someone who responsible for tracking the performance of this order]*
+    - Trafficker: *[Someone responsible for tracking the performance of this order]*
 
     ![add_order]
 
