@@ -6,7 +6,7 @@ Follow the next instructions to integrate the InLocoMedia to MoPub Mediation in 
 
 1. Integrate InLocoMedia SDK
 ---
-Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the Ubee SDK to your application.
+Follow the 5 steps in the [Getting Started] (Getting-Started-v1) to integrate the Ubee SDK to your application.
 
 2. Integrate InLocoMedia Adapters
 ---
@@ -87,7 +87,7 @@ If you are having trouble, verify if you are using the correct mediation version
 [add_order_3]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_3.png
 [inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
    
-[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
+[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#proguard
 [mopub_1]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_1.png
 [mopub_2]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_2.png
 [mopub_3]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_3.png
