@@ -27,7 +27,7 @@ compile 'com.google.android.gms:play-services-location:7.5.+'
 2b. Using Eclipse
 ---
 
-- Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
+- Download the latest [*InLocoMedia Android SDK*] [library_project] or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
 
 - Select **File > Import**.
 - Select **Existing Android Code Into Workspace** and click **Next**.
@@ -44,7 +44,7 @@ Add the library to your application project:
 - Select the *inlocomedia-android-sdk* library project and click **OK**.
 - In the properties window, click **OK**.
 
-> We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is on your folder libs/android-support-v4.jar.
+> We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is in your folder libs/android-support-v4.jar.
 
 #### Dependencies 
 - Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
@@ -88,7 +88,7 @@ Add the Google Play Services SDK to your application project.
 
 > If you need some help, see the official [**documentation**] [google_play_services_doc] to integrate the Google Play Services SDK.
 
-5. Initializating SDK
+5. Initializing the SDK
 ===
 
 You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [create_app].
@@ -100,7 +100,7 @@ options.setLogEnabled(true);
 Ubee.init(this, options);
 ```
 ----------------------
-Usage Indoor Location
+Indoor Location Usage
 ===
 - Register/Unregister a context to receive the device current indoor location
 
