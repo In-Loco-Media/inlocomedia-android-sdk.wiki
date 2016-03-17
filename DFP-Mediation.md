@@ -25,7 +25,7 @@ Select the intended ad type to continue the integration:
 Proguard
 ---
 
-If you ofuscate your code with proguard, remember to put those lines in your proguard.cfg file:
+If you obfuscate your code with proguard, remember to put those lines in your proguard.cfg file:
 ```xml
 -keep public class in.ubee.**
 -keepclassmembers public class in.ubee.* {
