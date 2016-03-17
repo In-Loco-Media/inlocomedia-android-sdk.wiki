@@ -159,10 +159,10 @@ Once you've completed the above steps, you can start displaying ads in your appl
 3. [**Native Ads**] [native_ads]
 43. [**Notification Ads**] [notification_ads]
 
-[native_ads]: Native-Ads
-[display_ads]: Display-Ads
-[notification_ads]: Notification-Ads
-[interstitial_ads]: Interstitial-Ads
+[native_ads]: Native-Ads-v1
+[display_ads]: Display-Ads-v1
+[notification_ads]: Notification-Ads-v1
+[interstitial_ads]: Interstitial-Ads-v1
 
 Verbose Mode
 ===
