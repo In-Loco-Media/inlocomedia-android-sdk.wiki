@@ -1,4 +1,4 @@
-A InterstitialAd is an advertisement that will fill the screen with its content. It will appear on top of the current content and it allows the user to close it.
+An InterstitialAd is an advertisement that will fill the screen with its contents. It will appear on top of the current content and it allows the user to close it.
 
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
 
