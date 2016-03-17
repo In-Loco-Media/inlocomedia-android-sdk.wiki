@@ -4,7 +4,7 @@ Follow the next instructions to integrate the InLocoMedia to DFP Mediation in yo
 
 1. Integrate InLocoMedia SDK
 ---
-Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
+Follow the 5 steps in the [Getting Started] (Getting-Started-v1) to integrate the InLocoMedia SDK to your application.
 
 2. Integrate InLocoMedia Adapters
 ---
@@ -18,9 +18,9 @@ The integration is simple:
 3. Configuring the DFP
 ---
 Select the intended ad type to continue the integration:
-- [**Fixed-Size Banner**](DFP-Fixed-Size-Banner)
-- [**Smart Banner**](DFP-Smart-Banner)
-- [**Interstitial**](DFP-Interstitial)
+- [**Fixed-Size Banner**](DFP-Fixed-Size-Banner-v1)
+- [**Smart Banner**](DFP-Smart-Banner-v1)
+- [**Interstitial**](DFP-Interstitial-v1)
 
 Proguard
 ---
