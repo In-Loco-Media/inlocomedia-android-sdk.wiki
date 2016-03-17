@@ -1,6 +1,3 @@
-Installation Tracker
-===
-
 When you determined that a campaign will account for the number of installations generated, it is necessary that you register our InstallTrackerReceiver in your manifest file. Only installations originating from [Google Play Store][google_play] will be recorded.
 
 ##Register tracker
