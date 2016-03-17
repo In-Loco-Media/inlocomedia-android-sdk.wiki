@@ -2,7 +2,7 @@ A Display ad is a view that shows an image only Advertisement.
 Currently, there are 4 types of Display Ads, each one with a different dimensions to your choice.
 When the advertisement is clicked, it will open the URL that was set on the advertisement url at it's creation.
 
-> After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
+> After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink-v1) page
 
 Types
 ---
