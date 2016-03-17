@@ -12,6 +12,6 @@ Add a new Custom Native Network in the MoPub Web Interface:
       - Custom Event Class: **com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter**
       - Custom Event Class Data: **{"ad_width":[AD_WIDTH], "ad_height":[AD_HEIGHT]}**
 
-> See the list of supported ad sizes in **[[Display Ads|Display-Ads#types]]**.
+> See the list of supported ad sizes in **[[Display Ads|Display-Ads-v1#types]]**.
 
 [add_custom_native_network]: https://s3.amazonaws.com/mobile-api/InLocoMedia-Mediation/docs/add-custom-native-network.jpg
