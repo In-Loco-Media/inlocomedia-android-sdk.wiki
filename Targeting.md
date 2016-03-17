@@ -1,8 +1,7 @@
 AdRequest
 ===
 
-When a AdView or a InterstitialAd is being loaded, you can pass an AdRequest to include additional parameters.
-They are used to deliver better ads for that moment. 
+When an AdView or an InterstitialAd is being loaded, you can pass an AdRequest to include additional parameters, which are used to deliver better ads for that moment. 
 
 ##Keywords:
  
@@ -20,7 +19,7 @@ adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest)
 
 ##User Profile
 
-The API uses the user profile for optimising the advertisement target. 
+The API utilizes the user profile for optimizing the advertisement target. 
 We estimate most of the profile but if you wish to set some information, you just need to use one of the options below:
 
 ```java
@@ -67,7 +66,7 @@ adView.loadAd(adRequest) | interstitialAd.loadAd(adRequest)
 ```
 
 ### Saving Profile
-If you do not wish to use a new AdRequest for each request, and just want to save a default profile, you just need to do one of the following:
+If you do not wish to use a new UserProfile for each request, and instead you just want to save a default profile, you need to do one of the following:
 
 ```java
 Calendar calendar = GregorianCalendar.getInstance();
