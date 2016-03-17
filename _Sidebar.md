@@ -1,4 +1,4 @@
-* **[[Home|Home-v1]]**
+* **[[Home|Home]]**
 * **[[Getting Started|Getting-Started-v1]]**
   *  **[[AdMob Mediation|AdMob-Mediation-v1]]**
   *  **[[DFP Mediation|DFP-Mediation-v1]]**
