@@ -1,5 +1,5 @@
 ## InLocoMedia SDK
-Delivers context based advertisement accordingly with the user current position and profile.
+Delivers context based advertisement according with the user current position and profile.
 
 For more information, check our [website][In Loco Media].
 
