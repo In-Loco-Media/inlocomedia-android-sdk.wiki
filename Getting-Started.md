@@ -4,16 +4,16 @@ Requirements
 > On versions lower than SDK 14, any AdRequest will return a failure.
 * Android Support v4
 * [Protocol Buffers] [protobuff] v2.5.0 & up.
-* **(Recommended)** Google Play Services (Ads) 7.8 for release 1.10 and bellow
+* **(Recommended)** Google Play Services (Ads) 7.8 for release 1.10 and below
 * **(Recommended)** Google Play Services (Ads) 8.1+ for release 1.11 and above
 
 1. Register your App
 ===
-Create your application [**here**] [create_app] (You will need to have an account to do that).
+Create your application [**here**] [create_app] (You will need to have an account in order to do that).
 
 2. Adding the SDK to your project
 ===
-- Include the following line to your build.gradle file
+- Include the following line in your build.gradle file
 ```groovy
     compile 'com.inlocomedia.android:android-sdk:1.11.+'
 ```
@@ -29,7 +29,7 @@ compile 'com.google.android.gms:play-services-location:8.1.0'
 2b. Using Eclipse
 ---
 
-- Download the latest [*InLocoMedia Android SDK*] [library_project]. Or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
+- Download the latest [*InLocoMedia Android SDK*] [library_project], or clone it at *https://github.com/In-Loco-Media/inlocomedia-android-sdk.git*.
 
 - Select **File > Import**.
 - Select **Existing Android Code Into Workspace** and click **Next**.
@@ -46,7 +46,7 @@ Add the library to your application project:
 - Select the *inlocomedia-android-sdk* library project and click **OK**.
 - In the properties window, click **OK**.
 
-> We use the Android Support Library v4, so if you use it in your project, it may cause conflict. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is on your folder libs/android-support-v4.jar.
+> We use the Android Support Library v4, so if you use it in your project, it may cause conflicts. You can just remove the one from your project, copy yours to our project, or copy ours to your project, which is in your folder libs/android-support-v4.jar.
 
 #### Dependencies 
 * Android Support Library v4 *(Already included on the InLocoMedia Android SDK)*
@@ -123,7 +123,7 @@ public class MainActivity extends Activity {
 
 Testing Integration
 ===
-- After the SDK is initialized, you can check in your log, under the tag 'InLocoMedia', for the following message: 
+- After the SDK is initialized, you can check your log, under the tag 'InLocoMedia', for the following message: 
 ```
 To get test ads on this device, call: ubeeOptions.setDevelopmentDevices("<Your_Device_ID>");
 ```
@@ -132,7 +132,7 @@ To get test ads on this device, call: ubeeOptions.setDevelopmentDevices("<Your_D
 
 Your first AdView
 ===
-Include your first AdView to your application, to be sure that the integration is successfully finished. 
+Include your first AdView to your application, in order to be sure that the integration is successfully finished. 
 
 Do not forget to set it in the development environment as shown above.
 
@@ -145,14 +145,14 @@ parent.addView(adView);
 
 > After that, you shall see the banner on your screen, and it will indicate that the integration is successfully finished.
 
-> If the banner isn't shown, you may look in your app log, under the tag **'InLocoMedia'**, since any issue will be shown there,
+> If the banner isn't shown, you may look in your app log, under the tag **'InLocoMedia'**, since any issue will be shown there, for any warnings or errors.
 
 
 
 
 Displaying Ads
 ===
-Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the ad types bellow:
+Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the ad types below:
 
 1. [**Display Ads**] [display_ads]
 2. [**Interstitial Ads**] [interstitial_ads]
