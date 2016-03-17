@@ -52,7 +52,7 @@ To Enable/Disable your application to show the Notifications, you just need to c
 Ubee.setNotificationAdEnabled(Context context, boolean notificationEnabled);
 ```
 
-> **It is Required** that you set the small icon that will appear on the device status bar. If no valid resource id is set, the default android logo will appear. Check the Customizing Notification AdRequest session below too read how to do it.
+> **It is Required** that you set the small icon that will appear on the device status bar. If no valid resource id is set, the default android logo will appear. Check the Customizing Notification AdRequest session below to read how to do it.
 
 > **Warning**: If your app already show other Notifications, do not use the notificationId 8233, because the Ubee SDK already uses this id. 
 
@@ -126,11 +126,11 @@ Ubee.setNotificationAdEnabled(Context, true);
 Ubee.setNotificationAdEnabled(Context, false);
 ```
 
-It can be done with a toggle view that allows the user to opt-out the service. It's recommended allow the user to disable it if he does not want to receive the campaings.
+It can be done with a toggle view that allows the user to opt-out the service. It's recommended allow the user to disable it if he does not want to receive the campaigns.
 
 - When the activation is toggled, the device will reload the current monitored areas. 
-So if you want to create a new campaign and immediately go test it, you first need to wait 15 minutes for the campaing to be activated on the web and toggle the activation as shown above, to immediatelly replace the monitored areas before going to the campaign targeted area. The users won't need to do that, but the campaign may not affect the users currently on the created area. 
+So if you want to create a new campaign and immediately go test it, you first need to wait 15 minutes for the campaign to be activated on the web and toggle the activation as shown above, to immediately replace the monitored areas before going to the campaign targeted area. The users won't need to do that, but the campaign may not affect the users currently on the created area. 
 
 
-[dev_mode]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing-integration
-[getting_started]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started
+[dev_mode]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#testing-integration
+[getting_started]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1
