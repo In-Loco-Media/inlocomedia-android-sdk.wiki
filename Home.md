@@ -13,25 +13,25 @@ Do you use one of these platforms?
 
 |           AdMob           |            DFP          |            MoPub          |
 |---------------------------|-------------------------|---------------------------|
-|[![AdMob]](AdMob-Mediation)| [![DFP]](DFP-Mediation) |[![MoPub]](MoPub-Mediation)|
+|[![AdMob]](AdMob-Mediation-v1)| [![DFP]](DFP-Mediation-v1) |[![MoPub]](MoPub-Mediation-v1)|
 
 ## Getting Started
-* **[[Getting Started|Getting-Started]]**
+* **[[Getting Started|Getting-Started-v1]]**
 
 ### Available advertisements types:
-* **[[Display Ads|Display-Ads]]**: Image only advertisement in different sizes;
-* **[[Interstitial Ads|Interstitial-Ads]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it
-* **[[Native Ads|Native-Ads]]**: Custom advertisements, with multiple content that can be customized to the look and feel of your app;
-* **[[Notification Ads|Notification-Ads]]**: Notification ad that will be triggered when the user enter the targeted area.
+* **[[Display Ads|Display-Ads-v1]]**: Image only advertisement in different sizes;
+* **[[Interstitial Ads|Interstitial-Ads-v1]]**: Advertisement that fills the screen, appearing on top of the current content and allows the user to close it
+* **[[Native Ads|Native-Ads-v1]]**: Custom advertisements, with multiple content that can be customized to the look and feel of your app;
+* **[[Notification Ads|Notification-Ads-v1]]**: Notification ad that will be triggered when the user enter the targeted area.
 
 ### Targeting
 In this section you will learn how to manipulate the target we will use to choose the advertisement.
 
 Currently configurable features:
-- **[[User Profile|Targeting#user-profile]]**
+- **[[User Profile|Targeting-v1#user-profile]]**
 
 ## Analytics
-- [**InLocoMedia Analytics**] (Analytics)
+- [**InLocoMedia Analytics**] (Analytics-v1)
 
 ## Sample Projects:
 - This repository contains the sample projects. Currently only available for Android Studio.
