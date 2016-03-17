@@ -1,4 +1,4 @@
-Native ads are advertisements that allow you to customize it according the look and feel of your application.
+Native ads are advertisements that allow you to customize them according to the look and feel of your application.
 
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink-v1) page
 
@@ -22,11 +22,11 @@ Types
 ### Large
 ![native_large_guideline]
 
-> If you want to rearrange the elements of a native ad to to fit better in your layout, you can create your own layout. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement may not load!
+> If you want to rearrange the elements of a native ad to to fit better your layout, you can create your own layout. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement may not load!
 
 Quickstart
 ---
-To use Native ads you just need to create an **AdView** xml file, select the **type**, and set it's style.
+To use Native ads you just need to create an **AdView** xml file, select the **type**, and set its style.
 This example was named 'native_large_list'
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -132,7 +132,7 @@ Styling
 ---
 The main advantage of Native ads is that you can stylize the advertisement as you want.
 
-To do this, you have to create a style resource to set the *AdView* attributes. In the following example, you see all attributes that you can stylize, which already exists on the Library Project. 
+To do this, you have to create a style resource to set the *AdView* attributes. In the following example, you see all attributes that you can stylize, which already exist on the Library Project. 
 ```xml
 <style name="UBNativeAd" parent="@android:style/Widget">
         <item name="android:background">@android:color/white</item>
@@ -194,7 +194,7 @@ To do this, you have to create a style resource to set the *AdView* attributes. 
 ```
 
 
-Aditional Configuration Parameters
+Additional Configuration Parameters
 ---
 
 - **AutoRefresh**: The *AdView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
@@ -230,7 +230,7 @@ adView.setLoadOnAttach(true);
 </in.ubee.api.ads.AdView>
 ```
 
-> You can also disable the AutoRefresh feature. For that, just use the code bellow
+> You can also disable the AutoRefresh feature. For that, just use the code below
 
 > ```java 
 > AdView adView = [...];
