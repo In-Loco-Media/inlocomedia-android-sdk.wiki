@@ -1,8 +1,8 @@
-Whenever an advertisement is clicked, it will throw an url that was set in the advertisement url parameter at the campaign creation (as shown on the image below). If you wish to open anything in your own app, you should execute the following steps.
+Whenever an advertisement is clicked, it will throw an url that was set in the advertisement url parameter at campaign creation time (as shown on the image below). If you wish to open anything in your own app, you should execute the following steps.
 
 ![ads_create_ad_url]
 
-First, at the moment of advertising, you must set an url with the parameters you wish to receive in your app.
+First, in the moment of advertising, you must set an url with the parameters you wish to receive in your app.
 ```
 <url_scheme>://<first_param_key>=<first_param_value>&<second_param_key>=<second_param_value>
 ```
