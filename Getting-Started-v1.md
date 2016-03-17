@@ -179,7 +179,7 @@ Samples
 
 Proguard
 ===
-If you ofuscate your code with proguard, remember to put those lines in your proguard file:
+If you obfuscate your code with proguard, remember to put those lines in your proguard file:
 
 ```xml
 
