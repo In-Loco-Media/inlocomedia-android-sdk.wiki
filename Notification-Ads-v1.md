@@ -120,7 +120,7 @@ Ubee.setNotificationAdRequest(context, request);
 
 Recommendations
 ---
-- The notification service has some optimizations that may delay the Ad deliver to reduce considerably the battery usage. If you want to make a quick test to receive the Ad at the exact moment, you can just call as shown bellow:
+- The notification service has some optimizations that may delay the Ad deliver to reduce considerably the battery usage. If you want to make a quick test to receive the Ad at the exact moment, you can just call as shown below:
 ```java
 Ubee.setNotificationAdEnabled(Context, true);
 Ubee.setNotificationAdEnabled(Context, false);
