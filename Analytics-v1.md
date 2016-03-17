@@ -4,8 +4,8 @@ Data Collecting
 
 Integration:
 ---
-* Follow the first 5 steps on the [Getting Started](Getting-Started) section.
-* Enable the SDK verbose mode as shown [here] (Getting-Started#verbose-mode).
+* Follow the first 5 steps on the [Getting Started](Getting-Started-v1) section.
+* Enable the SDK verbose mode as shown [here] (Getting-Started-v1#verbose-mode).
 * With the log enabled, check if the following message, under the InLocoMedia tag, is shown on your LogCat.
 ```
 InLocoMedia: Location Received. [Indoor:true|false] [Outdoor:true|false] [Known retail:true|false]
@@ -16,7 +16,7 @@ InLocoMedia: Location Received. [Indoor:true|false] [Outdoor:true|false] [Known 
 
 Extras
 ---
-The example above is unecessary on most cases. If you want to get the location for the user current position, you can do as shown bellow:
+The example above is unnecessary on most cases. If you want to get the location for the user current position, you can do as shown below:
 
 ```java
  Ubee.requestLocation(this, new LocationListener() {
