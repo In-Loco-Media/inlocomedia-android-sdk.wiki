@@ -27,7 +27,7 @@ Otherwise:
     - Advertiser: *Ad a new company*
         - Type: **Ad network**
         - Name: **InLocoMedia**
-    - Trafficker: *[Someone who responsible for tracking the performance of this order]*
+    - Trafficker: *[Someone responsible for tracking the performance of this order]*
 
     ![add_order]
 
