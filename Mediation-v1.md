@@ -6,7 +6,7 @@ Select the AdNetwork you use from the options bellow:
 
 |           AdMob           |            DFP          |            MoPub          |
 |---------------------------|-------------------------|---------------------------|
-|[![AdMob]](AdMob-Mediation)| [![DFP]](DFP-Mediation) |[![MoPub]](MoPub-Mediation)|
+|[![AdMob]](AdMob-Mediation-v1)| [![DFP]](DFP-Mediation-v1) |[![MoPub]](MoPub-Mediation-v1)|
 
 [AdMob]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/admob_logo.png
 [MoPub]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/mopub_logo.png
