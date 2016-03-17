@@ -1,6 +1,6 @@
 Configuring DFP to Smart Banner
 ===
-Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP interface web</a> and follow the bellow steps to configure the DFP Mediation:
+Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP interface web</a> and follow the below steps to configure the DFP Mediation:
 
 1. Configure Ad Unit
 ---
@@ -13,7 +13,7 @@ Firstly access the <a href="http://www.google.com/dfp" target="_blank">DFP inter
 
 2. Configure Order
 ---
-- Click on **Orders** tab;
+- Click on the **Delivery** tab;
 
 If you have already registered an *InLocoMediaOrder*:
 - Enter in the Order details page.
@@ -58,7 +58,7 @@ In the *New line item* page, insert the following attributes and *Save*:
 
     ![add_creative2]
 
-- Insert the follow attributes:
+- Insert the following attributes:
     * Name: *InLocoMedia-Android-SmartBanner*
     * Target ad unit size: **320x50**
     * Ad Network:   
@@ -70,7 +70,7 @@ In the *New line item* page, insert the following attributes and *Save*:
 
 - Click **Save**.
 
-We just added a *Criative* for one of the sizes of Smart Banner, now we need override this *Creative* to support the remain sizes:
+We just added a *Criative* for one of the sizes of Smart Banner, now we need override this *Creative* to support the remaining sizes:
 
 - In *Creative* screen, click on **Settings** tab.
 - Enable the **Size overrides** checkbox.
