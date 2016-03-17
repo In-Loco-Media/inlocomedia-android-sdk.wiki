@@ -87,4 +87,4 @@ If you are having trouble, verify if you are using the correct mediation version
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#proguard
 [admob]: https://apps.admob.com/
-[testing]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#testing
+[testing]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#testing-integration
