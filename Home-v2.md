@@ -10,7 +10,7 @@ For more information, check our [website][In Loco Media].
 
 ### InLocoMedia SDK v1
 
-If you use version 1.x.x of the InLocoMedia SDK, follow the steps [**here**](Home-v1)
+If you use version 1.x.x of the InLocoMedia SDK, follow the steps [**here**](Home)
 
 ## Ad Mediation Platforms
 Do you use one of these platforms?
