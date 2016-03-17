@@ -2,8 +2,8 @@
 ===
 08/10/2014
 - AdView with HTML content
-- Removed required dependency for FINE_LOCATION and COARSE_LOCATION permisssions
-- New filters for Ad Targetting (Carrier / Network Type)
+- Removed required dependency for FINE_LOCATION and COARSE_LOCATION permissions
+- New filters for Ad Targeting (Carrier / Network Type)
 - Support for MobPub mediation
 - Support for keywords on AdRequest for filtering
 
@@ -16,12 +16,12 @@
   * Banner for Tablets
   * SmartBanner
   * Banner Landscape
-- New filters for Ad Targetting
+- New filters for Ad Targeting
 
 1.3
 ===
 
-- New filters for Ad Targetting
+- New filters for Ad Targeting
 - Optimizations on LocationServices
 - Support for AdMob mediation
 - Interstitial Ads
