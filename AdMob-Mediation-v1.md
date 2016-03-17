@@ -7,7 +7,7 @@ Follow the next instructions to integrate the InLocoMedia SDK using the AdMob Me
 
 1. Integrate InLocoMedia SDK
 ====
-Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
+Follow the 5 steps in the [Getting Started] (Getting-Started-v1) to integrate the InLocoMedia SDK to your application.
 
 2. Include InLocoMedia Adapters
 ===
@@ -85,6 +85,6 @@ If you are having trouble, verify if you are using the correct mediation version
 [add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
 [admob_deactivate_test]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/admob_deactivate_test.png
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
-[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
+[proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#proguard
 [admob]: https://apps.admob.com/
-[testing]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing
+[testing]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started-v1#testing
