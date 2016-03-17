@@ -94,7 +94,7 @@ Customizing Notification AdRequest
 ---
 Some parameters are customizable for the notification request/exibition. 
 
-- **Notification Icon Resource Id**: This paramater sets the small icon that will be shown on the notification bar. If no icon is set, it will show the default android logo.
+- **Notification Icon Resource Id**: This parameter sets the small icon that will be shown on the notification bar. If no icon is set, it will show the default android logo.
     > - Default Value: Android's default launch icon logo
 
 - **Sound Enabled**: This parameter enable/disable the notification default alarm sound when it is shown.
