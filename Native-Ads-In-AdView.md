@@ -1,5 +1,5 @@
-To use Native ads in an AdView you just need to create an **AdView** xml file, select the **type**, and set its style.
-This example was named 'native_large_list'
+To use Native ads in an AdView you just need to create an **AdView** xml file, select the **type**, and set its **style**.
+This example was named 'native_large_list':
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <in.ubee.api.ads.AdView xmlns:android="http://schemas.android.com/apk/res/android"
