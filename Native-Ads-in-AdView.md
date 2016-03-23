@@ -1,4 +1,5 @@
 To use Native ads in an AdView you just need to create an **AdView** xml file, select the **type**, and set its **style**.
+
 This example was named 'native_large_list':
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -169,19 +170,14 @@ To do this, you have to create a style resource to set the *AdView* attributes. 
 Additional Configuration Parameters
 ---
 
-- **AutoRefresh**: The *AdView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
-    > Default Value: 30 seconds refresh time.
-
 - **LoadOnAttach**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
+    
     > Default Value: false
 
 ## Usage:
 
 ```java 
 AdView adView = [...];
-
-//Auto Refresh
-adView.setAutoRefreshInterval(AdView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
 
 //Load on Attach
 adView.setLoadOnAttach(true);
@@ -194,39 +190,7 @@ adView.setLoadOnAttach(true);
     style="@style/UBNativeAd"
     app:ubAdType="native_small"
     android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    
-    app:ubAutoRefreshInterval="min_interval"
-    
+    android:layout_height="wrap_content"    
     app:ubLoadOnAttach="true">
 </in.ubee.api.ads.AdView>
 ```
-
-> You can also disable the AutoRefresh feature. For that, just use the code below
-
-> ```java 
-> AdView adView = [...];
-> adView.setAutoRefreshDisabled();
-> [...]
-> ```
-
-> **Using XML**:
-
-> ```xml
-> <in.ubee.api.ads.AdView
->     style="@style/UBNativeAd"
->     app:ubAdType="native_small"
->     android:layout_width="wrap_content"
->     android:layout_height="wrap_content"
->     app:ubAdType="display_full_screen"
->     app:ubAutoRefreshInterval="disabled"/> 
-> ```
-
-
-<in.ubee.api.ads.AdView
-    style="@style/UBNativeAd"
-    app:ubAdType="native_small"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    app:ubAdType="native_small"
-    app:ubTimeout="default_timeout"/> 
