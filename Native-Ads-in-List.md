@@ -1,4 +1,4 @@
-To use Native ads in your list you need to create a **NativeAdListAdapter** or **NativeAdRecyclerAdapter** and set it in your ListView/RecyclerView.
+To use Native ads in your list you need to create a **NativeAdListAdapter** or **NativeAdRecyclerAdapter** and use them in your ListView/RecyclerView.
 Quickstart
 ---
 ###In ListView
