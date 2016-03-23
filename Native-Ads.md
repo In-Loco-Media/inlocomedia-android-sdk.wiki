@@ -26,12 +26,12 @@ Types
 Usage
 ---
 You can use Native Ads in two ways: 
-- Native Ads in AdView: 
+- [**Native Ads in AdView**](Native-Ads-in-AdView): 
  The Native Ad will work like a Display Ad, that is, it will appear in a single view in the screen.
-- Native Ads in AdAdapter: 
+- [**Native Ads in List**](Native-Ads-in-List): 
  The Native Ads will appear inside a ListView or RecyclerView, among the items of your list.
 
-Click in the links above to learn more about each one of these ways.
+> Click in the links above to learn more about each one.
 
 [native_small_guideline]: https://s3.amazonaws.com/mobile-api/Android/v1.2/Documentation/native_ad_small_guideline.png
 [native_large_guideline]: https://s3.amazonaws.com/mobile-api/Android/v1.2/Documentation/native_ad_large_guideline.png
