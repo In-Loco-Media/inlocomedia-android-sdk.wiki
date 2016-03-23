@@ -35,8 +35,10 @@ Quickstart
 ```java 
 AdView adView = new AdView(context);
 adView.setType(AdType.DISPLAY_BANNER_SMALL);
-parent.addView(adView);
 adView.loadAd();
+
+// The parent view where you want to attach the AdView
+parent.addView(adView);
 ```
 
 ### Using XML
