@@ -44,7 +44,6 @@ parent.addView(adView);
 ### Using XML
 
 You just need to add a **AdView** in your xml layout and select the **type**.
-The view will stay hidden (View.GONE) until the ad is loaded.
 ```xml
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
