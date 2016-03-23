@@ -66,7 +66,7 @@ public void onResume() {
 @Override
 public void onPause() {
     if (adView != null) {
-       adView.onPause();
+       adView.onPause(isFinishing());
     }
     super.onPause();
 }
