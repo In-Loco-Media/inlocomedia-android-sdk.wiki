@@ -143,6 +143,7 @@ Bellow you see all attributes that you can stylize, which already exist on the L
 
 Additional Configuration Parameters
 ---
+These parameters can be set in the web dashboard, on Ad Unit settings.
 
 - **ExhibitionType**: Set the exhibition type of NativeAdAdapter. The possible values are IMMEDIATELY and AFTER_SCROLLING.
     - IMMEDIATELY: When an ad is loaded, it is put in a current visible position of the list.
