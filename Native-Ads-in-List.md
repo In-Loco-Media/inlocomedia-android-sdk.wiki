@@ -1,0 +1,165 @@
+To use Native ads in your list you need to create a **NativeAdListAdapter** or **NativeAdRecyclerAdapter** and set it in your ListView/RecyclerView.
+Quickstart
+---
+###In ListView
+```java
+List<String> values = ...;
+
+ArrayAdapter<String> originalAdapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, values);
+
+// Include your Ad Layout here. You can use the one bellow as an example
+NativeAdListAdapter adAdapter = new NativeAdListAdapter(this, originalAdapter, R.layout.ub_native_large);
+
+AdRequest adRequest = new AdRequest().setAdUnitId(<YOUR_AD_UNIT_ID>);
+adAdapter.loadAds(adRequest);
+
+ListView listView = (ListView) findViewById(android.R.id.list);
+listView.setAdapter(adAdapter);
+```
+
+###In RecyclerView
+```java
+List<String> values = ...;
+
+ArrayAdapter<String> originalAdapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, values);
+
+// Include your Ad Layout here. You can use the one bellow as an example
+NativeAdRecyclerAdapter adAdapter = new NativeAdRecyclerAdapter(this, originalAdapter, R.layout.ub_native_large);
+
+AdRequest adRequest = new AdRequest().setAdUnitId(<YOUR_AD_UNIT_ID>);
+adAdapter.loadAds(adRequest);
+
+RecyclerView recyclerView = (RecyclerView) findViewById(android.R.id.list);
+recyclerView.setLayoutManager(/* You can use the LayoutManager of your preference */);
+recyclerView.setAdapter(adAdapter);
+```
+
+Notify Activity Lifecycle Events
+---
+You need notify the Activity destroy event to *NativeAdAdapter* for internal control.
+```java
+@Override
+public void onDestroy() {
+    if (adAdapter != null) {
+       adAdapter.onDestroy();
+    }
+    super.onDestroy();
+}
+```
+
+Styling
+---
+The main advantage of Native ads is that you can stylize the advertisement as you want.
+
+To do this, you have to use an **AdAdapterItemView** in your native ad layout xml, where you will set the style resource, and after pass the layout and the AdAdapterItemView id to the constructor of the NativeAdAdapter.
+
+```xml
+<!-- stylized_native_ad.xml -->
+
+<?xml version="1.0" encoding="utf-8"?>
+<com.inlocomedia.android.ads.nativeads.AdAdapterItemView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ad_item"
+    style="@style/UBNativeAd"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clickable="true">
+
+    <!--Include your Ad Layout here.-->
+    <include layout="@layout/ub_native_large"/>
+
+</com.inlocomedia.android.ads.nativeads.AdAdapterItemView>
+```
+
+```java
+NativeAdListAdapter adAdapter = new NativeAdListAdapter(this, adapter, R.layout.stylized_native_ad, R.id.ad_item);
+```
+
+```java
+NativeAdRecyclerAdapter adAdapter = new NativeAdRecyclerAdapter(this, adapter, R.layout.stylized_native_ad, R.id.ad_item);
+```
+
+Bellow you see all attributes that you can stylize, which already exist on the Library Project. 
+```xml
+<style name="UBNativeAd" parent="@android:style/Widget">
+        <item name="android:background">@android:color/white</item>
+        <item name="ubTitleTextStyle">@style/UBNativeAd.Title</item>
+        <item name="ubDescriptionTextStyle">@style/UBNativeAd.Description</item>
+        <item name="ubHighlightTextStyle">@style/UBNativeAd.Highlight</item>
+        <item name="ubButtonTextStyle">@style/UBNativeAd.ButtonText</item>
+        <item name="ubDiscountPercentageTextStyle">@style/UBNativeAd.DiscountPercentage</item>
+        <item name="ubPromotionalPriceTextStyle">@style/UBNativeAd.PromotionalPrice</item>
+        <item name="ubNonPromotionalPriceTextStyle">@style/UBNativeAd.NonPromotionalPrice</item>
+        <item name="ubBackgroundButton">@drawable/bg_button</item>
+    </style>
+
+    <style name="UBNativeAd.Title" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="typeface">@null</item>
+    </style>
+
+    <style name="UBNativeAd.Highlight" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/ub_green_highlight</item>
+        <item name="typeface">@null</item>
+    </style>
+
+    <style name="UBNativeAd.Description" parent="@android:style/Widget.TextView">
+        <item name="android:textColor">@color/ub_gray_dark</item>
+        <item name="android:textSize">14sp</item>
+        <item name="typeface">@null</item>
+    </style>
+
+    <style name="UBNativeAd.ButtonText" parent="@android:style/Widget.TextView">
+        <item name="android:textColor">@color/ub_native_button</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="typeface">@null</item>
+    </style>
+
+    <style name="UBNativeAd.DiscountPercentage" parent="@android:style/Widget.TextView">
+        <item name="android:background">@drawable/ub_discount_percentage</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#FFF</item>
+    </style>
+
+    <style name="UBNativeAd.NonPromotionalPrice" parent="@android:style/Widget.TextView">
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/ub_gray_dark</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="UBNativeAd.PromotionalPrice" parent="@android:style/Widget.TextView">
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/ub_green_highlight</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+```
+
+
+Additional Configuration Parameters
+---
+
+- **ExhibitionType**: Set the exhibition type of NativeAdAdapter. The possible values are IMMEDIATELY and AFTER_SCROLLING.
+    - IMMEDIATELY: When an ad is loaded, it is put in a current visible position of the list.
+    - AFTER_SCROLLING: When the ad is loaded, it is put out of the current portion visible of the list, so the ad will appear only after the user scrolling. 
+        
+        > The mode AFTER_SCROLLING don't cause that unpleasant abrupt changes in the list when the ads are loaded. 
+ 
+    > Default Value: IMMEDIATELY
+
+- **ItemsInterval**: Set the amount of original items that will be showed between each native ad.
+
+    > Default Value: 5
+
+- **InitialPosition**: Set the position of the first native ad. If this parameter is 0, the first ad will appear in the position 'ItemsInterval + 1'.
+
+    > Default Value: 0
+
+- **AdsCountLimit**: Set the limit of native ads exhibition in that adapter. If this parameter is 0, the ads will be loaded while there are items.
+
+    > Default Value: 0
