@@ -2,7 +2,7 @@ Native ads are advertisements that allow you to customize them according to the 
 
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
 
-In general, native ads have the follow elements:
+In general, native ads have the following elements:
 - Title
 - Description
 - Highlight text
@@ -10,7 +10,7 @@ In general, native ads have the follow elements:
 - Feature image
 - Button
 
-There are 2 predefined types of Native Ad: **Small** and **Large**. Each type disposes the elements in a different way.
+There are 2 predefined types of Native Ads: **Small** and **Large**. Each type lays out the elements in a different way.
 
 
 Types
@@ -21,7 +21,7 @@ Types
 ### Large
 ![native_large_guideline]
 
-> If you want to rearrange the elements of a native ad to to fit better your layout, you can create your own layout. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement may not load!
+> If you want to rearrange the elements of a native ad to better fit your layout, you can create your own native ad layout. But you can **only arrange** the elements. If you remove any element of the layout, the advertisement may not load!
 
 Usage
 ---
@@ -29,7 +29,7 @@ You can use Native Ads in two ways:
 - [**Native Ads in AdView**](Native-Ads-in-AdView): 
  The Native Ad will work like a Display Ad, that is, it will appear in a single view in the screen.
 - [**Native Ads in List**](Native-Ads-in-List): 
- The Native Ads will appear inside a ListView or RecyclerView, among the items of your list.
+ The Native Ads will appear inside a ListView or RecyclerView, amongst the items of your list.
 
 > Click in the links above to learn more about each one.
 
