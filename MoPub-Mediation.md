@@ -75,6 +75,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
+|    [2.0.0]                |        2.+              |
 |    [1.4.2] \(MoPub v4\)   |        1.11+            |
 |    [1.3.0] \(MoPub v3\)   |        1.10+            |
 |           [1.2.4]         |        1.8~1.9.3        |
