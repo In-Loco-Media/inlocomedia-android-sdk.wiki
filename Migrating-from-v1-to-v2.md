@@ -8,6 +8,24 @@ Ubee
 - Class **in.ubee.api.UbeeOptions** was removed. Please use **com.inlocomedia.android.InLocoMediaOptions** instead;
 - Method **UbeeOptions.setAdsKey(String id, String secret)** replaced to **InLocoMediaOptions.setAdsKey(String id)**;
 
+## Old
+```java
+UbeeOptions options = UbeeOptions.getInstance(this);
+options.setDevelopmentDevices();
+options.setLogEnabled(true);
+options.setAdsKey("app id", "secret");
+Ubee.init(this, options);
+```
+
+## New
+```java
+InLocoMediaOptions options = InLocoMediaOptions.getInstance(this);
+options.setDevelopmentDevices();
+options.setLogEnabled(true);
+options.setAdsKey("app id");
+InLocoMedia.init(this, options);
+```
+
 Ads
 ---
 
