@@ -5,7 +5,7 @@ An InterstitialAd is an advertisement that will fill the screen with its content
 ### Quick usage:
 
 - Create your AdUnit [here][new_ad_unit]
-> If you are having trouble with the AdUnit, check this session
+> If you are having trouble with the AdUnit, check this section
 
 - Put the code bellow where you want to show the Ad to do this test
 
