@@ -36,6 +36,6 @@ interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
 });
 
 AdRequest adRequest = new AdRequest();
-adRequest.setAdUnitId("<Your Ad Unit created on the link above>");interstitialAd.loadAd();
+adRequest.setAdUnitId("<Your Ad Unit created on the link above>");
 interstitialAd.loadAd(adRequest);
 ```
