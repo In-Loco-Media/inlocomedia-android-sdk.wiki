@@ -195,7 +195,7 @@ Additional Configuration Parameters
     ```
 <br>
 
-- **RefreshTime**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
+- **Refresh rate**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: 30 seconds
 
     #### Usage:
