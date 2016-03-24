@@ -174,23 +174,33 @@ Additional Configuration Parameters
     
     > Default Value: false
 
-## Usage:
+    #### Usage:
+    ```java 
+    AdView adView = [...];
 
-```java 
-AdView adView = [...];
+    //Load on Attach
+    adView.setLoadOnAttach(true);
+    [...]
+    ```
 
-//Load on Attach
-adView.setLoadOnAttach(true);
-[...]
-```
+    ##### Using XML
+    ```xml
+    <in.ubee.api.ads.AdView
+        style="@style/UBNativeAd"
+        app:ubAdType="native_small"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"    
+        app:ubLoadOnAttach="true">
+    </in.ubee.api.ads.AdView>
+    ```
+<br>
 
-### Using XML
-```xml
-<in.ubee.api.ads.AdView
-    style="@style/UBNativeAd"
-    app:ubAdType="native_small"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"    
-    app:ubLoadOnAttach="true">
-</in.ubee.api.ads.AdView>
-```
+- **RefreshTime**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
+    > Default Value: 30 seconds
+
+    #### Usage:
+    You can set the RefreshTime in the Ad Unit page, in the In Loco Media dashboard.
+
+![native_ad_config]
+
+[native_ad_config]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_unit_config.png
