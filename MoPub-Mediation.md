@@ -11,12 +11,17 @@ Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the U
 2. Integrate InLocoMedia Adapters
 ---
 The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMedia for the main Ad Mediation Platforms. 
+2. Include InLocoMedia Adapters
+===
+The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters for the MoPub mediation.
 
-The integration is simple:
-
- 1. Download the latest [**InLocoMedia Adapters Library**] [latest_library];
- 2. Put the **inlocomedia-adapters-mopub-[version].jar** in the ***libs*** folder of your Android project.
-
+ - Include the latest adapter in your build.gradle file: 
+```groovy
+dependencies {
+   [...]
+   compile 'com.inlocomedia.android:android-admob-adapter:2.0.+'
+}
+```
 3. Include a New Network
 --
 Add a new Network in the MoPub Web Interface. You must create a new network for each Banner Ad size.
