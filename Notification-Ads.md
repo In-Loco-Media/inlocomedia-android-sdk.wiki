@@ -13,7 +13,7 @@ You need to register our BroadcastReceiver in your AndroidManifest.xml file.
 ```xml
 <application> 
     [...]
-    <receiver android:name="in.ubee.api.ads.AdReceiver" android:exported="false" >
+    <receiver android:name="com.inlocomedia.android.InLocoMediaReceiver" android:exported="false" >
     </receiver>
 </application>
 ```
@@ -49,16 +49,16 @@ Initialization
 To Enable/Disable your application to show the Notifications, you just need to call the following method.
 
 ```java
-Ubee.setNotificationAdEnabled(Context context, boolean notificationEnabled);
+InLocoMedia.setNotificationAdEnabled(Activity activity, boolean notificationEnabled);
 ```
 
 > **It is Required** that you set the small icon that will appear on the device status bar. If no valid resource id is set, the default android logo will appear. Check the Customizing Notification AdRequest session below to read how to do it.
 
-> **Warning**: If your app already shows other Notifications, do not use the notificationId 8233, because the Ubee SDK already uses this id. 
+> **Warning**: If your app already shows other Notifications, do not use the notificationId 8233, because the sdk already uses this id. 
 
 Notification Reactivation on Device Boot
 ---
-Once your app is registered to show Notification Ads, the Ubee SDK will show the ads even when the app is not running. The SDK will do this until either the *Ubee.setNotificationAdsDisabled(context)* method is called, or the device is turned off.
+Once your app is registered to show Notification Ads, the sdk will show the ads even when the app is not running. The SDK will do this until either the *InLocoMedia.setNotificationAdEnabled(activity, false)* method is called, or the device is turned off.
 
 If the device is restarted, you may want the SDK to keep showing Notification Ads.
 To do this, you just need to add the **android.permission.RECEIVE_BOOT_COMPLETED** permission and the **android.intent.action.BOOT_COMPLETED** intent-filter in the NotificationReceiver declaration, in the AndroidManifest file.
@@ -70,7 +70,7 @@ Your manifest file will be similar to this:
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     
     <application> 
-        <receiver android:name="in.ubee.api.ads.AdReceiver" android:exported="false" >
+        <receiver android:name="com.inlocomedia.android.InLocoMediaReceiver" android:exported="false" >
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
@@ -95,9 +95,9 @@ Custom Actions Before Presenting Notifications
 
 In order to have access to the Notification ad, it is necessary to register a broadcast receiver in your manifest file. It will receive an intent with the id of the notification that is ready. It is possible to access the notification data to evaluate if the notification is of interest, show it to the user or simply discard the notification ad.
 
-Example (YourReceiver class listens to the **in.ubee.api.ads.actions.NOTIFICATION_READY** broadcast):
+Example (YourReceiver class listens to the **com.inlocomedia.android.ads.actions.NOTIFICATION_READY** broadcast):
 ```java
-public class <YourReceiver> extends BroadcastReceiver{
+public class <YourReceiver> extends BroadcastReceiver {
 
     public static final String NOTIFICATION_EXTRA_ID = "NOTIFICATION_EXTRA_ID";
 
@@ -111,13 +111,13 @@ public class <YourReceiver> extends BroadcastReceiver{
             if (id != null) {
                 
                 // Just shows the notification to the app user
-                Ubee.showNotificationById(context, id);
+                InLocoMedia.showNotificationById(context, id);
                 
                 // Recover notification data
-                NotificationAdResponse response = Ubee.getNotificationById(context, id);
+                NotificationAdResponse response = InLocoMedia.getNotificationById(context, id);
                 
                 // Discard notification
-                Ubee.discardNotificationById(context, id);
+                InLocoMedia.discardNotificationById(context, id);
             }
         }
     }
@@ -129,7 +129,7 @@ public class <YourReceiver> extends BroadcastReceiver{
           android:exported="false" >
             <intent-filter>
                 <category android:name="android.intent.category.DEFAULT" />
-                <action android:name="in.ubee.api.ads.actions.NOTIFICATION_READY"/>
+                <action android:name="com.inlocomedia.android.ads.actions.NOTIFICATION_READY"/>
             </intent-filter>
 </receiver>
 ```
@@ -143,12 +143,6 @@ Some parameters are customizable for the notification request/exibition.
 - **Notification Icon Resource Id**: This parameter sets the small icon that will be shown on the notification bar. If no icon is set, it will show the default android logo.
     > - Default Value: Android's default launch icon logo
 
-- **Sound Enabled**: This parameter enables/disables the notification default alarm sound when it is shown.
-    > - Default Value: true
-
-- **Vibration Enabled**: This parameter enables/disables the notification default alarm vibration when it is shown.
-    > - Default Value: false
-    
     > **Warning** this flag requires the ``` <uses-permission android:name="android.permission.VIBRATE" />``` permission.
 
 Usage
@@ -157,11 +151,13 @@ Usage
 ```java
 NotificationAdRequest request = new NotificationAdRequest();
 
+// The icon that will be shown on the notification alert
 request.setNotificationIconResourceId(iconResourceId);
-request.setSoundEnabled(true | false);
-request.setVibrationEnabled(true | false);
 
-Ubee.setNotificationAdRequest(context, request);
+// If the sdk should ask for Location permission when enabling the notification ads. Required for Android M and above.
+request.setAskForPermissionEnabled(boolean) 
+
+InLocoMedia.setNotificationAdRequest(activity, request);
 ```
 
 Recommendations
