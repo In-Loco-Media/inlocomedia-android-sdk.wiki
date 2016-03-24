@@ -8,13 +8,15 @@ Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the I
 
 2. Integrate InLocoMedia Adapters
 ---
-The InLocoMedia-Adapters is a library that contains the adapters of the InLocoMedia for the main Ad Mediation Platforms. 
+The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters for the DFP mediation.
 
-The integration is simple:
-
- 1. Download the latest [**InLocoMedia Adapters Library**] [latest_library];
- 2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
-
+ - Include the latest adapter in your build.gradle file: 
+```groovy
+dependencies {
+   [...]
+   compile 'com.inlocomedia.android:android-admob-adapter:2.0.+'
+}
+```
 3. Configuring the DFP
 ---
 Select the intended ad type to continue the integration:
