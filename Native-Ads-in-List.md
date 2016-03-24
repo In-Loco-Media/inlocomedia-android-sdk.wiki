@@ -143,13 +143,11 @@ Bellow you see all attributes that you can stylize, which already exist on the L
 
 Additional Configuration Parameters
 ---
-These parameters can be set in the web dashboard, on Ad Unit settings.
-
-- **ExhibitionType**: Set the exhibition type of NativeAdAdapter. The possible values are IMMEDIATELY and AFTER_SCROLLING.
-    - IMMEDIATELY: When an ad is loaded, it is put in a current visible position of the list.
-    - AFTER_SCROLLING: When the ad is loaded, it is put out of the current portion visible of the list, so the ad will appear only after the user scrolling. 
+- **ExhibitionType**: Set the exhibition type of a NativeAdAdapter. The possible values are *IMMEDIATELY* and *AFTER_SCROLLING*.
+    - *IMMEDIATELY*: When an ad is loaded, it is put in a current visible position of the list.
+    - *AFTER_SCROLLING*: When the ad is loaded, it is put out of the current portion visible of the list, so the ad will appear only after the user scrolling. 
         
-        > The mode AFTER_SCROLLING don't cause that unpleasant abrupt changes in the list when the ads are loaded. 
+        > The mode *AFTER_SCROLLING* don't cause that unpleasant abrupt changes in the list when the ads are loaded. 
  
     > Default Value: IMMEDIATELY
 
@@ -157,10 +155,17 @@ These parameters can be set in the web dashboard, on Ad Unit settings.
 
     > Default Value: 5
 
-- **InitialPosition**: Set the position of the first native ad. If this parameter is 0, the first ad will appear in the position 'ItemsInterval + 1'.
+- **InitialPosition**: Set the position of the first native ad.
 
-    > Default Value: 0
+    > Default Value: 'ItemsInterval + 1'
 
-- **AdsCountLimit**: Set the limit of native ads exhibition in that adapter. If this parameter is 0, the ads will be loaded while there are items.
+- **AdsCountLimit**: Set the limit of native ads exhibition in that adapter.
 
-    > Default Value: 0
+    > Default Value: 'No Limit'
+
+<br>
+ 
+The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
+![native_ad_config]
+
+[native_ad_config]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_unit_config.png
