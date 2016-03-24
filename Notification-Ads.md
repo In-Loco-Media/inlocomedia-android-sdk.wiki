@@ -136,14 +136,22 @@ public class <YourReceiver> extends BroadcastReceiver {
 
 If you only want to listen to the notifications sent, there is no need to implement and register the broadcast receiver. You can implement just the listener for the campaign creation action. The broadcast reporting that the notification is ready will not be sent, and the notification will be automatically shown when ready.
 
+Audio and Sound Alerts
+---
+
+- When creating a campaign, you can opt to enable audio and vibration alerts when the notification is received
+   ![notifications_enable_audio_and_vibration]
+
+   > **Warning** this flag requires the ``` <uses-permission android:name="android.permission.VIBRATE" />``` permission.
+
 Customizing Notification AdRequest
 ---
+
 Some parameters are customizable for the notification request/exibition. 
 
 - **Notification Icon Resource Id**: This parameter sets the small icon that will be shown on the notification bar. If no icon is set, it will show the default android logo.
-    > - Default Value: Android's default launch icon logo
 
-    > **Warning** this flag requires the ``` <uses-permission android:name="android.permission.VIBRATE" />``` permission.
+    > - Default Value: Android's default launch icon logo
 
 Usage
 ---
@@ -164,8 +172,8 @@ Recommendations
 ---
 - The notification service has some optimizations that may delay the Ad delivery to reduce considerably the battery usage. If you want to make a quick test to receive the Ad at the exact moment, you can just call as shown below:
 ```java
-Ubee.setNotificationAdEnabled(Context, true);
-Ubee.setNotificationAdEnabled(Context, false);
+InLocoMedia.setNotificationAdEnabled(Activity, true);
+InLocoMedia.setNotificationAdEnabled(Activity, false);
 ```
 
 It can be done with a toggle view that allows the user to opt-out the service. It's recommended to allow the user to disable it if he does not want to receive the campaigns.
@@ -176,3 +184,4 @@ So if you want to create a new campaign and immediately go test it, you need to 
 
 [dev_mode]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#testing-integration
 [getting_started]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started
+[notifications_enable_audio_and_vibration]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/notification_ad_enable_audio_and_vibration.png
