@@ -8,10 +8,6 @@ For more information, check our [website][In Loco Media].
 
 > Versions lower than 9 aren't supported. 
 
-### InLocoMedia SDK v1
-
-If you use version 1.x.x of the InLocoMedia SDK, follow the steps [**here**](Home)
-
 ## Ad Mediation Platforms
 Do you use one of these platforms?
 
@@ -48,7 +44,13 @@ Currently configurable features:
    - A popup should be shown. Press **OK** to proceed.
    - You should have a Android Studio workspace with two sample projects. 
 
+### InLocoMedia SDK v1
+
+ - If you use version 1.x of the InLocoMedia SDK, follow the steps [**here**](Home)
+ - If you are migrating from version 1.x to 2.x, follow the steps [**here**][migrating]
+
 [In Loco Media]: http://inlocomedia.com
 [AdMob]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/admob_logo.png
 [MoPub]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/mopub_logo.png
 [DFP]: https://s3.amazonaws.com/mobile-api/Android/v1.6/Documentation/dfp_logo.jpg
+[migrating]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Migrating-from-v1-to-v2
