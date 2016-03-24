@@ -143,7 +143,7 @@ Bellow you see all attributes that you can stylize, which already exist on the L
 
 Additional Configuration Parameters
 ---
-- **ExhibitionType**: Set the exhibition type of a NativeAdAdapter. The possible values are *IMMEDIATELY* and *AFTER_SCROLLING*.
+- **Display mode**: Set the display mode of a NativeAdAdapter. The possible values are *IMMEDIATELY* and *AFTER_SCROLLING*.
     - *IMMEDIATELY*: When an ad is loaded, it is put in a current visible position of the list.
     - *AFTER_SCROLLING*: When the ad is loaded, it is put out of the current portion visible of the list, so the ad will appear only after the user scrolling. 
         
@@ -151,15 +151,15 @@ Additional Configuration Parameters
  
     > Default Value: IMMEDIATELY
 
-- **ItemsInterval**: Set the amount of original items that will be showed between each native ad.
+- **Interval between ads**: Set the amount of original items that will be showed between each native ad.
 
     > Default Value: 5
 
-- **InitialPosition**: Set the position of the first native ad.
+- **Ad initial position**: Set the position of the first native ad.
 
-    > Default Value: 'ItemsInterval + 1'
+    > Default Value: 'The same value as the interval between items'
 
-- **AdsCountLimit**: Set the limit of native ads exhibition in that adapter.
+- **Ad limits**: Set the limit of native ads loaded in that adapter.
 
     > Default Value: 'No Limit'
 
