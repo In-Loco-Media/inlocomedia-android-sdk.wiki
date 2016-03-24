@@ -33,6 +33,5 @@ You can use Native Ads in two ways:
 
 > Click in the links above to learn more about each one.
 
-[native_small_guideline]: https://s3.amazonaws.com/mobile-api/Android/v1.2/Documentation/native_ad_small_guideline.png
-[native_large_guideline]: https://s3.amazonaws.com/mobile-api/Android/v1.2/Documentation/native_ad_large_guideline.png
-[native_coupon_guideline]: https://s3.amazonaws.com/mobile-api/Android/v1.2/Documentation/native_ad_coupon_guideline.png
+[native_small_guideline]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_small_guideline.png
+[native_large_guideline]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_large_guideline.png
