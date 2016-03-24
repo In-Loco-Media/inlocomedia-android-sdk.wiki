@@ -4,9 +4,10 @@ An InterstitialAd is an advertisement that will fill the screen with its content
 
 ### Quick usage:
 
-- Put the code bellow where you want to show the Ad to do this test
-
 - Create your AdUnit [here][new_ad_unit]
+> If you are having trouble with the AdUnit, check this session
+
+- Put the code bellow where you want to show the Ad to do this test
 
 ```java
 InterstitialAd interstitialAd = new InterstitialAd(context);
@@ -39,3 +40,5 @@ AdRequest adRequest = new AdRequest();
 adRequest.setAdUnitId("<Your Ad Unit created on the link above>");
 interstitialAd.loadAd(adRequest);
 ```
+
+[new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
