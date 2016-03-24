@@ -34,7 +34,7 @@ Quickstart
 
 - Create your AdUnit [here][new_ad_unit]
 
-> If you are having trouble with the AdUnit, check this session
+> If you are having trouble with the AdUnit, check this section
 
 - Create your AdView to show your AdUnit
 
