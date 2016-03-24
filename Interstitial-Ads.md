@@ -4,6 +4,10 @@ An InterstitialAd is an advertisement that will fill the screen with its content
 
 ### Quick usage:
 
+- Put the code bellow where you want to show the Ad to do this test
+
+- Create your AdUnit [here][new_ad_unit]
+
 ```java
 InterstitialAd interstitialAd = new InterstitialAd(context);
 interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
@@ -11,7 +15,7 @@ interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
     @Override
     public void onAdReady(final InterstitialAd ad) {
         //Called when the view has received an advertisement and is ready to be shown
-        //You can call the interstitialAd present metodo here, or save it for any other moment you wish to present it.
+        //You can call the interstitialAd present method here, or save it for any other moment you wish to present it.
         ad.show();
     }
     
@@ -30,5 +34,8 @@ interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
         //Called right before the interstitialAd content is dismissed on the screen 
     }
 });
-interstitialAd.loadAd();
+
+AdRequest adRequest = new AdRequest();
+adRequest.setAdUnitId("<Your Ad Unit created on the link above>");interstitialAd.loadAd();
+interstitialAd.loadAd(adRequest);
 ```
