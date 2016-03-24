@@ -13,7 +13,6 @@ Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the I
 ===
 The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters for the AdMob mediation.
 
-The integration is simple:
  - Include the latest adapter in your build.gradle file: 
 ```groovy
 dependencies {
