@@ -14,16 +14,13 @@ Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the I
 The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters for the AdMob mediation.
 
 The integration is simple:
- 1. Include the latest adapter in your build.gradle file: 
+ - Include the latest adapter in your build.gradle file: 
 ```groovy
 dependencies {
    [...]
    compile 'com.inlocomedia.android:android-admob-adapter:2.0.+'
 }
 ```
- 1. Download the latest [**InLocoMedia Adapters Library**] [latest_library];
- 2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
-
 3. Add an AdMob Custom Event
 ===
 1. **Sign in** to your [AdMob][admob] account.
