@@ -32,10 +32,18 @@ When an image ad won't take up the entire allotted space for the banner, we'll c
 Quickstart
 ---
 
+- Create your AdUnit [here][new_ad_unit]
+
+> If you are having trouble with the AdUnit, check this session
+
+- Create your AdView to show your AdUnit
+
 ```java 
 AdView adView = new AdView(context);
 adView.setType(AdType.DISPLAY_BANNER_SMALL);
-adView.loadAd();
+AdRequest adRequest = new AdRequest();
+adRequest.setAdUnitId(getString(R.string.display_ad_unit));
+adView.loadAd(adRequest);
 
 // The parent view where you want to attach the AdView
 parent.addView(adView);
@@ -53,7 +61,7 @@ You just need to add a **AdView** in your xml layout and select the **type**.
 
     <!-- Your layout -->
 
-    <in.ubee.api.ads.AdView
+    <com.inlocomedia.android.ads.AdView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         app:ubLoadOnAttach="true"
@@ -70,14 +78,15 @@ You need notify the Activity lifecycle events for *AdView* internal control.
 public void onResume() {
     super.onResume();
     if (adView != null) {
-      adView.onResume();
+       adView.resume();
     }
 } 
 
 @Override
 public void onPause() {
     if (adView != null) {
-      adView.onPause();
+    // The pause method receives a boolean that you should fill with the activity isFinishing() method, or false if you do no have the access to the method
+       adView.pause(isFinishing());
     }
     super.onPause();
 }
@@ -85,12 +94,11 @@ public void onPause() {
 @Override
 public void onDestroy() {
     if (adView != null) {
-      adView.onDestroy();
+       adView.destroy();
     }
     super.onDestroy();
 }
 ```
-
 
 AdView load Listener
 ===
@@ -115,10 +123,6 @@ adView.setAdListener(new AdViewListener() {
 Aditional Configuration Parameters
 ---
 
-
-- **AutoRefresh**: The *AdView* has an auto-refresh functionality. You can set a time interval in seconds to make the view automatically load new advertisements. It must be a value between 30 and 120 seconds.
-    > Default Value: 30 seconds refresh time.
-
 - **LoadOnAttach**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: false
 
@@ -137,13 +141,10 @@ adView.setLoadOnAttach(true);
 
 ### Using XML
 ```xml
-<in.ubee.api.ads.AdView
+<com.inlocomedia.android.ads.AdView
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     app:ubAdType="display_full_screen"
-    
-    app:ubAutoRefreshInterval="min_interval"
-    
     app:ubLoadOnAttach="true"
     />
 ```
@@ -159,7 +160,7 @@ adView.setLoadOnAttach(true);
 > **Using XML**:
 
 > ```xml
-> <in.ubee.api.ads.AdView
+> <com.inlocomedia.android.ads.AdView
 >     android:layout_width="wrap_content"
 >     android:layout_height="wrap_content"
 >     app:ubAdType="display_full_screen"
@@ -167,3 +168,4 @@ adView.setLoadOnAttach(true);
 > ```
 
 [smart_banner_example]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/smart_banner_example.png
+[new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
