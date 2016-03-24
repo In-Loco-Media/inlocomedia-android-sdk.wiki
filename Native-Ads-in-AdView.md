@@ -199,7 +199,7 @@ Additional Configuration Parameters
     > Default Value: 30 seconds
 
     #### Usage:
-    You can set the RefreshTime in the Ad Unit page, in the In Loco Media dashboard.
+    You can set the Refresh rate in the Ad Unit page, in the In Loco Media dashboard.
 
 ![native_ad_config]
 
