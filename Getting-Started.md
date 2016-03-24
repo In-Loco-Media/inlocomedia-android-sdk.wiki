@@ -94,14 +94,20 @@ To get test ads on this device, call: options.setDevelopmentDevices("<Your_Devic
 
 Your first AdView
 ---
-Include your first AdView to your application, in order to be sure that the integration is successfully finished. 
+We will now include an AdView in your application in order to be sure that the integration is successfully finished. 
 
 Do not forget to set it in the development environment as shown above.
+
+- Create your AdUnit for the AdView [here] [new_ad_unit]
+- Put the code bellow where you want to show the Ad to do this test
 
 ``` java
 AdView adView = new AdView(context);
 adView.setType(AdType.DISPLAY_BANNER_SMALL);
-adView.loadAd();
+
+AdRequest adRequest = new AdRequest();
+adRequest.setAdUnitId("<Your Ad Unit created on the link above>");
+adView.loadAd(adRequest);
 
 // The parent view where you want to attach de AdView
 parent.addView(adView);
@@ -154,3 +160,4 @@ Samples
 [sign_up]: http://inlocomedia.com/
 [changelog]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/blob/master/CHANGELOG.md
 [protobuff]: https://code.google.com/p/protobuf/
+[new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
