@@ -210,7 +210,7 @@ If you obfuscate your code with proguard, remember to put those lines in your pr
   [framework]: https://s3.amazonaws.com/mobile-api/IOS/1.1/UbeeAPI.framework.zip
   [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
   [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
-  [application_list]: http://accounts.inlocomedia.com/publisher#campanhas
+  [application_list]: https://accounts.inlocomedia.com/pt-BR/publishers
 
 [android_support_library]: http://developer.android.com/tools/support-library/setup.html
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
