@@ -24,7 +24,7 @@ Otherwise:
 - Click on **New order** button.
 - Insert the attributes:
     - Name: **InLocoMediaOrder**
-    - Advertiser: *Ad a new company*
+    - Advertiser: *Add a new company*
         - Type: **Ad network**
         - Name: **InLocoMedia**
     - Trafficker: *[Someone responsible for tracking the performance of this order]*
