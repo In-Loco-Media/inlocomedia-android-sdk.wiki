@@ -75,7 +75,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
-|     2.0.0                 |        2.+              |
+|    [2.0.0]                |        2.+              |
 |    [1.4.2] \(MoPub v4\)   |        1.11+            |
 |    [1.3.0] \(MoPub v3\)   |        1.10+            |
 |           [1.2.4]         |        1.8~1.9.3        |
@@ -85,7 +85,7 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-mopub-1.2.4.jar
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
 [1.4.2]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.2/inlocomedia-adapters-mopub-1.4.2.jar
-[latest_library]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.2/inlocomedia-adapters-mopub-1.4.2.jar
+[2.0.0]: http://search.maven.org/remotecontent?filepath=com/inlocomedia/android/android-mopub-adapter/2.0.0/android-mopub-adapter-2.0.0.jar
 
 [add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order.png
 [add_order_1]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_1.png
