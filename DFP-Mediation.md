@@ -24,22 +24,6 @@ Select the intended ad type to continue the integration:
 - [**Smart Banner**](DFP-Smart-Banner)
 - [**Interstitial**](DFP-Interstitial)
 
-Proguard
----
-
-If you obfuscate your code with proguard, remember to put those lines in your proguard.cfg file:
-```xml
--keep public class in.ubee.**
--keepclassmembers public class in.ubee.* {
-    *;
-}
-
--keep public class com.inlocomedia.**
--keepclassmembers public class com.inlocomedia.* {
-    *;
-}
-```  
-
 Compatibility
 ===
 If you are having trouble, verify if you are using the correct mediation version for the current SDK you are using
