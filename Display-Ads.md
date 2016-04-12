@@ -34,7 +34,7 @@ Quickstart
 
 - Create your AdUnit [here][new_ad_unit]
 
-> If you are having trouble with the AdUnit, check this section
+> If you are having trouble with the AdUnit, check [this][ad_unit] section
 
 - Create your AdView to show your AdUnit
 
@@ -169,3 +169,4 @@ adView.setLoadOnAttach(true);
 
 [smart_banner_example]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/smart_banner_example.png
 [new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
+[ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
