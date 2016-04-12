@@ -5,7 +5,7 @@ An InterstitialAd is an advertisement that will fill the screen with its content
 ### Quick usage:
 
 - Create your AdUnit [here][new_ad_unit]
-> If you are having trouble with the AdUnit, check this section
+> If you are having trouble with the AdUnit, check [this][ad_unit] section
 
 - Put the code bellow where you want to show the Ad to do this test
 
@@ -42,3 +42,4 @@ interstitialAd.loadAd(adRequest);
 ```
 
 [new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
+[ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
