@@ -147,16 +147,16 @@ Push Notification
 
 
 [new_AdUnit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
-[create_AdUnit]: http://i.imgur.com/JJCGcrt.png
-[banner_AdUnit]: http://i.imgur.com/fejrfGO.png
-[refresh_AdUnit]: http://i.imgur.com/IIwSxch.png
-[source_AdUnit]: http://i.imgur.com/uyhcjWy.png
-[category_AdUnit]: http://i.imgur.com/RJGssEX.png
-[interstitial_AdUnit]: http://i.imgur.com/mfH8GWO.png
-[native_AdUnit]: http://i.imgur.com/0UD9Svl.png
-[native_marked_AdUnit]: http://i.imgur.com/CZVQTE8.png
-[native_display_AdUnit]: http://i.imgur.com/P2QThB2.png
-[native_interval_AdUnit]: http://i.imgur.com/CHtJIux.png
-[native_initial_AdUnit]: http://i.imgur.com/5kJwR7p.png
-[native_limit_AdUnit]: http://i.imgur.com/BNlnn7I.png
-[push_AdUnit]: http://i.imgur.com/YifCQcL.png
+[create_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_create_dashboard.png
+[banner_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_banner.png
+[refresh_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_refresh_rate.png
+[source_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_ad_source.png
+[category_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_ad_categories.png
+[interstitial_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_interstitial.png
+[native_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_native.png
+[native_marked_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_native_list.png
+[native_display_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_displaymode.png
+[native_interval_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_interval.png
+[native_initial_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_initialpos.png
+[native_limit_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_limit.png
+[push_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_push.png
