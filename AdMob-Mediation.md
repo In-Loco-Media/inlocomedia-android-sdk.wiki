@@ -31,6 +31,7 @@ dependencies {
 7. Fill the fields with the following attributes:
    - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
    - Label: **InLocoMedia**
+   - Parameter: Your InLocoMedia corresponding Ad Unit Id in a json
 
    ![add_custom_event]
 8. Click **Continue**.
@@ -86,7 +87,7 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.4.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-admob-1.4.1.jar
 [2.0.0]: http://search.maven.org/remotecontent?filepath=com/inlocomedia/android/android-admob-adapter/2.0.0/android-admob-adapter-2.0.0.jar
 
-[add_custom_event]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/add-custom-event.png
+[add_custom_event]: https://s3.amazonaws.com/mobile-api/Unity/Documentation/add_custom_event_unity.png
 [admob_deactivate_test]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/admob_deactivate_test.png
 [custom_event_guide]: https://developers.google.com/admob/android/custom-events
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
