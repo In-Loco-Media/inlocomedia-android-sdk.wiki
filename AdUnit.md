@@ -147,16 +147,16 @@ Push Notification
 
 
 [new_AdUnit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
-[create_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_create_dashboard.png
-[banner_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_banner.png
-[refresh_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_refresh_rate.png
-[source_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_ad_source.png
-[category_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_ad_categories.png
-[interstitial_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_interstitial.png
-[native_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_native.png
-[native_marked_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_native_list.png
-[native_display_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_displaymode.png
-[native_interval_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_interval.png
-[native_initial_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_initialpos.png
-[native_limit_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_native_settings_limit.png
-[push_AdUnit]: https://s3.amazonaws.com/mobile-api/Documentation/Android/v2/ad_unit_select_push.png
+[create_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_create_dashboard.png
+[banner_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_banner.png
+[refresh_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_refresh_rate.png
+[source_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_ad_source.png
+[category_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_ad_categories.png
+[interstitial_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_interstitial.png
+[native_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_native.png
+[native_marked_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_native_list.png
+[native_display_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_native_settings_displaymode.png
+[native_interval_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_native_settings_interval.png
+[native_initial_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_native_settings_initialpos.png
+[native_limit_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_native_settings_limit.png
+[push_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_push.png
