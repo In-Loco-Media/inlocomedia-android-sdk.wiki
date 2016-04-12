@@ -46,7 +46,7 @@ Currently configurable features:
 
 ### InLocoMedia SDK v1
 
- - If you use version 1.x of the InLocoMedia SDK, follow the steps [**here**](Home)
+ - If you use version 1.x of the InLocoMedia SDK, follow the steps [**here**](Home-v1)
  - If you are migrating from version 1.x to 2.x, follow the steps [**here**][migrating]
 
 [In Loco Media]: http://inlocomedia.com
