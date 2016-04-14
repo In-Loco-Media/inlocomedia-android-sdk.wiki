@@ -122,14 +122,16 @@ adRequest.setAdUnitId("<Your Ad Unit created on the link above>");
 interstitialAd.loadAd(adRequest);
 ```
 
-> After that, you shall see the banner on your screen, and it will indicate that the integration is successfully finished.
+**You will see the InterstitialAd on your screen, and it will indicate the integration is successfully finished. You can now remove the code above and proceed to create the ads you will use on your application by following the next steps**
 
-> If the banner isn't shown, you may look in your app log, under the tag **'InLocoMedia'**, since any issue will be shown there, for any warnings or errors.
+> If you already use other AdNetwork and will use ads through Mediation, you can now follow to your [mediation page] [mediations]
+
+> **If the Interstitial isn't shown, you may look in your app log, under the tag 'InLocoMedia', since any issue will be shown there, for possible warnings or errors.**
 
 
 Displaying Ads
 ===
-Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions on the ad types below:
+Once you've completed the above steps, you can start displaying ads in your application by following the simple instructions for each ad type below:
 
 1. [**Display Ads**] [display_ads]
 2. [**Interstitial Ads**] [interstitial_ads]
@@ -161,6 +163,7 @@ Samples
 [ads_demo_project]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/tree/master/samples/inlocomedia-ads-example
 [create_app]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/new
 [protobuff]: https://code.google.com/p/protobuf/
+[mediations]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki#ad-mediation-platforms
 [native_ads]: Native-Ads
 [display_ads]: Display-Ads
 [notification_ads]: Notification-Ads
