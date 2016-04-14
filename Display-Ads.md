@@ -126,20 +126,17 @@ Aditional Configuration Parameters
 - **LoadOnAttach**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
     > Default Value: false
 
-## Usage:
+##### Usage:
 
 ```java 
 AdView adView = [...];
-
-//Auto Refresh
-adView.setAutoRefreshInterval(AdView.AUTO_REFRESH_INTERVAL_MIN); //30 seconds
 
 //Load on Attach
 adView.setLoadOnAttach(true);
 [...]
 ```
 
-### Using XML
+##### Using XML
 ```xml
 <com.inlocomedia.android.ads.AdView
     android:layout_width="wrap_content"
@@ -148,25 +145,15 @@ adView.setLoadOnAttach(true);
     app:ubLoadOnAttach="true"
     />
 ```
+- **Refresh rate**: Enable the *AdView* to load a new advertisement automatically when it's attached to the window.
+Default Value: 30 seconds
 
-> You can also disable the AutoRefresh feature. For that, just use the code bellow
+#### Usage:
 
-> ```java 
-> AdView adView = [...];
-> adView.setAutoRefreshDisabled();
-> [...]
-> ```
-
-> **Using XML**:
-
-> ```xml
-> <com.inlocomedia.android.ads.AdView
->     android:layout_width="wrap_content"
->     android:layout_height="wrap_content"
->     app:ubAdType="display_full_screen"
->     app:ubAutoRefreshInterval="disabled"/> 
-> ```
+You can set the Refresh rate in the Ad Unit page, in the In Loco Media dashboard.
+![ad_unit_refresh_rate]
 
 [smart_banner_example]: https://s3.amazonaws.com/mobile-api/Android/v1.4/Documentation/smart_banner_example.png
-[new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
+[new_ad_unit]: https://accounts.inlocomedia.compublishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
+[ad_unit_refresh_rate]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/display_ad_unit_config_refresh_rate.png
