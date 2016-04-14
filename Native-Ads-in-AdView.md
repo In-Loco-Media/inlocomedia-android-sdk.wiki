@@ -49,7 +49,7 @@ To use Native ads you just need to add an **AdView** in your xml layout and sele
      <!-- Your Layout -->
 
     <om.inlocomedia.android.ads.AdView
-        style="@style/UBNativeAd"
+        style="@style/Widget.InLocoMedia.NativeAd"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         app:ilmLoadOnAttach="true"
