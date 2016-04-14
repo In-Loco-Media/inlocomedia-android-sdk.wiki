@@ -1,6 +1,13 @@
 To use Native ads in your list you need to create a **NativeAdListAdapter** or **NativeAdRecyclerAdapter** and use them in your ListView/RecyclerView.
+
 Quickstart
 ---
+
+- Create your AdUnit [here][new_ad_unit]
+
+> If you are having trouble with the AdUnit, check [this][ad_unit] section
+
+- Create your AdView to show your AdUnit
 ###In ListView
 ```java
 List<String> values = ...;
@@ -41,7 +48,7 @@ You need notify the Activity destroy event to *NativeAdAdapter* for internal con
 @Override
 public void onDestroy() {
     if (adAdapter != null) {
-       adAdapter.onDestroy();
+       adAdapter.destroy();
     }
     super.onDestroy();
 }
@@ -169,3 +176,6 @@ The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashb
 ![native_ad_config_list]
 
 [native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_unit_config_list.png
+
+[new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
+[ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
