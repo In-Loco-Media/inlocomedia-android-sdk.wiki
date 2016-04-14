@@ -17,15 +17,21 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 ===
 - Include the following line in your build.gradle file
 ```groovy
-    compile 'com.inlocomedia.android:android-sdk:2.1.+'
-```                                 
-- Include the dependencies
-```
-compile 'com.android.support:support-v4:23.1.1'
-compile 'com.google.android.gms:play-services-ads:8.4.0'
+dependencies {
 
-// Required for Notification Ads and recommended for some additional Ad targeting capabilities
-compile 'com.google.android.gms:play-services-location:8.4.0'
+    // Required
+    compile 'com.inlocomedia.android:android-sdk:2.1.+'
+
+    // Required
+    compile 'com.android.support:support-v4:23.1.1'
+
+    // Required: Access GooglePlayServices advertising id
+    compile 'com.google.android.gms:play-services-ads:8.4.0'
+
+    // Required for Notification Ads.
+    // Recommended for additional Ad targeting
+    compile 'com.google.android.gms:play-services-location:8.4.0'
+}
 ```
 
 3. Update your AndroidManifest.xml
@@ -100,7 +106,7 @@ Your first Ad
 We will now include an InterstitialAd in your application in order to be sure that the integration is successfully finished. 
 
 - **(Optional)** Create your AdUnit for the InterstitialAd [here] [new_ad_unit]
-- Put the code bellow on the activity you want to show the Ad to do this test
+- Put the code bellow in the activity you want to show the Ad to do this test
 
 ``` java
 InterstitialAd interstitialAd = new InterstitialAd(context);
