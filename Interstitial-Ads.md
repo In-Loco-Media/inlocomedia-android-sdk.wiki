@@ -41,5 +41,7 @@ adRequest.setAdUnitId("<Your Ad Unit created on the link above>");
 interstitialAd.loadAd(adRequest);
 ```
 
+> **On this example we call the method ad.show() on the onAdReady which notify when the InterstitialAd is loaded**
+
 [new_ad_unit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
