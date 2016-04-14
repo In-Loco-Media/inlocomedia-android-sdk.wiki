@@ -5,7 +5,9 @@ To create your AdUnit, just do as shown bellow:
 Quick Guide
 ===
 * Create a new AdUnit [**here**] [new_AdUnit]
-* Fetch the AdUnit Id on the app dashboard
+* Fetch the AdUnit Id on the app dashboard on the bottom of the screen 
+![fetch_ad_unit]
+
 
 Display Ads
 ===
@@ -147,6 +149,7 @@ Push Notification
 
 
 [new_AdUnit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
+[fetch_ad_unit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_position_on_dashboard.png
 [create_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_create_dashboard.png
 [banner_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_banner.png
 [refresh_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_refresh_rate.png
