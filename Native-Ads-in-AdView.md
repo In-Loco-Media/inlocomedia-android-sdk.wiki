@@ -1,5 +1,13 @@
 To use Native ads in an AdView you just need to create an **AdView** xml file, select the **type**, and set its **style**.
 
+Quickstart
+---
+
+- Create your AdUnit [here][new_ad_unit]
+
+> If you are having trouble with the AdUnit, check [this][ad_unit] section
+
+
 This example was named 'native_large_list':
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -190,4 +198,6 @@ Additional Configuration Parameters
 
 ![native_ad_config]
 
-[native_ad_config]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_unit_config.png
+[native_ad_config]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/native_ad_unit_config.png
+[new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
+[ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
