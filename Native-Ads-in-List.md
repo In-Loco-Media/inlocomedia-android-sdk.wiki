@@ -68,13 +68,13 @@ To do this, you have to use an **AdAdapterItemView** in your native ad layout xm
 <com.inlocomedia.android.ads.nativeads.AdAdapterItemView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/ad_item"
-    style="@style/UBNativeAd"
+    style="@style/Widget.InLocoMedia.NativeAd"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:clickable="true">
 
     <!--Include your Ad Layout here.-->
-    <include layout="@layout/ub_native_large"/>
+    <include layout="@layout/ilm_native_large"/>
 
 </com.inlocomedia.android.ads.nativeads.AdAdapterItemView>
 ```
