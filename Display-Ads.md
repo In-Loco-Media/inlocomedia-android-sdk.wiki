@@ -42,7 +42,7 @@ Quickstart
 AdView adView = new AdView(context);
 adView.setType(AdType.DISPLAY_BANNER_SMALL);
 AdRequest adRequest = new AdRequest();
-adRequest.setAdUnitId(getString(R.string.display_ad_unit));
+adRequest.setAdUnitId(<Your Ad Unit>);
 adView.loadAd(adRequest);
 
 // The parent view where you want to attach the AdView
