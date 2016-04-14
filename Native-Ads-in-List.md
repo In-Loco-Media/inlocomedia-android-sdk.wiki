@@ -8,6 +8,7 @@ Quickstart
 > If you are having trouble with the AdUnit, check [this][ad_unit] section
 
 - Create your AdView to show your AdUnit
+
 ###In ListView
 ```java
 List<String> values = ...;
@@ -88,63 +89,48 @@ NativeAdRecyclerAdapter adAdapter = new NativeAdRecyclerAdapter(this, adapter, R
 
 Bellow you see all attributes that you can stylize, which already exist on the Library Project. 
 ```xml
-<style name="UBNativeAd" parent="@android:style/Widget">
-        <item name="android:background">@android:color/white</item>
-        <item name="ubTitleTextStyle">@style/UBNativeAd.Title</item>
-        <item name="ubDescriptionTextStyle">@style/UBNativeAd.Description</item>
-        <item name="ubHighlightTextStyle">@style/UBNativeAd.Highlight</item>
-        <item name="ubButtonTextStyle">@style/UBNativeAd.ButtonText</item>
-        <item name="ubDiscountPercentageTextStyle">@style/UBNativeAd.DiscountPercentage</item>
-        <item name="ubPromotionalPriceTextStyle">@style/UBNativeAd.PromotionalPrice</item>
-        <item name="ubNonPromotionalPriceTextStyle">@style/UBNativeAd.NonPromotionalPrice</item>
-        <item name="ubBackgroundButton">@drawable/bg_button</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd" parent="@android:style/Widget">
+    <item name="ilmTitleTextStyle">@style/Widget.InLocoMedia.NativeAd.Title</item>
+    <item name="ilmDescriptionTextStyle">@style/Widget.InLocoMedia.NativeAd.Description</item>
+    <item name="ilmHighlightTextStyle">@style/Widget.InLocoMedia.NativeAd.Highlight</item>
+    <item name="ilmButtonTextStyle">@style/Widget.InLocoMedia.NativeAd.ButtonText</item>
+    <item name="ilmOfferTextStyle">@style/Widget.InLocoMedia.NativeAd.Offer</item>
+    <item name="ilmExpirationTextStyle">@style/Widget.InLocoMedia.NativeAd.Expiration</item>
+    <item name="ilmBackgroundButton">@drawable/ilm_background_button</item>
+</style>
 
-    <style name="UBNativeAd.Title" parent="@android:style/Widget.TextView">
-        <item name="android:textSize">17sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="typeface">@null</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd.Title" parent="@android:style/Widget.TextView">
+    <item name="android:textSize">17sp</item>
+    <item name="android:textStyle">bold</item>
+</style>
 
-    <style name="UBNativeAd.Highlight" parent="@android:style/Widget.TextView">
-        <item name="android:textSize">14sp</item>
-        <item name="android:textColor">@color/ub_green_highlight</item>
-        <item name="typeface">@null</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd.Highlight" parent="@android:style/Widget.TextView">
+    <item name="android:textSize">14sp</item>
+    <item name="android:textColor">@color/ilm_green_highlight</item>
+</style>
 
-    <style name="UBNativeAd.Description" parent="@android:style/Widget.TextView">
-        <item name="android:textColor">@color/ub_gray_dark</item>
-        <item name="android:textSize">14sp</item>
-        <item name="typeface">@null</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd.Description" parent="@android:style/Widget.TextView">
+    <item name="android:textColor">@color/ilm_gray_dark</item>
+    <item name="android:textSize">14sp</item>
+</style>
 
-    <style name="UBNativeAd.ButtonText" parent="@android:style/Widget.TextView">
-        <item name="android:textColor">@color/ub_native_button</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="typeface">@null</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd.ButtonText" parent="@android:style/Widget.TextView">
+    <item name="android:textColor">@color/ilm_native_button</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:textStyle">bold</item>
+</style>
 
-    <style name="UBNativeAd.DiscountPercentage" parent="@android:style/Widget.TextView">
-        <item name="android:background">@drawable/ub_discount_percentage</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:singleLine">true</item>
-        <item name="android:textSize">16sp</item>
-        <item name="android:textColor">#FFF</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd.Expiration" parent="@android:style/Widget.TextView">
+    <item name="android:singleLine">true</item>
+    <item name="android:textColor">@color/ilm_gray_dark</item>
+    <item name="android:textSize">13sp</item>
+</style>
 
-    <style name="UBNativeAd.NonPromotionalPrice" parent="@android:style/Widget.TextView">
-        <item name="android:singleLine">true</item>
-        <item name="android:textColor">@color/ub_gray_dark</item>
-        <item name="android:textSize">13sp</item>
-    </style>
-
-    <style name="UBNativeAd.PromotionalPrice" parent="@android:style/Widget.TextView">
-        <item name="android:singleLine">true</item>
-        <item name="android:textColor">@color/ub_green_highlight</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:textStyle">bold</item>
-    </style>
+<style name="Widget.InLocoMedia.NativeAd.Offer" parent="@android:style/Widget.TextView">
+    <item name="android:textColor">@color/ilm_green_highlight</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:textStyle">bold</item>
+</style>
 ```
 
 
