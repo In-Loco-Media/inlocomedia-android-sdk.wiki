@@ -172,13 +172,13 @@ Additional Configuration Parameters
 
     ##### Using XML
     ```xml
-    <in.ubee.api.ads.AdView
-        style="@style/UBNativeAd"
-        app:ubAdType="native_small"
+    <com.inlocomedia.android.ads.AdView
+        style="@style/Widget.InLocoMedia.NativeAd"
+        app:ilmAdType="native_small"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"    
-        app:ubLoadOnAttach="true">
-    </in.ubee.api.ads.AdView>
+        app:ilmLoadOnAttach="true">
+    </com.inlocomedia.android.ads.AdView>
     ```
 <br>
 
