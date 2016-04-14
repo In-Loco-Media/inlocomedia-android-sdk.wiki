@@ -15,17 +15,20 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 
 2. Adding the SDK to your project
 ===
-- Include the following line in your build.gradle file
+- Include the following lines in your build.gradle file
 ```groovy
-    compile 'com.inlocomedia.android:android-sdk:2.1.+'
-```                                 
-- Include the dependencies
-```
-compile 'com.android.support:support-v4:23.1.1'
-compile 'com.google.android.gms:play-services-ads:8.4.0'
+dependencies {
+   [...]
+   // Required
+   compile 'com.inlocomedia.android:android-sdk:2.1.+'
+   // Required
+   compile 'com.android.support:support-v4:23.1.1'
+   // Required
+   compile 'com.google.android.gms:play-services-ads:8.4.0'
 
-// Required for Notification Ads and recommended for some additional Ad targeting capabilities
-compile 'com.google.android.gms:play-services-location:8.4.0'
+   // Required for Notification Ads and recommended for additional ad targeting capabilities
+   compile 'com.google.android.gms:play-services-location:8.4.0'
+}
 ```
 
 3. Update your AndroidManifest.xml
