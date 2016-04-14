@@ -1,5 +1,5 @@
 This page will help you with the changes that occurred from release 1.x to 2.x.
-Just check bellow what has changed and do the change accordingly
+Just check bellow what has changed replace accordingly
 
 Ubee
 ---
