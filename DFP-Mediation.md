@@ -40,4 +40,4 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-admob-1.2.4.jar
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-admob-1.3.0.jar
 [1.4.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-admob-1.4.1.jar
-[2.0.0]: http://search.maven.org/remotecontent?filepath=com/inlocomedia/android/android-admob-adapter/2.0.0/android-admob-adapter-2.0.0.jar
+[2.0.0]: http://jcenter.bintray.com/com/inlocomedia/android/android-admob-adapter/2.0.0/android-admob-adapter-2.0.0.jar
