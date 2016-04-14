@@ -99,8 +99,6 @@ Your first Ad
 ===
 We will now include an InterstitialAd in your application in order to be sure that the integration is successfully finished. 
 
-Do not forget to set it in the development environment as shown above.
-
 - **(Optional)** Create your AdUnit for the InterstitialAd [here] [new_ad_unit]
 - Put the code bellow on the activity you want to show the Ad to do this test
 
