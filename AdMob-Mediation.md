@@ -19,9 +19,15 @@ dependencies {
    [...]
    compile 'com.inlocomedia.android:android-admob-adapter:2.+'
 }
+
+2. Create your InLocoMedia AdUnit
+
+
 ```
 3. Add an AdMob Custom Event
 ===
+You will need to repeat the following steps for each Ad Unit you are using on the AdMob. By doing so, you will enable that AdMob's AdUnit to start making request to InLocoMedia.
+
 1. **Sign in** to your [AdMob][admob] account.
 2. Click the **Monetize** tab.
 3. Under **All apps** on the left-hand side, select the app you want to update.
@@ -31,7 +37,8 @@ dependencies {
 7. Fill the fields with the following attributes:
    - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
    - Label: **InLocoMedia**
-   - Parameter: Your InLocoMedia corresponding Ad Unit Id in a json
+   - **Optional** Parameter: Your InLocoMedia corresponding Ad Unit Id:
+```{"ad_unit_id": "<InLocoMediaAdUnit>" } ```
 
    ![add_custom_event]
 8. Click **Continue**.
@@ -42,6 +49,8 @@ dependencies {
 > Remember to set the recommended values for the eCPM, otherwise you may not be able to see a InLocoMedia banner. 
 
 > Ask us the current eCPM here: monetization@inlocomedia.com. 
+
+> The AdUnit isn't necessary if you are using mediation but can be useful if you want to be able to track an Ad on different positions across your application
 
 4. Testing
 ===
