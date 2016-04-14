@@ -82,35 +82,46 @@ public class MainActivity extends Activity {
     }
 }
 ```
+You can now run your application in other to insure that there were no errors on the steps above.
 
-Testing Integration
+
+6. Enable your test device
 ===
 - After the SDK is initialized, you can check your log, under the tag 'InLocoMedia', for the following message: 
 ```
 To get test ads on this device, call: options.setDevelopmentDevices("<Your_Device_ID>");
 ```
-- Get the value that was given in the field <Your_Device_ID>, and put it in the method as shown above
-- That selected device will only show development ads, use it
+- Get the value that was given in the field **"Your_Device_ID"**, and put it in the method as shown above
+- That selected device will only show testing ads, use it to avoid showing real ads while you are developing your app
+- Any error in the steps above will be shown on the logcat with the tag 'InLocoMedia'
 
-Your first AdView
----
-We will now include an AdView in your application in order to be sure that the integration is successfully finished. 
+Your first Ad
+===
+We will now include an InterstitialAd in your application in order to be sure that the integration is successfully finished. 
 
 Do not forget to set it in the development environment as shown above.
 
-- Create your AdUnit for the AdView [here] [new_ad_unit]
-- Put the code bellow where you want to show the Ad to do this test
+- **(Optional)** Create your AdUnit for the InterstitialAd [here] [new_ad_unit]
+- Put the code bellow on the activity you want to show the Ad to do this test
 
 ``` java
-AdView adView = new AdView(context);
-adView.setType(AdType.DISPLAY_BANNER_SMALL);
+InterstitialAd interstitialAd = new InterstitialAd(context);
+interstitialAd.setInterstitialAdListener(new InterstitialAdListener() {
+
+    @Override
+    public void onAdReady(final InterstitialAd ad) {
+        ad.show();
+    }
+    
+    @Override
+    public void onAdError(InterstitialAd ad, AdError error) {
+        Log.w("InLocoMedia", "Your interstitial has failed with error: " + error);
+    }
+});
 
 AdRequest adRequest = new AdRequest();
 adRequest.setAdUnitId("<Your Ad Unit created on the link above>");
-adView.loadAd(adRequest);
-
-// The parent view where you want to attach de AdView
-parent.addView(adView);
+interstitialAd.loadAd(adRequest);
 ```
 
 > After that, you shall see the banner on your screen, and it will indicate that the integration is successfully finished.
