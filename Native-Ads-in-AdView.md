@@ -3,7 +3,7 @@ To use Native ads in an AdView you just need to create an **AdView** xml file, s
 This example was named 'native_large_list':
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<in.ubee.api.ads.AdView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.inlocomedia.android.ads.ads.AdView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     style="@style/UBNativeAd"
     android:layout_width="wrap_content"
@@ -14,7 +14,7 @@ This example was named 'native_large_list':
 
     <include layout="@layout/ub_native_large"/>
 
-</in.ubee.api.ads.AdView>
+</com.inlocomedia.android.ads.AdView>
 ```
 
 >**Attention!** You need define the *xmlns:app="http://schemas.android.com/apk/res-auto"* namespace to access the *app:ubAdType* attribute.
