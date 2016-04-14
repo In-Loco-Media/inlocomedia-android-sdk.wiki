@@ -146,7 +146,7 @@ Push Notification
 * Fetch the AdUnit Id from the App page
 
 
-[new_AdUnit]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/ad_units/new
+[new_AdUnit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [create_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_create_dashboard.png
 [banner_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_select_banner.png
 [refresh_AdUnit]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/ad_unit_refresh_rate.png
