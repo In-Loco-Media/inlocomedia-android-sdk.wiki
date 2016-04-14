@@ -16,7 +16,7 @@ List<String> values = ...;
 ArrayAdapter<String> originalAdapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, values);
 
 // Include your Ad Layout here. You can use the one bellow as an example
-NativeAdListAdapter adAdapter = new NativeAdListAdapter(this, originalAdapter, R.layout.ub_native_large);
+NativeAdListAdapter adAdapter = new NativeAdListAdapter(this, originalAdapter, R.layout.ilm_native_large);
 
 AdRequest adRequest = new AdRequest().setAdUnitId(<YOUR_AD_UNIT_ID>);
 adAdapter.loadAds(adRequest);
@@ -32,7 +32,7 @@ List<String> values = ...;
 ArrayAdapter<String> originalAdapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, values);
 
 // Include your Ad Layout here. You can use the one bellow as an example
-NativeAdRecyclerAdapter adAdapter = new NativeAdRecyclerAdapter(this, originalAdapter, R.layout.ub_native_large);
+NativeAdRecyclerAdapter adAdapter = new NativeAdRecyclerAdapter(this, originalAdapter, R.layout.ilm_native_large);
 
 AdRequest adRequest = new AdRequest().setAdUnitId(<YOUR_AD_UNIT_ID>);
 adAdapter.loadAds(adRequest);
