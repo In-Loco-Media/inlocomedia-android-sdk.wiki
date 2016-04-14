@@ -18,7 +18,6 @@ The integration is simple:
  1. Download the latest [**InLocoMedia Adapters Library**] [latest_library];
  2. Put the **inlocomedia-adapters-admob-[version].jar** in the ***libs*** folder of your Android project.
 
-```
 3. Add an AdMob Custom Event
 ===
 You will need to repeat the following steps for each Ad Unit you are using on the AdMob. By doing so, you will enable that AdMob's AdUnit to start making request to InLocoMedia.
