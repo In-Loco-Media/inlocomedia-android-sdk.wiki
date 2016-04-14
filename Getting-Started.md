@@ -80,9 +80,9 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
 
         InLocoMediaOptions options = InLocoMediaOptions.getInstance(this); 
-        options.setAdsKey(<Your_App_Id>");
+        options.setAdsKey(<Your_App_Id>);
         options.setLogEnabled(true);
-        options.setDevelopmentDevices("<Your_device_ids");
+        options.setDevelopmentDevices("<Devices_ids");
 
         InLocoMedia.init(this, options);
     }
