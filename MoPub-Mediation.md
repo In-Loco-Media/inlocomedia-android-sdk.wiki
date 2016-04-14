@@ -85,13 +85,12 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.2.4]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/v1.2.4/inlocomedia-adapters-mopub-1.2.4.jar
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-mopub-1.3.0.jar
 [1.4.2]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.2/inlocomedia-adapters-mopub-1.4.2.jar
-[2.0.0]: http://search.maven.org/remotecontent?filepath=com/inlocomedia/android/android-mopub-adapter/2.0.0/android-mopub-adapter-2.0.0.jar
+[2.0.0]: http://jcenter.bintray.com/com/inlocomedia/android/android-mopub-adapter/2.0.0/:android-mopub-adapter-2.0.0.jar
 
 [add_order]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order.png
 [add_order_1]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_1.png
 [add_order_2]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_2.png
 [add_order_3]: https://s3.amazonaws.com/mobile-api/Android/v1.7/Documentation/mopub/mopub_add_order_3.png
-[inlocomedia-adapters-jar]: https://s3.amazonaws.com/mobile-api/Android/Latest/inlocomedia-adapters-mopub-1.2.2.jar
    
 [proguard]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/Getting-Started#proguard
 [mopub_1]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_1.png
