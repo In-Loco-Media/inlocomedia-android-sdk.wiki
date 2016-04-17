@@ -73,30 +73,6 @@ InLocoMedia.setNotificationAdEnabled(Activity activity, boolean notificationEnab
 
 > **Warning**: If your app already shows other Notifications, do not use the notificationId 8233, because the sdk already uses this id. 
 
-Notification Reactivation on Device Boot
----
-Once your app is registered to show Notification Ads, the sdk will show the ads even when the app is not running. The SDK will do this until either the *InLocoMedia.setNotificationAdEnabled(activity, false)* method is called, or the device is turned off.
-
-If the device is restarted, you may want the SDK to keep showing Notification Ads.
-To do this, you just need to add the **android.permission.RECEIVE_BOOT_COMPLETED** permission and the **android.intent.action.BOOT_COMPLETED** intent-filter in the NotificationReceiver declaration, in the AndroidManifest file.
-
-Your manifest file will be similar to this:
-```xml
-<manifest>
-
-    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
-    
-    <application> 
-        <receiver android:name="com.inlocomedia.android.InLocoMediaReceiver" android:exported="false" >
-            <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED" />
-            </intent-filter>
-        </receiver>
-    </application>
-    
-</manifest>
-```
-
 Testing
 ---
 Set the SDK in development mode.
