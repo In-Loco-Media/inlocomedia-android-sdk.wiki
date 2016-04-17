@@ -10,6 +10,12 @@ Check in our [Getting Started][getting_started] if all the required steps for No
 > Warning: FineLocation is required 'android.permission.ACCESS_FINE_LOCATION'
 
 You need to register our BroadcastReceiver in your AndroidManifest.xml file.
+Once your app is registered to show Notification Ads, the sdk will show the ads even when the app is not running. The SDK will do this until either the *InLocoMedia.setNotificationAdEnabled(activity, false)* method is called, or the device is turned off.
+
+If the device is restarted, you may want the SDK to keep showing Notification Ads.
+To do this, you just need to add the **android.permission.RECEIVE_BOOT_COMPLETED** permission and the **android.intent.action.BOOT_COMPLETED** intent-filter in the NotificationReceiver declaration, in the AndroidManifest file.
+
+Your manifest file will be similar to this:
 ```xml
 <application> 
     [...]
