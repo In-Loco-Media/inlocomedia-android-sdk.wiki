@@ -13,8 +13,19 @@ You need to register our BroadcastReceiver in your AndroidManifest.xml file.
 ```xml
 <application> 
     [...]
-    <receiver android:name="com.inlocomedia.android.InLocoMediaReceiver" android:exported="false" >
-    </receiver>
+	<manifest>
+
+    	<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    	<application> 
+        	<receiver android:name="com.inlocomedia.android.InLocoMediaReceiver" android:exported="false" >
+            	<intent-filter>
+                	<action android:name="android.intent.action.BOOT_COMPLETED" />
+	            </intent-filter>
+        	</receiver>
+    	</application>
+
+	</manifest>
 </application>
 ```
 
