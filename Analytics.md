@@ -19,7 +19,7 @@ Extras
 The example above is unnecessary on most cases. If you want to get the location for the user current position, you can do as shown below:
 
 ```java
- Ubee.requestLocation(this, new LocationListener() {
+ InLocoMedia.requestLocation(this, new LocationListener() {
      @Override
      public void onLocationReceived(final Location location) {
          //Location Received
