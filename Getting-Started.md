@@ -162,12 +162,12 @@ Samples
 [framework]: https://s3.amazonaws.com/mobile-api/IOS/1.1/UbeeAPI.framework.zip
 [example_project]: https://github.com/ubee/Ubee-Ads-Example-IOS
 [link_framework_tutorial_image]: https://developer.apple.com/library/ios/technotes/iOSStaticLibraries/Art/buildSettings.png "Linking Framework Example"
-[application_list]: https://accounts.inlocomedia.com/pt-BR/publishers
+[application_list]: https://accounts.inlocomedia.com/publishers
 
 [android_support_library]: http://developer.android.com/tools/support-library/setup.html
 [library_project]: https://github.com/in-loco-media/inlocomedia-android-sdk/archive/master.zip
 [ads_demo_project]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/tree/master/samples/inlocomedia-ads-example
-[create_app]: https://accounts.inlocomedia.com/pt-BR/publishers/applications/new
+[create_app]: https://accounts.inlocomedia.com/publishers/applications/new
 [protobuff]: https://code.google.com/p/protobuf/
 [mediations]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki#ad-mediation-platforms
 [native_ads]: Native-Ads
