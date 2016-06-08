@@ -1,4 +1,6 @@
-Custom ads are advertisements that allow you to make your own style using custom fields.
+Custom ads are advertisements that allow you to make your own style using custom fields. 
+
+> These ads are intended for publishers who wish to submit their own campaigns and In Loco Media does not provide campaigns in this format.
 
 In general, native ads have the following elements:
 - Primary Image
