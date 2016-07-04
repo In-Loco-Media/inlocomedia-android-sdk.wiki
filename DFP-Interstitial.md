@@ -65,6 +65,7 @@ In the *New line item* page, insert the following attributes and *Save*:
         * Select network: **Custom Event** 
         * Label: **InLocoMedia**
         * Class name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter**
+        * Optional Parameter: Your InLocoMedia corresponding Ad Unit Id: {"ad_unit_id": "<InLocoMediaAdUnit>" }
 
     ![add_creative3]
 
