@@ -35,7 +35,7 @@ You will need to repeat the following steps for each Ad Unit you are using on th
    - Class Name: **com.inlocomedia.mediation.admob.InLocoMediaAdapter** 
    - Label: **InLocoMedia**
    - **Optional** Parameter: Your InLocoMedia corresponding Ad Unit Id:
-```{"ad_unit_id": "<InLocoMediaAdUnit>" } ```
+```{\"ad_unit_id\": \"<InLocoMediaAdUnit>\" } ```
 
    ![add_custom_event]
 8. Click **Continue**.
