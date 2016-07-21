@@ -50,6 +50,8 @@ Add a new Network in the MoPub Web Interface. You must create a new network for 
 
 **Banner**: com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter (add sizes in the Custom Event Class Data field)
 
+_Optional_: Set the Ad Unit Id for each creative in this format: {"ad_unit_id":"<Your AdUnitId Here>"}
+
  ![mopub_5]
 
 - ### Select to set custom eCPM for each AdUnit and press 'Save Selection' then press 'Go to Network Detail page'.
@@ -99,7 +101,7 @@ If you are having trouble, verify if you are using the correct mediation version
 [mopub_2]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_2.png
 [mopub_3]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_3.png
 [mopub_4]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_4.png
-[mopub_5]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_5.png
+[mopub_5]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/Mopub+Ad+Unit.png
 [mopub_6]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_6.png
 [mopub_7]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_7.png
 [mopub_8]: https://s3.amazonaws.com/mobile-api/Android/1.11/Documentation/mopub_mediation_8.png
