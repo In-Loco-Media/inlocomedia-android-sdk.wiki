@@ -30,6 +30,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
+|           [2.1.0]         |        2.+              |
 |           [2.0.0]         |        2.+              |
 |           [1.4.1]         |        1.10.+           |
 |           [1.2.4]         |        1.8~1.9.3        |
@@ -41,3 +42,4 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.3.0]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.3/inlocomedia-adapters-admob-1.3.0.jar
 [1.4.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-admob-1.4.1.jar
 [2.0.0]: http://jcenter.bintray.com/com/inlocomedia/android/android-admob-adapter/2.0.0/android-admob-adapter-2.0.0.jar
+[2.1.0]: https://s3.amazonaws.com/mobile-api/Android/v2/Release+Files/2.2/2.2.0/android-admob-adapter-2.1.0.jar
