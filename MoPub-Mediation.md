@@ -50,7 +50,7 @@ Add a new Network in the MoPub Web Interface. You must create a new network for 
 
 **Banner**: com.inlocomedia.mediation.mopub.InLocoMediaBannerAdapter (add sizes in the Custom Event Class Data field)
 
-_Optional_: Set the Ad Unit Id for each creative in this format: {"ad_unit_id":"<Your AdUnitId Here>"}
+_Optional_: Set the Ad Unit Id for each creative in this format: {"ad_unit_id":"< Your AdUnitId Here >"}
 
  ![mopub_5]
 
