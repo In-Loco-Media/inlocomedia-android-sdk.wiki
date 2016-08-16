@@ -12,7 +12,7 @@ In general, native ads have the following elements:
 
 
 Quickstart
----
+===
 
 - Create your AdUnit [here][new_ad_unit]
 
@@ -49,7 +49,7 @@ NativeAdManager.requestAd(context, adRequest, listener);
 ```
 
 NativeAdResponse
----
+===
 
 This class gives you access to the NativeAd attributes
 ```java
@@ -81,6 +81,26 @@ NativeAdManager.RequestListener listener = new NativeAdManager.RequestListener()
 
             ...
 };
+```
+
+Tracking Impression
+===
+
+To register the ad impression, just call the following method
+
+```java
+NativeAdResponse nativeAd = ...;
+nativeAd.registerImpression(context);
+```
+
+Performing click
+===
+
+To execute the ad's action, just call the following method:
+
+```java
+NativeAdResponse nativeAd = ...;
+nativeAd.performClick(context);
 ```
 
 [new_ad_unit]: https://accounts.inlocomedia.compublishers/applications/ad_units/new
