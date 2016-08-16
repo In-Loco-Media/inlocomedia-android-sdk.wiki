@@ -51,27 +51,27 @@ NativeAdManager.requestAd(context, adRequest, listener);
 NativeAdResponse
 ===
 
-This class gives you access to the NativeAd attributes
+This class gives you access to the NativeAd attributes and also perform the necessary events.
 ```java
 NativeAdManager.RequestListener listener = new NativeAdManager.RequestListener() {
 
             @Override
-            public void onAdReceived(final CustomAdResponse response) {
+            public void onAdReceived(final NativeAdResponse response) {
 
                 // The Ad's title
-                String primaryUrl = response.getTitle();
+                String title = response.getTitle();
 
                // The Ad's description
-                String primaryUrl = response.getDescription();
-
-               // The Ad's highlight text
-                String iconImageUrl = response.getHighlightText();
-                
-                // The Ad's icon url
                 String description = response.getDescription();
 
+               // The Ad's highlight text
+                String highlightText = response.getHighlightText();
+                
                 // The Ad's Feature image url
                 String mainImageUrl = response.getMainImageUrl();
+
+                // The Ad's Feature icon url
+                String mainImageUrl = response.getIconUrl();
 
                 // The Ad's call to action text
                 String callToCation = response.getCallToAction();
