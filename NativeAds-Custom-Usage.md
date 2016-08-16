@@ -164,7 +164,6 @@ public class NativeAdActivity extends Activity {
 
                 // The Ad's call to action text
                 String callToCation = response.getCallToAction();
-                // Download the image from the url;
                 mAdCallToAction.setText(callToCation);
             }
 
