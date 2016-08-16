@@ -179,5 +179,5 @@ public class NativeAdActivity extends Activity {
 }
 ```
 
-[new_ad_unit]: https://accounts.inlocomedia.compublishers/applications/ad_units/new
+[new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
