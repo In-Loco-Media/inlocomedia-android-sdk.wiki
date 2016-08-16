@@ -71,7 +71,7 @@ NativeAdManager.RequestListener listener = new NativeAdManager.RequestListener()
                 String mainImageUrl = response.getMainImageUrl();
 
                 // The Ad's Feature icon url
-                String mainImageUrl = response.getIconUrl();
+                String iconUrl = response.getIconUrl();
 
                 // The Ad's call to action text
                 String callToCation = response.getCallToAction();
