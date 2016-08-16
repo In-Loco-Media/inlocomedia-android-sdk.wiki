@@ -3,12 +3,12 @@ Native ads are advertisements that allow you to customize them according to the 
 > After the advertisement is clicked, an url will be opened. For more info about it, read the [Deeplink](Deeplink) page
 
 In general, native ads have the following elements:
-- Title
-- Description
-- Highlight text
-- Icon
-- Feature image
-- Button
+- Title: The title for the ad
+- Description: The main message for the ad
+- Highlight text: An aditional complement text with a smaller size
+- Icon: image of app icon (48x48 pixels)
+- Feature image: The ad main image (400x209 pixels)
+- Call to Action: The text that will leads the user to what will happen after the click.
 
 There are 2 predefined types of Native Ads: **Small** and **Large**. Each type lays out the elements in a different way.
 
