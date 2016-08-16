@@ -76,5 +76,5 @@ CustomAdManager.RequestListener listener = new CustomAdManager.RequestListener()
 
 With the CustomAdResponse, you can use the advertisement attributes to show it as you see fit.
 
-[new_ad_unit]: https://accounts.inlocomedia.compublishers/applications/ad_units/new
+[new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
