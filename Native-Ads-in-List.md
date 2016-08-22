@@ -161,7 +161,7 @@ Additional Configuration Parameters
 The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
 ![native_ad_config_list]
 
-[native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/2.00/Documentation/native_ad_unit_config_list.png
+[native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/native_ad_unit_config_list.png
 
 [new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
