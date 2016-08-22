@@ -133,7 +133,6 @@ Bellow you see all attributes that you can stylize, which already exist on the L
 </style>
 ```
 
-
 Additional Configuration Parameters
 ---
 - **Display mode**: Set the display mode of a NativeAdAdapter. The possible values are *IMMEDIATELY* and *AFTER_SCROLLING*.
