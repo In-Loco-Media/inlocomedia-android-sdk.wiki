@@ -6,7 +6,7 @@ Follow the next instructions to integrate the InLocoMedia to MoPub Mediation in 
 
 1. Integrate InLocoMedia SDK
 ---
-Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the Ubee SDK to your application.
+Follow the 5 steps in the [Getting Started] (Getting-Started) to integrate the InLocoMedia SDK to your application.
 
 2. Integrate InLocoMedia Adapters
 ---
