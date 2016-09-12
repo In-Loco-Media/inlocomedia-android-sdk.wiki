@@ -76,5 +76,27 @@ CustomAdManager.RequestListener listener = new CustomAdManager.RequestListener()
 
 With the CustomAdResponse, you can use the advertisement attributes to show it as you see fit.
 
+
+Tracking Impression
+===
+
+To register the ad impression, just call the following method
+
+```java
+CustomAdResponse customAd = ...;
+customAd.registerImpression(context);
+```
+
+Performing click
+===
+
+To execute the ad's action, just call the following method:
+
+```java
+CustomAdResponse customAd = ...;
+customAd.performClick(context);
+```
+
+
 [new_ad_unit]: https://accounts.inlocomedia.com/publishers/applications/ad_units/new
 [ad_unit]: https://github.com/In-Loco-Media/inlocomedia-android-sdk/wiki/AdUnit
