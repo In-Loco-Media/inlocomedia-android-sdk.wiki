@@ -14,7 +14,7 @@ The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters f
 ```groovy
 dependencies {
    [...]
-   compile 'com.inlocomedia.android:android-admob-adapter:2.0.+'
+   compile 'com.inlocomedia.android:android-admob-adapter:2.2.+'
 }
 ```
 3. Configuring the DFP
@@ -43,3 +43,4 @@ If you are having trouble, verify if you are using the correct mediation version
 [1.4.1]: https://s3.amazonaws.com/mobile-api/Android/InLocoMedia-Mediation/1.4/1.4.1/inlocomedia-adapters-admob-1.4.1.jar
 [2.0.0]: http://jcenter.bintray.com/com/inlocomedia/android/android-admob-adapter/2.0.0/android-admob-adapter-2.0.0.jar
 [2.1.0]: https://s3.amazonaws.com/mobile-api/Android/v2/Release+Files/2.2/2.2.0/android-admob-adapter-2.1.0.jar
+[2.2.0]: http://central.maven.org/maven2/com/inlocomedia/android/android-admob-adapter/2.2.0/android-admob-adapter-2.2.0.jar
