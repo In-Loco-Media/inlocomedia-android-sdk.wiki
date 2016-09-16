@@ -17,7 +17,7 @@ The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters f
 ```groovy
 dependencies {
    [...]
-   compile 'com.inlocomedia.android:android-admob-adapter:2.0.0'
+   compile 'com.inlocomedia.android:android-admob-adapter:2.1.0'
 }
 ```
 
