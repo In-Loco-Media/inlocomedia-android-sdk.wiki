@@ -30,6 +30,7 @@ If you are having trouble, verify if you are using the correct mediation version
 
 |     Mediation Version     |       SDK Version       |
 |---------------------------|-------------------------|
+|           [2.2.0]         |        2.+              |
 |           [2.1.0]         |        2.+              |
 |           [2.0.0]         |        2.+              |
 |           [1.4.1]         |        1.10.+           |
