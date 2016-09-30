@@ -12,3 +12,28 @@ InLocoMedia: Location Received
 ```
 
 > Remember to check if there is any warning or error message also under the InLocoMedia tag, since anything missing or unadvised will be shown there.
+
+Recommended Additional Steps: 
+---
+
+After starting the SDK, it will monitor the user position until the device is turned off or you disable it.
+If the device is restarted, you may want the SDK to restart itself. To do this, you just need to add the android.permission.RECEIVE_BOOT_COMPLETED permission and the android.intent.action.BOOT_COMPLETED intent-filter in the NotificationReceiver declaration, in the AndroidManifest file.
+
+Your manifest file will be similar to this:
+
+<application> 
+    [...]
+    <manifest>
+
+        <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+        <application> 
+            <receiver android:name="com.inlocomedia.android.InLocoMediaReceiver" android:exported="false" >
+                <intent-filter>
+                    <action android:name="android.intent.action.BOOT_COMPLETED" />
+                </intent-filter>
+            </receiver>
+        </application>
+
+    </manifest>
+</application>
