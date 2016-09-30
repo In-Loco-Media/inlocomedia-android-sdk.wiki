@@ -20,7 +20,7 @@ After starting the SDK, it will monitor the user position until the device is tu
 If the device is restarted, you may want the SDK to restart itself. To do this, you just need to add the android.permission.RECEIVE_BOOT_COMPLETED permission and the android.intent.action.BOOT_COMPLETED intent-filter in the NotificationReceiver declaration, in the AndroidManifest file.
 
 Your manifest file will be similar to this:
-
+```xml
 <application> 
     [...]
     <manifest>
@@ -37,3 +37,4 @@ Your manifest file will be similar to this:
 
     </manifest>
 </application>
+```
