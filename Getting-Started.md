@@ -20,17 +20,17 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 dependencies {
 
     // Required
-    compile 'com.inlocomedia.android:android-sdk:2.2.+'
+    compile 'com.inlocomedia.android:android-sdk:2.3.+'
 
     // Required
-    compile 'com.android.support:support-v4:23.3.0'
+    compile 'com.android.support:support-v4:24.2.1'
 
     // Required: Access GooglePlayServices advertising id
-    compile 'com.google.android.gms:play-services-ads:8.4.0'
+    compile 'com.google.android.gms:play-services-ads:9.6.0'
 
     // Required for Notification Ads.
     // Recommended for additional Ad targeting
-    compile 'com.google.android.gms:play-services-location:8.4.0'
+    compile 'com.google.android.gms:play-services-location:9.6.0'
 }
 ```
 
