@@ -52,22 +52,7 @@ Add the following permissions to your manifest file:
 </manifest>
 ```
 
-4. Include Google Play Services SDK
-===
-Add the Google Play Services SDK to your application project.
-
-```xml
-<application> 
-    [...]
-    <meta-data
-        android:name="com.google.android.gms.version"
-        android:value="@integer/google_play_services_version" />
-</application>
-```
-
-> If you need some help, see the official [**documentation**] [google_play_services_doc] to integrate the Google Play Services SDK.
-
-5. Initializing
+4. Initializing
 ===
 You will need to use your application id (app_id) and secret (app_secret) that you received when you created your application [**here**] [application_list].
 Just add the lines below in the onCreate method of your main activity:
@@ -91,7 +76,7 @@ public class MainActivity extends Activity {
 You can now run your application in other to insure that there were no errors on the steps above.
 
 
-6. Enable your test device
+5. Enable your test device
 ===
 - After the SDK is initialized, you can check your log, under the tag 'InLocoMedia', for the following message: 
 ```
