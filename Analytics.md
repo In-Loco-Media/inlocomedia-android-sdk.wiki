@@ -5,6 +5,10 @@ Data Collecting
 Integration:
 ---
 * Follow the first 5 steps on the [Getting Started](Getting-Started) section.
+* Remember to include Google Play Service location dependency as it is required for this mode.
+```groovy
+    compile 'com.google.android.gms:play-services-location:9.6.0'
+```
 * Enable the SDK verbose mode as shown [here] (Getting-Started#verbose-mode).
 * With the log enabled, check if the following message, under the InLocoMedia tag, is shown on your LogCat.
 ```
