@@ -19,7 +19,7 @@ The InLocoMedia-Adapters is a library that contains the InLocoMedia's adapters f
 ```groovy
 dependencies {
    [...]
-   compile 'com.inlocomedia.android:android-mopub-adapter:2.2.+'
+   compile 'com.inlocomedia.android:android-mopub-adapter:2.3.+'
 }
 ```
 3. Include a New Network
