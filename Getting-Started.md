@@ -20,7 +20,7 @@ Create your application [**here**] [create_app] (You will need to have an accoun
 dependencies {
 
     // Required
-    compile 'com.inlocomedia.android:android-sdk:2.3.+'
+    compile 'com.inlocomedia.android:android-sdk:2.4.+'
 
     // Required
     compile 'com.android.support:support-v4:24.2.1'
