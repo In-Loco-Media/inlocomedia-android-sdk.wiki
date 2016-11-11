@@ -17,6 +17,28 @@ InLocoMedia: Location Received
 
 > Remember to check if there is any warning or error message also under the InLocoMedia tag, since anything missing or unadvised will be shown there.
 
+Toggling Data Collection
+---
+
+Starting with version 2.4.3, it is possible to opt in or out of the background data collection mode at any time. The data collection mode is turned on by default. It is possible to set or check the data collection status before initializing the SDK, or at any time using these functions:
+```java
+// before initializing SDK
+InLocoMediaOptions options = InLocoMediaOptions.getInstance(context);
+options.setDevelopmentDevices(<your_device_id>);
+options.setLogEnabled(true | false);
+options.setAdsKey(<your_app_key>);
+options.setLocationTrackingEnabled(true | false);
+
+// Initializing the InLocoMedia SDK. Put this on your first activity
+InLocoMedia.init(this, options);
+
+// after initializing SDK
+InLocoMedia.setLocationTrackingEnabled(true | false);
+
+// check data collection mode
+boolean enabled = InLocoMedia.isLocationTrackingEnabled(context);
+```
+
 Recommended Additional Steps: 
 ---
 
