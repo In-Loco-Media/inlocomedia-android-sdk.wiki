@@ -156,6 +156,16 @@ Additional Configuration Parameters
     > Default Value: 'No Limit'
 
 <br>
+
+ListView OnScrollListener
+===
+(Availability: 2.4.5)
+Our adapter intercepts the ListView onScrollListener so we can keep on including new Ads while the list is being scrolled. If you need the method, you will need to use our Adapter setOnScrollListener method.
+
+```java
+NativeAdListAdapter adAdapter = new NativeAdListAdapter(this, adapter, R.layout.stylized_native_ad, R.id.ad_item);
+adAdapter.setOnScrollListener(new AbsListView.OnScrollListener() {...});
+```
  
 The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
 ![native_ad_config_list]
