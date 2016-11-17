@@ -157,9 +157,9 @@ Additional Configuration Parameters
 
 <br>
 
-ListView OnScrollListener
+ListView OnScrollListener (Availability: 2.4.5)
 ===
-(Availability: 2.4.5)
+
 Our adapter intercepts the ListView onScrollListener so we can keep on including new Ads while the list is being scrolled. If you need the method, you will need to use our Adapter setOnScrollListener method.
 
 ```java
