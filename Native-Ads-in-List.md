@@ -156,6 +156,10 @@ Additional Configuration Parameters
     > Default Value: 'No Limit'
 
 <br>
+ 
+The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
+![native_ad_config_list]
+
 
 ListView OnScrollListener (Availability: 2.4.5)
 ===
@@ -166,9 +170,7 @@ Our adapter intercepts the ListView onScrollListener so we can keep on including
 NativeAdListAdapter adAdapter = new NativeAdListAdapter(this, adapter, R.layout.stylized_native_ad, R.id.ad_item);
 adAdapter.setOnScrollListener(new AbsListView.OnScrollListener() {...});
 ```
- 
-The Native Ad List parameters can be set in Ad Unit page, in In Loco Media dashboard.
-![native_ad_config_list]
+
 
 [native_ad_config_list]: https://s3.amazonaws.com/mobile-api/Android/v2/Documentation/native_ad_unit_config_list.png
 
