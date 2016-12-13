@@ -1,5 +1,4 @@
 ![Alt logoImage][logo]
-[![Twitter URL](https://img.shields.io/twitter/url/http/shields.io.svg?style=social&InLocoMediaTwitter)](https://twitter.com/inlocomedia)
 
 
 Android SDK
