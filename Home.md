@@ -9,4 +9,4 @@ In Loco Media’s innovative indoor location technology is able to deliver premi
 
 Our documentation has moved. You can find the new documentation here: 
 * [**Documentation**](http://docs.inlocomedia.com/docs/android)
-[logo]: https://s3.amazonaws.com/mobile-api/IOS/v2/Documentation/Logo+Black.png
+[logo]: https://files.slack.com/files-pri/T02SWL63L-F3F1PL678/calltodocs_call_to_docs_pt_copy.png
