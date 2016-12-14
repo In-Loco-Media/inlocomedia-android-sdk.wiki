@@ -4,8 +4,8 @@
 Android SDK
 ---
 
-Monetize your mobile apps with In Loco Media, the biggest mobile ad network in Latin America and leader in indoor location technology. We deliver premium contextual ads and Mobile Marketing Automation services.  To learn more about us check our [website].
-In Loco Media's SDK is easy to install and start monetizing with relevant ads to the user, thanks to its powerful targeting capabilities. 
+In Loco Media’s innovative indoor location technology is able to deliver premium ads to contextualized audiences and also offer excellent mobile marketing automation services. With no use of beacons, our SDK is easy to install, the technology is simple to use and we are the most profitable platform to monetize with in Latin America. If you want to learn more about our company, check out our website.
+
 
 Our documentation has moved. You can find the new documentation here: 
 * [**Documentation**](http://docs.inlocomedia.com/docs/android)
